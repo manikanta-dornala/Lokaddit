@@ -1,0 +1,47 @@
+{
+  "title": "Vasuddit World Archive",
+  "era": "Dvapara Yuga",
+  "description": "A fictional social world inspired by the Mahabharata age. All inhabitants and posts are imagined.",
+  "communities": [
+    {
+      "name": "r/KuruPolitics",
+      "icon": "🏛",
+      "description": "Power, policy & court intrigue"
+    },
+    {
+      "name": "r/Dharma",
+      "icon": "☸",
+      "description": "Philosophy, learning & ethics"
+    },
+    {
+      "name": "r/VillageLife",
+      "icon": "🌾",
+      "description": "The everyday lives of people"
+    },
+    {
+      "name": "r/TradeRoutes",
+      "icon": "🪙",
+      "description": "Markets, money & merchants"
+    },
+    {
+      "name": "r/WarRoom",
+      "icon": "🏹",
+      "description": "Strategy, soldiers & security"
+    },
+    {
+      "name": "r/WomenOfAryavarta",
+      "icon": "🪷",
+      "description": "Women speaking for themselves"
+    },
+    {
+      "name": "r/WeirdAryavarta",
+      "icon": "🌳",
+      "description": "Rumours, mysteries & oddities"
+    },
+    {
+      "name": "r/AMA",
+      "icon": "◉",
+      "description": "Ask anyone anything"
+    }
+  ]
+}
