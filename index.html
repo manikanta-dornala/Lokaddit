@@ -8,12 +8,45 @@
 :root{--bg:#f5f2ec;--paper:#fffefa;--ink:#28251f;--muted:#817b70;--line:#e7e0d5;--accent:#a34d2c;--accent2:#e9d6c6;--gold:#bd8b38;--green:#52735a;--shadow:0 3px 18px #34220d0b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.bar{max-width:1180px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:22px}.logo{font:800 27px Georgia,serif;letter-spacing:-1.5px;color:var(--accent);white-space:nowrap}.logo small{font:10px ui-sans-serif;letter-spacing:1.8px;color:var(--muted);display:block;margin-top:-5px}.search{flex:1;max-width:470px;position:relative}.search input{width:100%;background:#f5f1ea;border:1px solid var(--line);border-radius:8px;padding:10px 13px 10px 36px;outline:none}.search:before{content:"⌕";position:absolute;left:12px;top:5px;font-size:22px;color:var(--muted)}.btn{border:1px solid var(--line);background:var(--paper);border-radius:7px;padding:8px 12px;color:var(--ink);font-weight:650}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.avatar{width:32px;height:32px;border-radius:50%;background:#ead9c5;display:inline-grid;place-items:center;font-size:17px;flex:none}.wrap{max-width:1180px;margin:22px auto;padding:0 20px}.hero{background:#382f27;color:#fff8eb;border-radius:12px;padding:22px 25px;position:relative;overflow:hidden;margin-bottom:20px}.hero:after{content:"✺";position:absolute;right:35px;top:-38px;font-size:160px;color:#ffffff0c}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d7b78a;font-weight:800}.hero h1{font:500 27px Georgia,serif;margin:7px 0}.hero p{color:#d7cec1;margin:0;max-width:650px}.date{font-size:11px;color:#c9b9a6;margin-top:12px}.layout{display:grid;grid-template-columns:205px minmax(0,1fr) 245px;gap:18px}.panel,.post,.composer{background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}.panel{padding:14px;margin-bottom:13px}.panel h3{font-size:11px;letter-spacing:1px;text-transform:uppercase;margin:0 0 11px;color:var(--muted)}.navitem{display:flex;align-items:center;gap:10px;padding:8px 9px;border-radius:7px;color:#5c564d;cursor:pointer;font-size:13px}.navitem:hover,.navitem.active{background:#f2e8dc;color:var(--accent);font-weight:700}.navitem .ico{width:20px;text-align:center}.community{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #f0ebe3;font-size:12px}.community:last-child{border:0}.dot{width:25px;height:25px;border-radius:7px;background:#eee4d8;display:grid;place-items:center}.sub{font-size:10px;color:var(--muted)}.feedhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px}.feedhead h2{font:600 20px Georgia,serif;margin:0}.tabs{display:flex;gap:5px;flex-wrap:wrap}.tab{border:0;background:transparent;padding:7px 10px;border-radius:6px;color:var(--muted);font-size:12px}.tab.active{background:#ead9c5;color:#6d351f;font-weight:750}.post{display:flex;padding:14px;margin-bottom:10px;gap:12px}.vote{display:flex;align-items:center;flex-direction:column;gap:1px;color:var(--muted);min-width:25px;font-size:12px}.vote button{border:0;background:none;color:#9b9387;padding:0 3px;font-size:17px}.vote button.on{color:var(--accent)}.postmain{min-width:0;flex:1}.meta{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap}.communitytag{color:var(--accent);font-weight:750}.post h3{font-size:15px;line-height:1.4;margin:6px 0 5px}.post p{margin:0;color:#625c52;font-size:12.5px;line-height:1.6}.postfoot{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin-top:10px}.textbtn{border:0;background:none;color:var(--muted);font-size:11px;padding:4px 6px}.textbtn:hover{color:var(--accent)}.badge{font-size:9px;text-transform:uppercase;letter-spacing:.6px;background:#f0e9df;color:#79664f;padding:3px 6px;border-radius:4px}.righttitle{font:600 17px Georgia,serif;margin-bottom:10px}.headline{padding:8px 0;border-bottom:1px solid #eee8df;font-size:12px}.headline:last-child{border:0}.headline b{display:block;color:var(--accent);font-size:10px;margin-bottom:3px}.people{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:12px}.people .sub{display:block}.composer{padding:15px;margin-bottom:12px;display:none}.composer.show{display:block}.field{width:100%;border:1px solid var(--line);background:#fffefa;border-radius:7px;padding:10px;margin:5px 0 9px;outline-color:#b66b4b}.composer textarea{min-height:90px;resize:vertical}.modalback{position:fixed;inset:0;background:#1c1712a8;z-index:10;display:none;align-items:flex-start;justify-content:center;padding:5vh 14px;overflow:auto}.modalback.show{display:flex}.modal{width:min(680px,100%);background:var(--paper);border-radius:12px;padding:20px;box-shadow:0 15px 60px #0004}.modal h2{font:600 23px Georgia,serif;margin:8px 0}.close{float:right;border:0;background:none;font-size:22px;color:var(--muted)}.comment{padding:12px 0;border-bottom:1px solid var(--line);font-size:12px}.comment b{display:block;margin-bottom:4px}.comment p{margin:0;color:#5e594f;line-height:1.6}.reply{margin:12px 0 0 15px;padding-left:12px;border-left:2px solid var(--line)}.empty{text-align:center;padding:45px;color:var(--muted)}.footnote{font-size:10px;color:var(--muted);line-height:1.6}.mobileonly{display:none}
 @media(max-width:900px){.layout{grid-template-columns:190px minmax(0,1fr)}.rightcol{display:none}}@media(max-width:620px){.bar{padding:10px 13px;gap:10px}.logo{font-size:22px}.search{display:none}.wrap{padding:0 11px;margin:13px auto}.layout{display:block}.leftcol{display:none}.hero{padding:17px}.hero h1{font-size:23px}.feedhead{align-items:flex-start;flex-direction:column}.post{padding:11px;gap:8px}.mobileonly{display:inline-flex}.bar .btn{padding:7px 9px}.date{font-size:10px}}
+
+:root[data-theme="dark"]{color-scheme:dark;--bg:#171613;--paper:#22201c;--ink:#eee8dd;--muted:#aaa092;--line:#39342c;--accent:#d68a65;--accent2:#493629;--gold:#d6aa5d;--green:#8eaa8d;--shadow:0 3px 18px #0004}
+:root[data-theme="dark"] .hero{background:#30271f}
+:root[data-theme="dark"] .search input,:root[data-theme="dark"] .field{background:#292620;color:var(--ink);border-color:var(--line)}
+:root[data-theme="dark"] .navitem{color:#c5bbad}
+:root[data-theme="dark"] .navitem:hover,:root[data-theme="dark"] .navitem.active,:root[data-theme="dark"] .tab.active{background:#493629;color:#f0c5a7}
+:root[data-theme="dark"] .community,:root[data-theme="dark"] .headline{border-color:#39342c}
+:root[data-theme="dark"] .dot,:root[data-theme="dark"] .badge{background:#383127;color:#d9c5a8}
+:root[data-theme="dark"] .post p,:root[data-theme="dark"] .comment p{color:#c8beb0}
+:root[data-theme="dark"] .avatar{background:#493629}
+.mobile-nav{display:none}
+.thread-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.thread-link{font-size:11px;color:var(--muted);word-break:break-all;margin:6px 0 12px}
+.thread-page .modalback{position:static;display:block;background:transparent;padding:0;min-height:65vh}
+.thread-page .modal{width:min(760px,100%);margin:0 auto;box-shadow:none;border:1px solid var(--line);background:var(--paper)}
+.thread-page .modal .close{display:none}
+@media(max-width:620px){
+ .bar{gap:7px;flex-wrap:wrap}.logo{font-size:21px}.logo small{font-size:8px}
+ .bar .search{display:block;order:5;flex:1 0 100%;max-width:none}.search input{padding:9px 10px 9px 32px}
+ #random{display:none}.bar .btn{padding:7px 9px;font-size:12px}.avatar{display:none}
+ .mobile-nav{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;margin-bottom:2px;scrollbar-width:none}
+ .mobile-nav::-webkit-scrollbar{display:none}
+ .mobile-nav button{white-space:nowrap;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:18px;padding:7px 11px;font-size:11px}
+ .mobile-nav button.active{background:var(--accent2);color:var(--accent);border-color:var(--accent2)}
+ .hero{margin-bottom:12px}.hero:after{right:8px;font-size:110px}
+ .post{padding:12px 10px;gap:7px}.vote{min-width:23px}.post h3{font-size:14px}.post p{font-size:13px}
+ .meta{font-size:10px;gap:4px}.postfoot{gap:3px}.textbtn{padding:6px 5px;font-size:11px}
+ .composer{padding:12px}.modalback{padding:0;align-items:stretch}
+ .modal{width:100%;min-height:100dvh;border-radius:0;padding:17px 14px;box-shadow:none}
+ .modal h2{font-size:21px}.thread-page .modal{min-height:calc(100dvh - 20px);padding:17px 14px}
+ .thread-page .modalback{min-height:calc(100dvh - 80px)}
+}
 </style>
 </head>
 <body>
-<header class="top"><div class="bar"><a class="logo" href="#">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a><div class="search"><input id="search" placeholder="Search discussions, people, communities…" aria-label="Search"></div><button class="btn" id="random">Surprise me</button><button class="btn primary" id="newpost">＋ Create post</button><span class="avatar" title="Your account">🙂</span></div></header>
+<header class="top"><div class="bar"><a class="logo" href="#">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a><div class="search"><input id="search" placeholder="Search discussions, people, communities…" aria-label="Search"></div><button class="btn" id="random">Surprise me</button><button class="btn" id="themeToggle" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button><button class="btn primary" id="newpost">＋ Create post</button><span class="avatar" title="Your account">🙂</span></div></header>
 <div class="wrap">
 <section class="hero"><div class="eyebrow">The public square of Aryavarta</div><h1>One world. A million opinions.</h1><p>From the royal courts of Hastinapura to the smallest village in Matsya — everyone has a story, and everyone has a say.</p><div class="date" id="edition"></div></section>
+<nav class="mobile-nav" id="mobileNav" aria-label="Explore Vasuddit"></nav>
 <div class="layout">
 <aside class="leftcol">
 <div class="panel"><h3>Your front page</h3><div class="navitem active" data-filter="all"><span class="ico">⌂</span> Home</div><div class="navitem" data-filter="popular"><span class="ico">♨</span> Popular today</div><div class="navitem" data-filter="latest"><span class="ico">◷</span> Latest</div><div class="navitem" data-filter="ama"><span class="ico">◉</span> Ask me anything</div><div class="navitem" data-filter="gita"><span class="ico">☸</span> Gita & Dharma</div></div>
@@ -60,15 +93,47 @@ async function loadContent(){
   $('edition').textContent='Content archive · '+posts.length+' discussions · '+(manifest.edition||'Dvapara Yuga');
   const stories=packs.flatMap(p=>p.headlines||[]);
   if(stories.length)$('headlines').innerHTML=stories.slice(0,5).map(x=>'<div class="headline"><b>'+esc(x.section)+'</b>'+esc(x.title)+'</div>').join('');
-  render();
+  const mobileItems=[['all','Home'],['popular','Popular'],['latest','Latest'],['ama','AMA'],['gita','Dharma'],['common','Common folk'],['scholars','Scholars'],['royalty','Royalty'],['trade','Trade'],['women','Women'],['forest','Forest']];
+  $('mobileNav').innerHTML=mobileItems.map(x=>'<button type="button" data-filter="'+x[0]+'" class="'+(filter===x[0]?'active':'')+'">'+x[1]+'</button>').join('');
+  render();openThreadFromUrl();
  }catch(err){
   $('feed').innerHTML='<div class="empty">The content archive could not be loaded. Please refresh the page.</div>';
   console.error(err);
  }
 }
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function openPost(id){let p=all().find(x=>x.id===id);if(!p)return;$('modalcontent').innerHTML='<div class="eyebrow" style="color:var(--accent)">'+p.community+' · '+p.role+'</div><h2>'+esc(p.title)+'</h2><div class="sub">'+p.user+' · '+p.time+' · ▲ '+p.score+'</div><p style="margin:15px 0;color:#625c52">'+esc(p.body)+'</p><hr style="border:0;border-top:1px solid var(--line)"><h3>Discussion · '+p.comments+' comments</h3><div id="comments">'+p.thread.map(c=>'<div class="comment"><b>'+esc(c[0])+'</b><p>'+esc(c[1])+'</p></div>').join('')+'</div><div style="margin-top:15px"><textarea class="field" id="commenttext" placeholder="Add your perspective…" rows="3"></textarea><button class="btn primary" id="sendcomment">Add comment</button></div>'; $('modal').classList.add('show');$('sendcomment').onclick=()=>{let v=$('commenttext').value.trim();if(!v)return;p.thread.push(['@you',v]);p.comments++;openPost(id)}}
-document.addEventListener('click',e=>{let b=e.target.closest('button,.navitem');if(!b)return;if(b.dataset.filter!==undefined){filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.sort){sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.vote){let id=b.dataset.id,v=+b.dataset.vote;votes[id]=votes[id]===v?0:v;render()}if(b.dataset.open)openPost(b.dataset.open);if(b.id==='newpost'){$('composer').classList.toggle('show');$('ptitle').focus()}if(b.id==='cancel')$('composer').classList.remove('show');if(b.id==='publish'){let title=$('ptitle').value.trim(),body=$('pbody').value.trim();if(!title||!body){alert('Add a title and some text first.');return}custom.unshift({id:'user'+Date.now(),community:$('pcommunity').value,user:'@you',avatar:'🙂',role:'Resident',title,body,group:'common',score:1,comments:0,thread:[],rank:-1,time:'Just now'});$('ptitle').value='';$('pbody').value='';$('composer').classList.remove('show');filter='all';render()}if(b.id==='close')$('modal').classList.remove('show');if(b.id==='random'){let p=all()[Math.floor(Math.random()*all().length)];openPost(p.id)}if(b.dataset.poll){$('pollresult').textContent='Your vote: '+b.dataset.poll+'. Thanks for participating.';document.querySelectorAll('[data-poll]').forEach(x=>x.disabled=true)}});
-$('search').addEventListener('input',e=>{search=e.target.value;render()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))$('modal').classList.remove('show')});loadContent();
+function openPost(id,updateUrl=true){
+ let p=all().find(x=>x.id===id);if(!p)return;
+ document.body.classList.add('thread-page');
+ if(updateUrl){const u=new URL(location.href);u.searchParams.set('thread',id);history.pushState({thread:id},'',u)}
+ $('modalcontent').innerHTML='<div class="eyebrow" style="color:var(--accent)">'+esc(p.community)+' · '+esc(p.role)+'</div><h2>'+esc(p.title)+'</h2><div class="sub">'+esc(p.user)+' · '+esc(p.time)+' · ▲ '+p.score+'</div><div class="thread-actions"><button class="btn" id="shareThread">↗ Share thread</button><button class="btn" id="backFeed">← Back to feed</button></div><div class="thread-link">'+esc(location.href)+'</div><p style="margin:15px 0;color:var(--muted)">'+esc(p.body)+'</p><hr style="border:0;border-top:1px solid var(--line)"><h3>Discussion · '+p.comments+' comments</h3><div id="comments">'+p.thread.map(c=>'<div class="comment"><b>'+esc(c[0])+'</b><p>'+esc(c[1])+'</p></div>').join('')+'</div><div style="margin-top:15px"><textarea class="field" id="commenttext" placeholder="Add your perspective…" rows="3"></textarea><button class="btn primary" id="sendcomment">Add comment</button></div>';
+ $('modal').classList.add('show');
+ $('shareThread').onclick=()=>shareThread(id);
+ $('backFeed').onclick=closeThread;
+ $('sendcomment').onclick=()=>{let v=$('commenttext').value.trim();if(!v)return;p.thread.push(['@you',v]);p.comments++;openPost(id,false)};
+}
+function shareThread(id){
+ const u=new URL(location.href);u.searchParams.set('thread',id);
+ const btn=$('shareThread');
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u.href).then(()=>{btn.textContent='Link copied'}).catch(()=>prompt('Copy this thread link',u.href));
+ else prompt('Copy this thread link',u.href);
+}
+function closeThread(){
+ document.body.classList.remove('thread-page');$('modal').classList.remove('show');
+ const u=new URL(location.href);u.searchParams.delete('thread');history.pushState({},'',u);
+}
+function openThreadFromUrl(){const id=new URLSearchParams(location.search).get('thread');if(id)openPost(id,false)}
+function setTheme(theme){
+ document.documentElement.dataset.theme=theme;localStorage.setItem('vasuddit-theme',theme);
+ $('themeToggle').textContent=theme==='dark'?'☀':'☾';
+ $('themeToggle').title=theme==='dark'?'Switch to light theme':'Switch to dark theme';
+ const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='dark'?'#171613':'#f5f2ec';
+}
+function initTheme(){const saved=localStorage.getItem('vasuddit-theme');const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;setTheme(saved||(prefersDark?'dark':'light'))}
+
+document.addEventListener('click',e=>{let b=e.target.closest('button,.navitem');if(!b)return;if(b.dataset.filter!==undefined){filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.sort){sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.vote){let id=b.dataset.id,v=+b.dataset.vote;votes[id]=votes[id]===v?0:v;render()}if(b.dataset.open)openPost(b.dataset.open);if(b.id==='newpost'){$('composer').classList.toggle('show');$('ptitle').focus()}if(b.id==='cancel')$('composer').classList.remove('show');if(b.id==='publish'){let title=$('ptitle').value.trim(),body=$('pbody').value.trim();if(!title||!body){alert('Add a title and some text first.');return}custom.unshift({id:'user'+Date.now(),community:$('pcommunity').value,user:'@you',avatar:'🙂',role:'Resident',title,body,group:'common',score:1,comments:0,thread:[],rank:-1,time:'Just now'});$('ptitle').value='';$('pbody').value='';$('composer').classList.remove('show');filter='all';render()}if(b.id==='close')closeThread();if(b.id==='random'){let p=all()[Math.floor(Math.random()*all().length)];openPost(p.id)}if(b.dataset.poll){$('pollresult').textContent='Your vote: '+b.dataset.poll+'. Thanks for participating.';document.querySelectorAll('[data-poll]').forEach(x=>x.disabled=true)}});
+$('search').addEventListener('input',e=>{search=e.target.value;render()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))$('modal').classList.remove('show')});initTheme();$('themeToggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+window.addEventListener('popstate',()=>{const id=new URLSearchParams(location.search).get('thread');if(id)openPost(id,false);else{document.body.classList.remove('thread-page');$('modal').classList.remove('show')}});
+loadContent();
 </script>
 </body></html>
