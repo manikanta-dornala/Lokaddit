@@ -45,7 +45,8 @@
           "@taxila_merchant",
           "Transport tolls have increased twice this season. The issue is bigger than the palace contract."
         ]
-      ]
+      ],
+      "slug": "the-price-of-clay-has-doubled-but-the-palace-still-wants-the-same-number-of-pots"
     },
     {
       "id": "day001-002",
@@ -71,7 +72,8 @@
           "@vedic_student",
           "Access and pedagogy are separate questions. We should debate both honestly."
         ]
-      ]
+      ],
+      "slug": "if-knowledge-is-sacred-why-should-birth-determine-who-gets-to-learn-it"
     },
     {
       "id": "day001-003",
@@ -97,7 +99,8 @@
           "@grain_seller_09",
           "Can the royal family resolve its internal disputes without disrupting grain prices for the rest of us?"
         ]
-      ]
+      ],
+      "slug": "unpopular-opinion-bhishma-should-have-retired-from-advising-the-throne-decades-ago"
     },
     {
       "id": "day001-004",
@@ -123,7 +126,8 @@
           "@middleman_69",
           "My pass permit is completely legitimate."
         ]
-      ]
+      ],
+      "slug": "gandhara-silk-prices-are-rising-here-is-what-the-caravan-reports-actually-say"
     },
     {
       "id": "day001-005",
@@ -149,7 +153,8 @@
           "@narada_muni",
           "I know this sage. He is difficult to reach, even for me."
         ]
-      ]
+      ],
+      "slug": "there-is-a-sage-meditating-near-our-village-who-has-not-paid-rent-in-three-generations"
     },
     {
       "id": "day001-006",
@@ -175,7 +180,8 @@
           "@curious_kshatriya",
           "Would you open a public training ground in Anga?"
         ]
-      ]
+      ],
+      "slug": "i-am-karna-ask-me-about-archery-leadership-charity-or-what-it-means-to-be-judged-before-you-are-heard"
     },
     {
       "id": "day001-007",
@@ -201,7 +207,8 @@
           "@skeptic_arya",
           "I came for a simple answer and found a philosophy seminar."
         ]
-      ]
+      ],
+      "slug": "does-the-gita-teach-detachment-or-are-we-confusing-it-with-not-caring"
     },
     {
       "id": "day001-008",
@@ -227,7 +234,8 @@
           "@vidura_speaks",
           "An unwritten rule is difficult to challenge. A written one can at least be examined."
         ]
-      ]
+      ],
+      "slug": "the-market-inspector-says-women-cannot-hold-the-stall-licence-in-our-town-is-this-actually-a-law"
     },
     {
       "id": "day001-009",
@@ -253,7 +261,8 @@
           "@grain_seller_09",
           "A soldier with no money still has to buy food from us. The whole village feels it."
         ]
-      ]
+      ],
+      "slug": "can-we-talk-about-how-badly-soldiers-are-paid-when-they-are-not-on-campaign"
     },
     {
       "id": "day001-010",
@@ -279,7 +288,8 @@
           "@bhima_eats",
           "Try a carrot. Works on me too."
         ]
-      ]
+      ],
+      "slug": "my-horse-refuses-to-move-unless-i-compliment-him-first-advice"
     },
     {
       "id": "day001-011",
@@ -309,7 +319,8 @@
           "@draupadi_discourse",
           "I have learned to distinguish public accountability from public entitlement."
         ]
-      ]
+      ],
+      "slug": "i-am-draupadi-ask-me-about-court-life-politics-public-responsibility-and-being-discussed-by-people-who-were-not-there"
     },
     {
       "id": "day001-012",
@@ -335,7 +346,8 @@
           "@dwaraka_shipping",
           "Transport bottlenecks are real. The route matters."
         ]
-      ]
+      ],
+      "slug": "a-question-for-economists-why-does-grain-get-expensive-exactly-when-farmers-are-selling-it-cheaply"
     },
     {
       "id": "day001-013",
@@ -361,7 +373,8 @@
           "@court_observer",
           "This is going to be quoted in the next court session."
         ]
-      ]
+      ],
+      "slug": "a-ruler-who-cannot-distinguish-pride-from-necessity-is-unfit-to-rule"
     },
     {
       "id": "day001-014",
@@ -387,7 +400,8 @@
           "@janaka_reader",
           "Mithila has a long tradition of public philosophical exchange. We should widen it."
         ]
-      ]
+      ],
+      "slug": "women-in-philosophical-debate-why-are-we-still-treated-as-a-novelty"
     },
     {
       "id": "day001-015",
@@ -413,7 +427,8 @@
           "@anonymous_kuru",
           "Why does this sound familiar?"
         ]
-      ]
+      ],
+      "slug": "my-cousin-says-the-dice-are-blessed-by-fortune-i-think-he-is-just-very-good-at-cheating"
     }
   ]
 }
