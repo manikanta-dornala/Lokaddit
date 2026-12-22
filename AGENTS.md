@@ -120,7 +120,7 @@ Do not edit old slugs just to improve titles. Do not edit old posts merely to ma
 
 The page routes on the hash, so every view can be bookmarked and shared:
 
-- `#/` home feed, `#/r/<community>` community, `#/g/<group>` life group, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`.
+- `#/` home feed, `#/r/<community>` community, `#/g/<group>` life group, `#/list/<popular|latest|ama|dharma>`, `#/people` (optionally `#/people/<group>`) inhabitants directory, `#/u/<handle>` inhabitant profile, `#/search?q=`.
 - `#/t/<slug>` a thread page. Old `?thread=<slug>` links are redirected to this form on load.
 
 Threads open as full pages, not overlays, so clicks on empty space never navigate. Keep this when changing the page.
@@ -148,11 +148,12 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-The repository currently contains 31 ordered content packs. Keep this section current when adding future editions.
+The repository currently contains 32 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–031 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 31 ordered content packs, and stable thread slugs. Run the validator after every content change.
-- **Lore tracking.** `data/chronology.json` records the archive's provisional epic position and event states; `data/legends.json` tracks wider epic figures and story cycles. Consult both before introducing legendary characters or advancing major events. Update the ledgers when a published edition materially changes continuity.\n- **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
-- **Interface.** Three columns on desktop, a mobile Communities drawer with the complete subreddit list, plus a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
+- **Packs.** Days 001–032 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 32 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Lore tracking.** `data/chronology.json` records the archive's provisional epic position and event states; `data/legends.json` tracks wider epic figures and story cycles. Consult both before introducing legendary characters or advancing major events. Update the ledgers when a published edition materially changes continuity.
+- **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/people` (optional `/<group>`), `#/u/<handle>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
+- **Interface.** Three columns on desktop, a mobile Communities drawer with the complete subreddit list, plus a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), edition-aware timestamps, headline links to their threads, and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
 - **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
 
 ## Expanding packs: checklist

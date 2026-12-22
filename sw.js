@@ -1,5 +1,5 @@
 // Vasuddit service worker: the app shell works offline; content packs are network-first.
-const CACHE = 'vasuddit-v1';
+const CACHE = 'vasuddit-v2';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'

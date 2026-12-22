@@ -18,6 +18,7 @@
 :root{
   --bg:#eaf0f5;--surface:#ffffff;--ink:#13202c;--muted:#5d6e7e;--line:#d3dde7;
   --accent:#0b7285;--accent-soft:#d5eaf0;--chip:#e3ebf2;--shadow:0 1px 2px #13202c14;
+  --radius:10px;--radius-sm:7px;
   --serif:Georgia,"Iowan Old Style",serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   color-scheme:light;
 }
@@ -75,15 +76,17 @@ p{margin:0}
 .community-drawer .drawer-section{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:16px 8px 6px;font-weight:700}
 .community-drawer a{display:flex;gap:10px;align-items:center;padding:9px;border-radius:8px;min-height:44px}
 .community-drawer a:hover,.community-drawer a.active{background:var(--accent-soft);color:var(--accent)}
+.community-drawer .cdesc{font-size:12px;color:var(--muted);display:block;line-height:1.3}
 .community-drawer .dot{width:30px;height:30px}
 
 /* layout */
-.shell{max-width:1200px;margin:0 auto;padding:18px;display:grid;grid-template-columns:200px minmax(0,1fr) 260px;gap:20px;align-items:start}
+.shell{max-width:1200px;margin:0 auto;padding:18px;display:grid;grid-template-columns:205px minmax(0,1fr) 270px;gap:20px;align-items:start}
 .side{position:sticky;top:76px;display:flex;flex-direction:column;gap:16px}
 .rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:76px}
-.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
-.box h2{font:600 11px var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.nav a{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:7px;font-size:14px;color:var(--ink)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.box h2{font:600 11px var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.box h2 a{font-weight:600;letter-spacing:.3px;text-transform:none;color:var(--accent);font-size:11.5px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:var(--radius-sm);font-size:14px;color:var(--ink)}
 .nav a:hover{background:var(--chip)}
 .nav a.active{background:var(--accent-soft);color:var(--accent);font-weight:650}
 .nav .ico{width:18px;text-align:center;flex:none}
@@ -92,56 +95,65 @@ p{margin:0}
 .comms a:hover .cname{color:var(--accent)}
 .comms .cname{font-weight:600;font-size:13.5px;display:block;line-height:1.3}
 .comms .cdesc{font-size:12px;color:var(--muted);display:block;line-height:1.35}
-.dot{width:26px;height:26px;border-radius:7px;background:var(--chip);display:grid;place-items:center;flex:none;font-size:14px}
+.dot{width:26px;height:26px;border-radius:var(--radius-sm);background:var(--chip);display:grid;place-items:center;flex:none;font-size:14px}
 .comms a.active .cname{color:var(--accent)}
-.heads a{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}
-.heads a:last-child{border-bottom:0}
-.heads b{display:block;font-size:10px;letter-spacing:1px;color:var(--accent);margin-bottom:2px}
-.people div{padding:6px 0;font-size:13px}
-.people b{display:block}
+.heads a{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.4}
+.heads a:last-child{border-bottom:0;padding-bottom:2px}
+.heads b{display:flex;justify-content:space-between;gap:6px;font-size:10px;letter-spacing:.8px;color:var(--accent);margin-bottom:2px}
+.heads b span{color:var(--muted);font-weight:600;letter-spacing:.3px}
+.people a{display:flex;gap:9px;align-items:center;padding:7px 4px;border-bottom:1px solid var(--line);font-size:13px}
+.people a:last-child{border-bottom:0;padding-bottom:2px}
+.people a:hover b{color:var(--accent)}
+.people b{display:block;line-height:1.25}
+.people .dot{width:28px;height:28px;font-size:15px}
 
 /* feed */
 .feedhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
 .feedhead h1{font-size:24px}
 .feedhead .sub{color:var(--muted);font-size:13.5px;margin-top:2px}
 .sorts{display:flex;gap:4px;background:var(--chip);padding:3px;border-radius:9px}
-.sorts button{border:0;background:transparent;padding:6px 11px;border-radius:7px;font-size:13px;color:var(--muted)}
+.sorts button{border:0;background:transparent;padding:6px 11px;border-radius:var(--radius-sm);font-size:13px;color:var(--muted)}
 .sorts button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:650;box-shadow:var(--shadow)}
 .count{font-size:12.5px;color:var(--muted);margin:10px 0 10px}
 .feed{display:flex;flex-direction:column;gap:10px}
-.card{overflow-wrap:anywhere;display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
-.score{display:flex;flex-direction:column;align-items:center;min-width:34px;color:var(--muted);font-size:12px;padding-top:2px}
-.score b{color:var(--ink);font-size:14px}
-.card .meta,.thread .meta{display:flex;flex-wrap:wrap;gap:5px;font-size:12.5px;color:var(--muted)}
-.card .meta a{color:var(--accent);font-weight:650}
-.card .meta a:hover{text-decoration:underline}
+.card{overflow-wrap:anywhere;display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.score{display:flex;flex-direction:column;align-items:center;min-width:36px;color:var(--muted);font-size:11px;padding-top:2px}
+.score b{color:var(--ink);font-size:14px;font-variant-numeric:tabular-nums}
+.card .meta,.thread .meta{display:flex;flex-wrap:wrap;gap:5px;font-size:12.5px;color:var(--muted);align-items:center}
+.card .meta a.comm,.thread .meta a.comm{color:var(--accent);font-weight:650}
+.card .meta a.author,.thread .meta a.author{color:var(--ink);font-weight:600}
+.card .meta a.author:hover,.thread .meta a.author:hover{color:var(--accent)}
+.card .meta a:hover,.thread .meta a:hover{text-decoration:underline}
 .card h3{font-size:18px;margin:6px 0 6px}
 .card h3 a:hover{color:var(--accent)}
 .excerpt{color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 [data-theme="dark"] .excerpt,.excerpt{color:var(--muted)}
-.preview{margin-top:10px;border-left:2px solid var(--line);padding:2px 0 2px 10px;font-size:13px;color:var(--muted)}
-.preview div{margin:3px 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.preview b{color:var(--ink);font-weight:600;margin-right:4px}
+.preview{margin-top:10px;border-left:2px solid var(--line);padding:2px 0 2px 10px;font-size:13px;color:var(--muted);background:color-mix(in srgb,var(--chip) 38%,transparent);border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+.preview div{margin:3px 0;padding-right:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.preview b{color:var(--ink);font-weight:600;margin-right:5px}
 .foot{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px;flex-wrap:wrap}
 .foot a{font-weight:650;color:var(--ink);padding:3px 0}
 .foot a:hover{color:var(--accent)}
-.tag{margin-left:auto;font-size:11px;letter-spacing:.4px;text-transform:uppercase;background:var(--chip);color:var(--muted);padding:3px 7px;border-radius:5px}
+.tag{margin-left:auto;font-size:11px;letter-spacing:.4px;text-transform:uppercase;background:var(--chip);color:var(--muted);padding:3px 8px;border-radius:6px}
+.tag:hover{background:var(--accent-soft);color:var(--accent)}
 .empty{text-align:center;padding:48px 16px;color:var(--muted)}
 .empty a{color:var(--accent);font-weight:650}
 
 /* thread page */
 .crumbs{font-size:13px;color:var(--muted);margin-bottom:10px}
 .crumbs a:hover{color:var(--accent)}
-.thread{overflow-wrap:anywhere;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.thread{overflow-wrap:anywhere;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow)}
 .thread h1{font-size:26px;margin:10px 0 12px}
 .thread .op{font-size:15.5px;line-height:1.65;white-space:pre-line}
-.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 4px;padding-top:14px;border-top:1px solid var(--line)}
+.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 4px;padding-top:14px;border-top:1px solid var(--line)}
 .actions .muted{font-size:13px;margin-left:auto}
 .thread h2{font-size:17px;margin:20px 0 6px}
 .comments{margin-top:6px}
 .comment{padding:10px 0 4px 12px;border-left:2px solid var(--line);margin-top:6px}
-.comment .cmeta{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
-.comment .cmeta b{color:var(--ink);font-weight:650}
+.comment:hover{border-left-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.comment .cmeta{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.comment .cmeta a.author{color:var(--ink);font-weight:650}
+.comment .cmeta a.author:hover{color:var(--accent);text-decoration:underline}
 .fold{border:0;background:none;color:var(--muted);padding:0 2px;font-family:var(--sans);font-size:12px}
 .fold:hover{color:var(--accent)}
 .comment .cbody p{margin:4px 0 6px;font-size:14.5px;line-height:1.6}
@@ -150,6 +162,33 @@ p{margin:0}
 .comment.collapsed{padding-bottom:0}
 .comment.collapsed .cmeta{opacity:.85}
 .comment.top{margin-top:14px;border-left-width:3px}
+
+/* profile & inhabitants directory */
+.profile{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+.profile-head{display:flex;gap:14px;align-items:flex-start}
+.profile-avatar{width:54px;height:54px;border-radius:14px;background:var(--chip);display:grid;place-items:center;font-size:28px;flex:none}
+.profile-head h1{font-size:25px;margin-bottom:2px}
+.profile-bio{margin-top:12px;font-size:15px;line-height:1.6;color:var(--ink)}
+.profile-stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.profile-stats b{color:var(--ink);font-size:15px;margin-right:4px;font-variant-numeric:tabular-nums}
+.section-h{font:600 11px var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}
+.reply-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;margin-bottom:8px;box-shadow:var(--shadow)}
+.reply-card:hover .reply-title{color:var(--accent)}
+.reply-title{font-family:var(--serif);font-weight:600;font-size:15px;margin:2px 0 5px;display:block}
+.reply-quote{font-size:14px;line-height:1.55;border-left:2px solid var(--line);padding-left:10px;color:var(--ink)}
+.people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.person-tile{display:flex;gap:11px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;box-shadow:var(--shadow)}
+.person-tile:hover{border-color:var(--accent)}
+.person-tile .dot{width:38px;height:38px;font-size:20px;border-radius:10px}
+.person-tile b{display:block;font-size:14.5px;line-height:1.25}
+.person-tile .bio{font-size:12.5px;color:var(--muted);margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.4}
+.filter-pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.filter-pills a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--muted)}
+.filter-pills a:hover{border-color:var(--accent);color:var(--ink)}
+.filter-pills a.active{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent);font-weight:600}
+.search-people{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.search-people a{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 11px 5px 7px;font-size:13px;box-shadow:var(--shadow)}
+.search-people a:hover{border-color:var(--accent)}
 
 /* modal (sign in only) */
 .modalback{position:fixed;inset:0;background:#1c1712a8;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
@@ -170,6 +209,7 @@ footer a{text-decoration:underline}
 @media (max-width:760px){
   .shell{grid-template-columns:minmax(0,1fr);padding:12px 12px 0;gap:12px}
   .side{display:none}
+  .mobile-communities{display:flex}
   .chips{display:flex}
   .bar{padding:10px 12px;gap:10px;flex-wrap:wrap}
   .bar .search{order:5;flex:1 0 100%;max-width:none;margin:0}
@@ -181,7 +221,7 @@ footer a{text-decoration:underline}
   .card{padding:12px;gap:9px}
   .card h3{font-size:16.5px}
   .score{min-width:26px}
-  .thread{padding:16px 14px;border-radius:0 0 0 0;margin:0 -12px}
+  .thread{padding:16px 14px;border-radius:0;margin:0 -12px}
   .thread h1{font-size:22px}
   .actions .muted{margin-left:0;width:100%}
   .modal{padding:18px}
@@ -251,12 +291,12 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 
   <aside class="rail" aria-label="Archive information">
     <div class="box"><h2>Daily dispatch · The Sabha Bulletin</h2><div class="heads" id="heads"></div></div>
-    <div class="box people"><h2>Around Aryavarta</h2>
-      <div><b>Vidura</b><span class="muted small">Hastinapura · Governance</span></div>
-      <div><b>Gargi's study circle</b><span class="muted small">Mithila · Philosophy</span></div>
-      <div><b>Caravan guild</b><span class="muted small">Taxila · Trade</span></div>
-      <div><b>Ekalavya</b><span class="muted small">Nishada lands · Archery</span></div>
-      <div><b>Narada</b><span class="muted small">Everywhere · Probably online</span></div>
+    <div class="box people"><h2>Around Aryavarta <a href="#/people">See all →</a></h2>
+      <a href="#/u/vidura_speaks"><span class="dot">📜</span><span><b>Vidura</b><span class="muted small">Hastinapura · Governance</span></span></a>
+      <a href="#/u/gargi_discusses"><span class="dot">🪷</span><span><b>Gargi's study circle</b><span class="muted small">Mithila · Philosophy</span></span></a>
+      <a href="#/r/traderoutes"><span class="dot">🐪</span><span><b>Caravan guild</b><span class="muted small">Taxila · Trade</span></span></a>
+      <a href="#/u/ekalavya"><span class="dot">🏹</span><span><b>Ekalavya</b><span class="muted small">Nishada lands · Archery</span></span></a>
+      <a href="#/u/narada_muni"><span class="dot">🎶</span><span><b>Narada</b><span class="muted small">Everywhere · Probably online</span></span></a>
     </div>
     <div class="box"><h2>A note on the setting</h2><p class="muted small">Vasuddit is an imagined social network set in the Mahabharata age. Historical and epic figures appear alongside fictional everyday inhabitants. Posts are fictional and are not quotations from scripture.</p></div>
   </aside>
@@ -274,7 +314,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     <div class="small" style="letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);font-weight:700">Temporal access office</div>
     <h2 id="signinTitle">Hold on. What era are you from?</h2>
     <p>Our records indicate that you have arrived from a future age. Unfortunately, account registration is only available to residents of the Dvapara Yuga.</p>
-    <p>Please travel back to the Common Era (CE), establish a suitably local identity, and try again. Until then, you are welcome to browse the archive. We regret the inconvenience caused by time itself.</p>
+    <p>Please return to the Dvapara Yuga, establish a suitably local identity, and try again. Until then, you are welcome to browse the archive. We regret the inconvenience caused by time itself.</p>
     <button class="btn primary" id="ackSignin" type="button">I understand (probably)</button>
   </div>
 </div>
@@ -297,7 +337,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   };
   const MAIN_NAV = [
     ['#/', '⌂', 'Home'], ['#/list/popular', '♨', 'Popular today'], ['#/list/latest', '◷', 'Latest'],
-    ['#/list/ama', '◉', 'Ask me anything'], ['#/list/dharma', '☸', 'Gita & Dharma']
+    ['#/list/ama', '◉', 'Ask me anything'], ['#/list/dharma', '☸', 'Gita & Dharma'], ['#/people', '◎', 'Inhabitants']
   ];
   const SORTS = [['rank', 'For you'], ['new', 'New'], ['controversial', 'Controversial']];
 
@@ -305,12 +345,26 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const slugOf = name => name.replace(/^r\//, '').toLowerCase();
-  const countAll = list => (list || []).reduce((n, c) => n + 1 + countAll(c.replies), 0);
+  const handleSlug = h => encodeURIComponent(String(h || '').replace(/^@/, ''));
+  const normComment = c => Array.isArray(c) ? { user: c[0], body: c[1], replies: [] } : c;
+  const countAll = list => (list || []).reduce((n, raw) => { const c = normComment(raw); return n + 1 + countAll(c.replies); }, 0);
   const newest = (a, b) => (b.pack - a.pack) || (b.index - a.index);
+  const authorLink = h => peopleByHandle.has(h)
+    ? `<a class="author" href="#/u/${handleSlug(h)}">${esc(h)}</a>`
+    : `<span>${esc(h)}</span>`;
+  function formatTime(rawTime, packDate) {
+    if (!rawTime) return packDate || 'In the archive';
+    if (!packDate) return rawTime;
+    if (rawTime.startsWith('Today · ')) return packDate + ' · ' + rawTime.slice(8);
+    if (rawTime.startsWith('Today')) return packDate + rawTime.slice(5);
+    if (rawTime.toLowerCase().includes(packDate.toLowerCase())) return rawTime;
+    return packDate + ' · ' + rawTime.toLowerCase();
+  }
 
-  let DATA = null;            // { posts, communities, people, headlines, edition }
+  let DATA = null;            // { posts, communities, people, headlines, edition, packCount }
   let byId = new Map();       // slug -> post
   let peopleByHandle = new Map();
+  let statsByHandle = new Map();
   let sort = 'rank';
   let lastKey = null;
   let loadError = false;
@@ -329,22 +383,50 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       thread: p.thread || [],
       pack: pi,
       index: i,
-      time: p.time || pack.date || 'In the archive'
+      packDate: pack.date || '',
+      time: formatTime(p.time, pack.date)
     })));
+    const headlines = packs.flatMap(pack => {
+      const pp = pack.posts || [];
+      return (pack.headlines || []).map(h => {
+        const hit = pp.find(p => p.title === h.title) || pp.find(p => p.community === h.section);
+        return { ...h, slug: hit ? hit.slug : null, date: pack.date || '' };
+      });
+    }).slice(-5).reverse();
+
     DATA = {
       posts,
       communities: world.communities || [],
       people: people.people || [],
-      headlines: packs.flatMap(p => p.headlines || []).slice(-5).reverse(),
-      edition: m.edition || 'Dvapara Yuga'
+      headlines,
+      edition: m.edition || 'Dvapara Yuga',
+      packCount: packs.length
     };
     byId = new Map(posts.map(p => [p.slug, p]));
     peopleByHandle = new Map(DATA.people.map(p => [p.handle, p]));
+    statsByHandle = new Map(DATA.people.map(p => [p.handle, { posts: [], replies: [], packs: new Set() }]));
+    const indexReplies = (list, post) => {
+      for (const raw of list || []) {
+        const c = normComment(raw);
+        const st = statsByHandle.get(c.user);
+        if (st) { st.replies.push({ body: c.body, post }); st.packs.add(post.pack); }
+        indexReplies(c.replies, post);
+      }
+    };
+    for (const post of posts) {
+      const st = statsByHandle.get(post.user);
+      if (st) { st.posts.push(post); st.packs.add(post.pack); }
+      indexReplies(post.thread, post);
+    }
+    for (const st of statsByHandle.values()) {
+      st.posts.sort(newest);
+      st.replies.sort((a, b) => newest(a.post, b.post));
+    }
     $('edition').textContent = 'Content archive · ' + posts.length + ' discussions · ' + DATA.edition + ' · ' + DATA.people.length + ' inhabitants · ' + packs.length + ' editions';
   }
 
   /* ---------- routing ---------- */
-  // Hash routes: #/ · #/t/<slug> · #/r/<community> · #/g/<group> · #/list/<key> · #/search?q=
+  // Hash routes: #/ · #/t/<slug> · #/r/<community> · #/g/<group> · #/list/<key> · #/u/<handle> · #/people[/<group>] · #/search?q=
   function parse() {
     const raw = location.hash.replace(/^#\/?/, '');
     const [path, query = ''] = raw.split('?');
@@ -356,11 +438,17 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     return { title: 'Not found', html: `<div class="empty"><h1>Not found</h1><p style="margin:10px 0 16px">${esc(message)}</p><a href="#/">← Back to the square</a></div>` };
   }
 
+  function flatten(list) {
+    return (list || []).flatMap(raw => { const c = normComment(raw); return [c.body, ...flatten(c.replies)]; });
+  }
   function matches(p, q) {
-    const hay = [p.title, p.body, p.user, p.community, p.role].join(' ') + ' ' + flatten(p.thread).join(' ');
+    const author = peopleByHandle.get(p.user);
+    const hay = [p.title, p.body, p.user, p.community, p.role, p.packDate, author ? author.name : ''].join(' ') + ' ' + flatten(p.thread).join(' ');
     return hay.toLowerCase().includes(q);
   }
-  function flatten(list) { return (list || []).flatMap(c => [c.body, ...flatten(c.replies)]); }
+  function matchPeople(q) {
+    return DATA.people.filter(p => [p.handle, p.name, p.occupation, p.location, p.bio].join(' ').toLowerCase().includes(q));
+  }
 
   function sorted(list) {
     const arr = [...list];
@@ -371,9 +459,11 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   }
 
   function feedView(r) {
-    let title, sub = '', list, defaultSort = 'rank', searchBox = false;
+    let title, sub = '', list, defaultSort = 'rank', searchBox = false, peopleHits = [];
     if (r.kind === 'home') {
-      title = "Today's conversations"; list = DATA.posts;
+      title = "Today's conversations";
+      sub = DATA.edition + ' · ' + DATA.packCount + ' editions in the archive';
+      list = DATA.posts;
     } else if (r.kind === 'r') {
       const c = DATA.communities.find(c => slugOf(c.name) === r.arg);
       if (!c) return notFound('That community is not in the archive.');
@@ -387,14 +477,19 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       title = L[0]; defaultSort = L[2];
       list = L[1] ? DATA.posts.filter(p => p.community === L[1]) : DATA.posts;
     } else if (r.kind === 'search') {
-      const q = (r.q.get('q') || '').trim().toLowerCase();
-      title = q ? 'Results for “' + r.q.get('q').trim() + '”' : 'Search';
+      const rawQ = (r.q.get('q') || '').trim();
+      const q = rawQ.toLowerCase();
+      title = rawQ ? 'Results for “' + rawQ + '”' : 'Search';
       list = q ? DATA.posts.filter(p => matches(p, q)) : [];
+      peopleHits = q ? matchPeople(q).slice(0, 8) : [];
       searchBox = true;
     } else {
       return notFound('This page is not part of the archive.');
     }
     if (r.kind === 'home') defaultSort = 'rank';
+    const peopleBar = peopleHits.length
+      ? `<div class="section-h">Inhabitants</div><div class="search-people">${peopleHits.map(p => `<a href="#/u/${handleSlug(p.handle)}"><span>${esc(p.avatar)}</span><b>${esc(p.name)}</b><span class="muted small">${esc(p.handle)}</span></a>`).join('')}</div>`
+      : '';
     return { title, defaultSort, html: `
       <div class="feedhead">
         <div><h1>${esc(title)}</h1>${sub ? `<div class="sub">${esc(sub)}</div>` : ''}</div>
@@ -402,18 +497,19 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
           ${SORTS.map(([k, label]) => `<button type="button" data-sort="${k}" aria-pressed="${sort === k}">${label}</button>`).join('')}
         </div>
       </div>
-      <div class="count">${searchBox && !r.q.get('q') ? 'Type in the search box above.' : list.length + ' discussion' + (list.length === 1 ? '' : 's')}</div>
+      <div class="count">${searchBox && !r.q.get('q') ? 'Type in the search box above.' : list.length + ' discussion' + (list.length === 1 ? '' : 's') + (peopleHits.length ? ' · ' + peopleHits.length + (peopleHits.length === 8 ? '+' : '') + ' matching people' : '')}</div>
+      ${peopleBar}
       <div class="feed">${list.length ? sorted(list).map(card).join('') : '<div class="empty">Nothing here yet. <a href="#/">Back to today’s conversations</a></div>'}</div>` };
   }
 
   function card(p) {
     const n = countAll(p.thread);
-    const top = (p.thread || []).slice(-2);
+    const top = (p.thread || []).slice(-2).map(normComment);
     return `
     <article class="card">
       <div class="score" title="${p.score} points"><span>▲</span><b>${p.score}</b></div>
       <div style="min-width:0;flex:1">
-        <div class="meta"><a href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span><span>${esc(p.user)}</span><span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span></div>
+        <div class="meta"><a class="comm" href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span>${authorLink(p.user)}<span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span></div>
         <h3><a href="#/t/${esc(p.slug)}">${esc(p.title)}</a></h3>
         <p class="excerpt">${esc(p.body)}</p>
         ${top.length ? `<div class="preview">${top.map(c => `<div><b>${esc(c.user)}</b>${esc(c.body)}</div>`).join('')}</div>` : ''}
@@ -425,7 +521,8 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     </article>`;
   }
 
-  function comment(c) {
+  function comment(raw) {
+    const c = normComment(raw);
     const person = peopleByHandle.get(c.user);
     const who = person ? person.occupation + ' · ' + person.location : 'resident';
     const kids = c.replies || [];
@@ -433,7 +530,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     <div class="comment">
       <div class="cmeta">
         <button class="fold" type="button" data-fold aria-expanded="true" aria-label="Collapse reply">[–]</button>
-        <b>${esc(c.user)}</b><span>${esc(who)}</span>
+        ${authorLink(c.user)}<span>${esc(who)}</span>
       </div>
       <div class="cbody">
         <p>${esc(c.body)}</p>
@@ -449,7 +546,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     return { title: p.title, html: `
       <nav class="crumbs"><a href="#/">Home</a> / <a href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a></nav>
       <article class="thread">
-        <div class="meta"><a href="#/r/${esc(slugOf(p.community))}" style="color:var(--accent);font-weight:650">${esc(p.community)}</a><span>·</span><span>${esc(p.user)}</span><span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span><span>·</span><span>▲ ${p.score}</span></div>
+        <div class="meta"><a class="comm" href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span>${authorLink(p.user)}<span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span><span>·</span><span>▲ ${p.score}</span></div>
         <h1>${esc(p.title)}</h1>
         <p class="op">${esc(p.body)}</p>
         <div class="actions">
@@ -462,6 +559,70 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       </article>` };
   }
 
+  function profileView(rawHandle) {
+    const handle = rawHandle.startsWith('@') ? rawHandle : '@' + rawHandle;
+    const person = peopleByHandle.get(handle);
+    if (!person) return notFound('No inhabitant with that handle is registered in the archive.');
+    const st = statsByHandle.get(handle) || { posts: [], replies: [], packs: new Set() };
+    const shownReplies = st.replies.slice(0, 30);
+    return { title: person.name + ' (' + person.handle + ')', html: `
+      <nav class="crumbs"><a href="#/">Home</a> / <a href="#/people">Inhabitants</a> / <span>${esc(person.handle)}</span></nav>
+      <section class="profile">
+        <div class="profile-head">
+          <div class="profile-avatar" aria-hidden="true">${esc(person.avatar || '◌')}</div>
+          <div style="min-width:0;flex:1">
+            <h1>${esc(person.name)}</h1>
+            <div class="muted small">${esc(person.handle)} · ${esc(person.occupation)} · ${esc(person.location)}</div>
+          </div>
+          <button class="btn" type="button" data-share-url="#/u/${handleSlug(person.handle)}">Copy link</button>
+        </div>
+        <p class="profile-bio">${esc(person.bio)}</p>
+        <div class="profile-stats">
+          <span><b>${st.posts.length}</b> ${st.posts.length === 1 ? 'post' : 'posts'}</span>
+          <span><b>${st.replies.length}</b> ${st.replies.length === 1 ? 'reply' : 'replies'}</span>
+          <span><b>${st.packs.size}</b> ${st.packs.size === 1 ? 'edition' : 'editions'}</span>
+          <a href="#/g/${esc(person.group)}" class="tag" style="margin-left:auto">${esc(GROUPS[person.group] || person.group)}</a>
+        </div>
+      </section>
+      ${st.posts.length ? `<div class="section-h">Discussions started (${st.posts.length})</div><div class="feed">${st.posts.map(card).join('')}</div>` : ''}
+      ${st.replies.length ? `<div class="section-h">Replies across the archive (${shownReplies.length}${st.replies.length > shownReplies.length ? ' of ' + st.replies.length : ''})</div>` +
+        shownReplies.map(r => `<a class="reply-card" href="#/t/${esc(r.post.slug)}">
+          <div class="meta"><span>${esc(r.post.community)}</span><span>·</span><span>${esc(r.post.time)}</span></div>
+          <span class="reply-title">${esc(r.post.title)}</span>
+          <div class="reply-quote">${esc(r.body)}</div>
+        </a>`).join('') : ''}
+      ${!st.posts.length && !st.replies.length ? '<div class="empty">No archived posts or replies yet.</div>' : ''}` };
+  }
+
+  function peopleView(groupArg) {
+    const filter = groupArg && GROUPS[groupArg] ? groupArg : null;
+    if (groupArg && !filter) return notFound('That group is not in the archive.');
+    const list = DATA.people
+      .filter(p => !filter || p.group === filter)
+      .map(p => {
+        const st = statsByHandle.get(p.handle) || { posts: [], replies: [] };
+        return { ...p, postCount: st.posts.length, replyCount: st.replies.length };
+      })
+      .sort((a, b) => (b.postCount + b.replyCount) - (a.postCount + a.replyCount) || a.name.localeCompare(b.name));
+    const pills = [['', 'All (' + DATA.people.length + ')'], ...Object.entries(GROUPS).map(([k, l]) => [k, l])]
+      .map(([k, l]) => `<a href="#/people${k ? '/' + k : ''}" class="${(k || null) === filter ? 'active' : ''}">${esc(l)}</a>`).join('');
+    return { title: filter ? 'Inhabitants · ' + GROUPS[filter] : 'Inhabitants', html: `
+      <div class="feedhead">
+        <div><h1>${esc(filter ? GROUPS[filter] : 'Inhabitants of Aryavarta')}</h1><div class="sub">${list.length} registered residents sorted by archive activity</div></div>
+      </div>
+      <div class="filter-pills" role="navigation" aria-label="Filter inhabitants">${pills}</div>
+      <div class="people-grid">${list.map(p => `
+        <a class="person-tile" href="#/u/${handleSlug(p.handle)}">
+          <span class="dot" aria-hidden="true">${esc(p.avatar || '◌')}</span>
+          <span style="min-width:0;flex:1">
+            <b>${esc(p.name)}</b>
+            <span class="muted small" style="display:block">${esc(p.handle)} · ${esc(p.occupation)}</span>
+            <span class="bio">${esc(p.bio)}</span>
+            <span class="muted small" style="display:block;margin-top:5px">${p.postCount} ${p.postCount === 1 ? 'post' : 'posts'} · ${p.replyCount} ${p.replyCount === 1 ? 'reply' : 'replies'}</span>
+          </span>
+        </a>`).join('')}</div>` };
+  }
+
   function render() {
     if (loadError) { $('view').innerHTML = '<div class="empty">The content archive could not be loaded. Please refresh the page.</div>'; return; }
     if (!DATA) return;
@@ -472,8 +633,12 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       window.scrollTo(0, 0);
       sort = r.kind === 'list' && LISTS[r.arg] ? LISTS[r.arg][2] : 'rank';
       lastKey = key;
+      closeDrawer();
     }
-    const out = r.kind === 't' ? threadView(r.arg) : feedView(r);
+    const out = r.kind === 't' ? threadView(r.arg)
+              : r.kind === 'u' ? profileView(r.arg)
+              : r.kind === 'people' ? peopleView(r.arg)
+              : feedView(r);
     $('view').innerHTML = out.html;
     document.title = (out.title ? out.title + ' · ' : '') + 'Vasuddit';
     markActive();
@@ -494,7 +659,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       .concat(DATA.communities.map(c => ['#/r/' + slugOf(c.name), c.name]))
       .map(([href, label]) => `<a href="${href}" data-nav="${href}">${label}</a>`).join('');
     $('drawerNav').innerHTML = '<div class="drawer-section">Vasuddit</div>' + MAIN_NAV.map(([href, ico, label]) => `<a href="${href}" data-nav="${href}"><span class="dot">${ico}</span>${label}</a>`).join('') + '<div class="drawer-section">Communities · ' + DATA.communities.length + '</div>' + DATA.communities.map(c => `<a href="#/r/${esc(slugOf(c.name))}" data-nav="#/r/${esc(slugOf(c.name))}"><span class="dot">${esc(c.icon)}</span><span><b>${esc(c.name)}</b><span class="cdesc">${esc(c.description)}</span></span></a>`).join('') + '<div class="drawer-section">Explore by life</div>' + Object.entries(GROUPS).map(([k,label]) => `<a href="#/g/${k}" data-nav="#/g/${k}">${label}</a>`).join('');
-    $('heads').innerHTML = DATA.headlines.map(h => `<a href="#/list/latest"><b>${esc(h.section)}</b>${esc(h.title)}</a>`).join('');
+    $('heads').innerHTML = DATA.headlines.map(h => `<a href="${h.slug ? '#/t/' + esc(h.slug) : '#/list/latest'}"><b>${esc(h.section)}${h.date ? `<span>${esc(h.date)}</span>` : ''}</b>${esc(h.title)}</a>`).join('');
   }
 
   function markActive() {
@@ -518,8 +683,10 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
     try { localStorage.setItem('vasuddit-theme', theme); } catch (e) {}
+    const label = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
     $('themeToggle').textContent = theme === 'dark' ? '☀' : '☾';
-    $('themeToggle').title = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+    $('themeToggle').title = label;
+    $('themeToggle').setAttribute('aria-label', label);
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = theme === 'dark' ? '#0b1219' : '#eaf0f5';
   }
@@ -546,6 +713,8 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     }
     const share = e.target.closest('[data-share]');
     if (share) { copyText(shareUrl(share.dataset.share), share); return; }
+    const shareHash = e.target.closest('[data-share-url]');
+    if (shareHash) { copyText(location.href.split('#')[0] + shareHash.dataset.shareUrl, shareHash); return; }
     const sortBtn = e.target.closest('[data-sort]');
     if (sortBtn) {
       sort = sortBtn.dataset.sort;
@@ -555,6 +724,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     }
     if (e.target.closest('#openCommunities')) { openDrawer(); return; }
     if (e.target.closest('#closeCommunities, #drawerBackdrop')) { closeDrawer(); return; }
+    if (e.target.closest('#drawerNav a')) { closeDrawer(); return; }
     if (e.target.closest('#signIn')) { $('signinModal').classList.add('show'); $('closeSignin').focus(); return; }
     if (e.target.closest('#closeSignin, #ackSignin')) { $('signinModal').classList.remove('show'); return; }
     if (e.target.closest('#surprise') && DATA && DATA.posts.length) {
