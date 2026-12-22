@@ -95,6 +95,9 @@ Every commenter must exist in `data/people.json`. Reuse a handle for the same pe
 
 ### Setting and tone
 
+- The world remains firmly in the Mahabharata age. Do not drift into modern institutions, technology, paperwork or idioms inside in-world posts.
+- Use period-appropriate equivalents: palm-leaf records, seals, messengers, guild hearings, public proclamations, grain allotments and copper payments.
+- The Reddit-like interface is only the presentation layer; the inhabitants must speak and act as people of the epic age.
 - All interface copy and content are in English.
 - Use the Mahabharata-age setting as inspiration, but do not present invented material as canonical scripture or historical fact.
 - Avoid conspicuously modern references, technology, internet terminology and modern bureaucratic jargon inside in-world posts. The Reddit-like interface is the framing device; the inhabitants should still sound like people of their setting.
@@ -145,9 +148,9 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-Describe what exists now. Git history records how it got here.
+The repository currently contains 15 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–003 are loaded in `data/manifest.json`. Every comment body is unique across the archive, and the validator enforces that.
+- **Packs.** Days 001–015 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 15 ordered content packs, and stable thread slugs. Run the validator after every content change.
 - **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
 - **Interface.** Three columns on desktop, a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
 - **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
