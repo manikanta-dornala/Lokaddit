@@ -171,3 +171,17 @@ Use this checklist for every new edition or any expansion of an existing one.
 9. **Let some threads go nowhere.** Some should end with a practical next step, some should stall, and some should stay unresolved.
 10. **Validate, then check the page.** Run `node scripts/validate-content.mjs`. Open the site, go to the new pack's threads by direct `#/t/<slug>` link, and check the sort tabs and the thread's collapse buttons.
 11. **Commit the pack as one change.** Include the pack file, `manifest.json`, and any new people. Don't edit old slugs; if an old thread needs an update, add a reply or a new post instead.
+
+## Pack-writing skill
+
+Use this procedure to write any new edition. It is the repeatable version of the checklist above.
+
+1. **Orient.** Read `data/manifest.json` for the latest day number, the last pack, and `data/people.json` for handles. Note open threads, running jokes and recurring objects.
+2. **Plan 6–8 posts.** Mix categories in every pack: one political or court fight, one quirk or event, one legend or superstition, one practical trade or village problem, one food or everyday post, one AMA or personal confession, and at least one post with a clear rude exchange. Spread the posts over several communities.
+3. **Assign voices.** Pick a handle whose occupation fits what the poster would notice. Each thread needs at least one disagreement, one insult or sharp reply, one tangent, and one short reaction next to a long reply.
+4. **Check handles first.** Before writing the pack file, compare every `user` in the planned pack against `data/people.json`. Map unknown handles to registered ones or register them. Never leave the check to the validator.
+5. **Write the pack** as `data/content/day-NNN.json` with stable ids (`dayNNN-001`) and unique slugs. Keep comment bodies unique across the archive.
+6. **Append the manifest** entry and update `edition`.
+7. **Validate** with `node scripts/validate-content.mjs`, then commit the pack, manifest and any new people as one commit, and push.
+
+Pacing: one pack per commit. Do not edit published packs to fit new ones.
