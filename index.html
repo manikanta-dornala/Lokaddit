@@ -59,9 +59,23 @@ p{margin:0}
 
 /* chips (mobile + quick links) */
 .chips{display:none;gap:6px;overflow-x:auto;padding:12px 16px 2px;scrollbar-width:none}
+.mobile-communities{display:none}
+.drawer-backdrop{display:none}
 .chips::-webkit-scrollbar{display:none}
 .chips a{white-space:nowrap;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px}
 .chips a.active{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-soft);font-weight:600}
+.mobile-communities{align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--surface)}
+.mobile-communities button{flex:none}
+.drawer-backdrop.show{display:block;position:fixed;inset:0;z-index:60;background:#10182099}
+.community-drawer{position:fixed;z-index:61;left:0;top:0;bottom:0;width:min(340px,88vw);overflow-y:auto;overscroll-behavior:contain;background:var(--surface);padding:calc(14px + env(safe-area-inset-top)) 14px calc(18px + env(safe-area-inset-bottom));box-shadow:12px 0 40px #0003;transform:translateX(-105%);transition:transform .22s ease}
+.community-drawer.show{transform:translateX(0)}
+.community-drawer .drawer-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.community-drawer .drawer-head strong{font:600 20px var(--serif)}
+.community-drawer .drawer-close{border:1px solid var(--line);background:var(--bg);border-radius:8px;min-width:40px;min-height:40px}
+.community-drawer .drawer-section{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:16px 8px 6px;font-weight:700}
+.community-drawer a{display:flex;gap:10px;align-items:center;padding:9px;border-radius:8px;min-height:44px}
+.community-drawer a:hover,.community-drawer a.active{background:var(--accent-soft);color:var(--accent)}
+.community-drawer .dot{width:30px;height:30px}
 
 /* layout */
 .shell{max-width:1200px;margin:0 auto;padding:18px;display:grid;grid-template-columns:200px minmax(0,1fr) 260px;gap:20px;align-items:start}
@@ -222,7 +236,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     <button class="btn primary" id="signIn" type="button">Sign in</button>
   </div>
 </header>
-<nav class="chips" id="chips" aria-label="Quick links"></nav>
+<nav class="chips" id="chips" aria-label="Quick links"></nav>\n<div class="mobile-communities"><button class="btn" id="openCommunities" type="button" aria-controls="communityDrawer" aria-expanded="false">☰ Communities</button><span class="muted small">Browse all communities</span></div>\n<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="community-drawer" id="communityDrawer" aria-label="Communities navigation" aria-hidden="true"><div class="drawer-head"><strong>Explore Vasuddit</strong><button class="drawer-close" id="closeCommunities" type="button" aria-label="Close communities">×</button></div><div id="drawerNav"></div></aside>
 
 <div class="shell">
   <aside class="side" aria-label="Site navigation">
@@ -477,7 +491,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     $('chips').innerHTML = [...MAIN_NAV.map(([href, , label]) => [href, label]), ...Object.entries(GROUPS).map(([k, l]) => ['#/g/' + k, l])]
       .concat(DATA.communities.map(c => ['#/r/' + slugOf(c.name), c.name]))
       .map(([href, label]) => `<a href="${href}" data-nav="${href}">${label}</a>`).join('');
-    $('heads').innerHTML = DATA.headlines.map(h => `<a href="#/list/latest"><b>${esc(h.section)}</b>${esc(h.title)}</a>`).join('');
+    $('drawerNav').innerHTML = '<div class="drawer-section">Vasuddit</div>' + MAIN_NAV.map(([href, ico, label]) => `<a href="${href}" data-nav="${href}"><span class="dot">${ico}</span>${label}</a>`).join('') + '<div class="drawer-section">Communities · ' + DATA.communities.length + '</div>' + DATA.communities.map(c => `<a href="#/r/${esc(slugOf(c.name))}" data-nav="#/r/${esc(slugOf(c.name))}"><span class="dot">${esc(c.icon)}</span><span><b>${esc(c.name)}</b><span class="cdesc">${esc(c.description)}</span></span></a>`).join('') + '<div class="drawer-section">Explore by life</div>' + Object.entries(GROUPS).map(([k,label]) => `<a href="#/g/${k}" data-nav="#/g/${k}">${label}</a>`).join('');\n    $('heads').innerHTML = DATA.headlines.map(h => `<a href="#/list/latest"><b>${esc(h.section)}</b>${esc(h.title)}</a>`).join('');
   }
 
   function markActive() {
@@ -513,7 +527,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     setTheme(saved || (dark ? 'dark' : 'light'));
   }
 
-  /* ---------- events ---------- */
+  function openDrawer() { $('communityDrawer').classList.add('show'); $('drawerBackdrop').classList.add('show'); $('communityDrawer').setAttribute('aria-hidden','false'); $('openCommunities').setAttribute('aria-expanded','true'); $('closeCommunities').focus(); }\n  function closeDrawer() { if (!$('communityDrawer')) return; $('communityDrawer').classList.remove('show'); $('drawerBackdrop').classList.remove('show'); $('communityDrawer').setAttribute('aria-hidden','true'); $('openCommunities').setAttribute('aria-expanded','false'); }\n\n  /* ---------- events ---------- */
   document.addEventListener('click', e => {
     const fold = e.target.closest('[data-fold]');
     if (fold) {
@@ -533,7 +547,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       $('view').innerHTML = feedView(r).html;
       return;
     }
-    if (e.target.closest('#signIn')) { $('signinModal').classList.add('show'); $('closeSignin').focus(); return; }
+    if (e.target.closest('#openCommunities')) { openDrawer(); return; }\n    if (e.target.closest('#closeCommunities, #drawerBackdrop')) { closeDrawer(); return; }\n    if (e.target.closest('#signIn')) { $('signinModal').classList.add('show'); $('closeSignin').focus(); return; }
     if (e.target.closest('#closeSignin, #ackSignin')) { $('signinModal').classList.remove('show'); return; }
     if (e.target.closest('#surprise') && DATA && DATA.posts.length) {
       const p = DATA.posts[Math.floor(Math.random() * DATA.posts.length)];
@@ -542,7 +556,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   });
 
   $('signinModal').addEventListener('click', e => { if (e.target === $('signinModal')) $('signinModal').classList.remove('show'); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') $('signinModal').classList.remove('show'); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('signinModal').classList.remove('show'); closeDrawer(); } });
 
   $('search').addEventListener('input', e => {
     const q = e.target.value.trim();
