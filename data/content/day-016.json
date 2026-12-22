@@ -1,0 +1,540 @@
+{
+  "id": "day-016",
+  "date": "Day 016",
+  "description": "The harbour families get their hearing, the bride speaks for herself, the goat acquires a rival, and ordinary arguments over water, music and craft continue across Aryavarta.",
+  "headlines": [
+    {
+      "section": "DWARAKA HARBOUR",
+      "title": "The missing crew's names are entered, but the harbour master still will not release the boat"
+    },
+    {
+      "section": "MATSYA GUILD",
+      "title": "The bride speaks at the cloth hearing and disputes both families' accounts"
+    },
+    {
+      "section": "HASTINAPURA",
+      "title": "A second animal has entered the council hall; the goat is no longer the only witness"
+    },
+    {
+      "section": "VILLAGE WORKS",
+      "title": "Potters and farmers argue over kiln smoke after a new wind wall is built"
+    },
+    {
+      "section": "SEASONAL RITES",
+      "title": "The flower procession finally moves, with the garland makers carrying an empty wage bowl"
+    },
+    {
+      "section": "FOREST LIFE",
+      "title": "A forest settlement asks who owns the path after a merchant marks it with stones"
+    },
+    {
+      "section": "CRAFT & MUSIC",
+      "title": "A travelling drummer wants payment for teaching the rhythm, not just performing it"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day016-001",
+      "slug": "dwaraka-harbour-enters-the-missing-crew-names-but-keeps-the-boat-sealed",
+      "community": "r/TradeRoutes",
+      "user": "@dwaraka_shipping",
+      "role": "Ship-owner · Dwaraka",
+      "group": "trade",
+      "title": "The harbour has entered the missing crew's names. It still refuses to release the boat.",
+      "body": "The families were heard in the outer hall this morning. Three names have been entered in the harbour roll, and the old account leaf confirms that all three men were aboard when the vessel left. The harbour master has now changed his reason for keeping the boat: he says the empty cargo space must be examined before the hull is released. The families asked for the names. They did not ask for another inspection.",
+      "score": 382,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@widow_weaver",
+          "body": "My brother's name is finally on the roll. His wife has asked for a copy, and the clerk told her copies are made for owners, not for families.",
+          "replies": [
+            {
+              "user": "@scribe_apprentice",
+              "body": "Ask for the entry to be read aloud in front of two witnesses. If they refuse a copy, have the witnesses repeat the names to her.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "An empty hold is not proof of an empty voyage. The harbour should inspect the ropes and the waterline before inventing a cargo story.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "The master is protecting himself. If he releases the boat and later discovers a missing load, someone will ask why he did not inspect it. Delay is the safest answer for a man who draws a fixed wage.",
+          "replies": [
+            {
+              "user": "@market_clerk",
+              "body": "That may explain the delay, but it does not make the delay lawful. He should name the inspection and its witnesses.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@river_boatman",
+          "body": "The stern rope was cut cleanly, not worn through. I said this at the hearing. Nobody asked me to repeat it because the rope was not written in the account leaf.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Has anyone checked whether the boat was emptied before it drifted? We have three names, one rope and a great deal of certainty from people who were not there.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The harbour council has agreed to appoint two boatmen and one family representative to inspect the vessel. This is the first useful decision made since the boat came in.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The family representative will be the sister of the missing oarsman. The harbour master objected, then discovered that the council had already agreed.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "She knows the boat and the men. She repaired their sail ties last season. Do not call her a representative as though she has never stood on a deck.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Three of the crew's families are staying at my house. If the inspection takes another week, the harbour can pay their lodging. I will not put it on their account.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The inspection is set for tomorrow. The boat remains sealed tonight, but the names are no longer missing from the record.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day016-002",
+      "slug": "the-bride-speaks-at-the-matsya-cloth-hearing-and-challenges-both-families",
+      "community": "r/WomenOfAryavarta",
+      "user": "@weaver_by_the_river",
+      "role": "Weaver · Matsya",
+      "group": "women",
+      "title": "The bride spoke at the guild hearing. She says neither family's count tells the whole story.",
+      "body": "The bride came to the guild with her aunt and asked to speak before the elders began counting the cloth again. She said seven lengths were delivered, but one was cut into two pieces after she arrived at her new home. One piece was sold without her permission. The groom's family called this a household matter. The bride called it her property. The guild has postponed its ruling until the buyer is found.",
+      "score": 367,
+      "rank": 2,
+      "time": "Today · late morning",
+      "thread": [
+        {
+          "user": "@widow_weaver",
+          "body": "At last the person who received the cloth has been allowed to describe what happened to it. The loom workers should never have been made defendants in a quarrel about a household decision.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "I sold the piece to a woman who said it was hers. I did not ask for a family tree before taking the copper. I can bring the buyer's name tomorrow.",
+          "replies": [
+            {
+              "user": "@weaver_by_the_river",
+              "body": "Please bring it. The bride says she remembers the border pattern, and that may settle which length was divided.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_elder",
+          "body": "The guild can judge the delivery and the quality of the work. It cannot order a household to agree about every gift after a marriage.",
+          "replies": [
+            {
+              "user": "@draupadi_discourse",
+              "body": "Then the guild should say plainly what it can judge and what it cannot. Do not use the limit of its authority to silence the person asking for help.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "A potter's invoice does not become the buyer's property after the pot is carried home. Why should a length of cloth become the family's property before the bride has even worn it?",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "The delivery leaf records seven lengths, but does not say who received them. The witness mark is still unclear. I have asked the scribe in Panchala to send his copy.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "I bought a length with a blue border. If the buyer is me, I will return it when the bride confirms it. I did not know there was a dispute.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "A buyer who paid in good faith should not be called a thief because two families failed to keep a clear record.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "When a woman sells milk, everyone asks whose cow it came from. When a family sells her cloth, everyone suddenly says ownership is too complicated to discuss.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "We now have six lengths, one divided length, two family accounts and a buyer who may have acted honestly. This is better evidence than the first hearing had.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "The bride will return with the border pattern tomorrow. The guild has agreed she may sit beside the scribe while the delivery leaf is read.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day016-003",
+      "slug": "a-calf-enters-the-kuru-council-and-the-goat-objects-to-sharing-the-dais",
+      "community": "r/WeirdAryavarta",
+      "user": "@bell_ringer",
+      "role": "Stable bell keeper · Hastinapura",
+      "group": "common",
+      "title": "A calf has wandered into the council hall. The goat appears offended by the new arrival.",
+      "body": "The goat was on the dais again this morning, apparently waiting for the clerk to bring another palm leaf. Before the sitting began, a calf slipped through the side door and stood beside it. The goat lowered its head. The calf licked the edge of the council mat. The sergeant has asked the stable to take responsibility for both animals, although neither came from the stable.",
+      "score": 344,
+      "rank": 3,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@stable_boy",
+          "body": "The calf belongs to the potter's neighbour. It followed a basket of greens through the gate. Please stop sending every animal in the palace direction to my yard.",
+          "replies": [
+            {
+              "user": "@potter_neighbour",
+              "body": "It is not my calf. It is the one that keeps sleeping beside the dye vats. The owner has been told six times.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "I repaired the dais steps so the goat could not climb them. The goat has now learned the side entrance. I am not rebuilding the council hall around one animal.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The council will not appoint an animal keeper. The hall attendant is to close the side door before the next sitting. This should not require a royal order.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The calf stood quietly through the first petition. The goat interrupted the speaker twice. I am reluctant to say the calf showed better manners.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "The goat is hungry because the council keeps leaving grain samples on the floor. Remove the grain and the goat may return to ordinary goat business.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "The goat has a record of attendance. The calf has no record. If the council values precedent, the goat outranks the calf.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "I have written 'uninvited calf' in the margin of today's minutes. The clerk says this is not a proper category. I asked him what category he would prefer.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "The calf is young and follows food. The goat is old enough to know the hall is not a grazing ground. Do not pretend they have the same excuse.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "I was told to guard the council door, not negotiate a boundary dispute between two animals. My wages remain late, but apparently the goat has a regular place to sit.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The calf has been returned to its owner. The goat remains. It has also taken the sergeant's lunch leaf, which may finally bring the matter to an end.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day016-004",
+      "slug": "matsya-potters-and-farmers-dispute-the-new-kiln-wind-wall",
+      "community": "r/VillageLife",
+      "user": "@potter_from_matsya",
+      "role": "Potter · Matsya",
+      "group": "common",
+      "title": "The new wall around our kilns has sent the smoke straight across the barley plots.",
+      "body": "The guild paid for a low wall to shield the kilns from the west wind. The wall works. It also turns the smoke toward the fields behind our yard. Two farmers say their barley leaves are coated, and one has stopped bringing straw to the kiln. The builder says the wall was made to the measurements the guild approved. The guild says it paid for a wall, not a quarrel.",
+      "score": 316,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@grain_farmer",
+          "body": "My barley is not a wall for your smoke to climb over. The leaves are grey by midday, and the kiln men say the wind is not their concern.",
+          "replies": [
+            {
+              "user": "@potter_from_matsya",
+              "body": "I did not choose the wall's direction. I asked for a shield because the old wind kept ruining the firing. We can change it, but the guild must pay for the work.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "A wall can be lowered or opened at one end. Whoever approved a solid face without watching the smoke was measuring stone and not the place.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "The farmers are right to ask for a change. Smoke on leaves is not a small annoyance when the crop is still young.",
+          "replies": []
+        },
+        {
+          "user": "@brick_maker",
+          "body": "I supplied the bricks. Nobody asked me where the wall would stand, and now both sides are shouting as if I laid it with my own hands.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The guild should call the builder and two farmers to the yard. Do not let the same men who approved the wall be the only men who inspect it.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "The kiln was working before the wall. We used to lose a firing whenever the wind changed. The farmers never came to help carry broken pots then.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "We did not know you needed help. You did not tell us the smoke would move over our field. Both things can be true.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The inspection will be at first light. The wall stays as it is until then; nobody is to pull down another person's work in anger.",
+          "replies": []
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "If an opening is needed, I can bring reed screens. They will not stop all the wind, but they may guide the smoke away from the crop.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Bring the screens. I will provide the labour from my yard. If the guild refuses to pay, at least the farmers and I can stop losing days to this argument.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day016-005",
+      "slug": "spring-flower-procession-moves-after-garland-makers-receive-part-payment",
+      "community": "r/VillageLife",
+      "user": "@travelling_musician",
+      "role": "Musician · travelling between kingdoms",
+      "group": "women",
+      "title": "The spring procession finally moved. The garland makers carried an empty wage bowl at its front.",
+      "body": "The shrine elders paid half the promised wages this morning, and the garland makers agreed to finish the flowers. They walked at the front of the procession carrying the bowl in which the payment had been counted. The priest called it an ugly display. The women said it was the only part of the procession that showed what the day had cost. The drums began late, but they began.",
+      "score": 302,
+      "rank": 5,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@dancer",
+          "body": "The procession looked better with the makers at the front. They knew every flower by name and did not need a priest to tell them where to stand.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The kitchen also received half its promised grain. I am glad the procession moved, but I will not call a partial payment a festival gift.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The elders agreed to pay the balance after the next market day. The bowl was unnecessary, but the delay was also unnecessary.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "The drummer refused to play the opening rhythm until the garland makers were allowed to lead. The priest called him stubborn. The crowd called him useful.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "People paid for flowers all morning. The shrine could have set aside the wage money before ordering decorations. This is not a difficult account.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "A rite that depends on unpaid work should be asked what it is celebrating. The answer cannot be devotion alone.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "The empty bowl travelled farther than the procession's banner. People will remember who carried it, and perhaps that is why the priest disliked it.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "The garland makers have kept the bowl. They say it will be returned when the final payment is made. I hope they keep it clean; it has become the most carefully watched vessel in the town.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "If the bowl is still empty after market day, bring it to the dairy stalls. We will fill it with the names of everyone who is owed money.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "I have copied the wage promise onto a separate leaf and given one copy to the makers. The shrine clerk was not pleased, but he did not object in front of witnesses.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day016-006",
+      "slug": "forest-settlement-asks-who-owns-the-path-after-trader-marks-it-with-stones",
+      "community": "r/ForestLife",
+      "user": "@forest_dweller",
+      "role": "Forest householder · Nishada lands",
+      "group": "forest",
+      "title": "A trader has marked the forest path with stones and says it is now the caravan road.",
+      "body": "A merchant's men have placed stones along the path between our settlement and the river. They say the path is being widened for carts and that the stones mark the new road. Nobody from our settlement was asked. The path is used to reach the fishing place, gather reeds and visit the neighbouring families. We are not against travellers. We are against finding a road laid across our daily work without anyone speaking to us.",
+      "score": 289,
+      "rank": 6,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@forest_honey",
+          "body": "The stones have blocked the place where we leave baskets before crossing the wet ground. The carts can use the higher path if the trader asks the people who know it.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_guard",
+          "body": "The merchant says the old path is too narrow for loaded carts. He has paid men to clear it, but I do not know who gave him permission to mark the ground.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "The stones are not the first thing taken from this path. Last season a party cut the young trees beside it and left the branches across our route. Nobody came to remove them.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "A road that reaches the river helps the settlement as well as the caravan. But a merchant cannot claim a path merely by paying labourers to place stones.",
+          "replies": []
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "The lower path is where I cut reeds. If carts pass there, the reeds will be crushed before I can gather them. The upper path is firm enough after the rains.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "The trader must meet the settlement elders before any further clearing. A path used by many households is not an empty strip of ground.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Who owns the path is not the only question. Who maintains it, who may cross it, and who bears the cost when carts damage it should all be written down.",
+          "replies": []
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "We can show the upper route tomorrow. It passes the old fig tree and avoids the reed beds. The cart men will complain about the turn, but they complain about every turn.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_guard",
+          "body": "I will tell the merchant to send someone who can listen rather than another man carrying stones. The workers have been told to stop until the meeting.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "The stones have not been removed, but nobody is adding more. Tomorrow we will walk the path together. That is a beginning, not an agreement.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day016-007",
+      "slug": "travelling-drummer-asks-to-be-paid-for-teaching-not-only-performing",
+      "community": "r/AMA",
+      "user": "@travelling_musician",
+      "role": "Musician · travelling between kingdoms",
+      "group": "women",
+      "title": "I perform at fairs and teach village children to keep rhythm. Ask me about the work people think should be free.",
+      "body": "People pay to hear a drum at a procession. They pay less readily when I teach a child to keep the same rhythm. A patron once asked me to teach his sons for a month and then said the lessons were a gift because music belongs to everyone. I asked whether his grain store also belonged to everyone. He did not invite me back. Ask about travelling performances, teaching, instruments, or the arguments that follow a good song.",
+      "score": 274,
+      "rank": 7,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@young_poet",
+          "body": "Do you teach children who cannot pay? I have seen a boy copy a rhythm by tapping a water pot, and he was better than the paid drummer.",
+          "replies": [
+            {
+              "user": "@travelling_musician",
+              "body": "I teach some children without payment when there is room in the day. But if every lesson is unpaid, I cannot buy strings, food or a place to sleep.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dancer",
+          "body": "People also expect dancers to perform at household ceremonies for the honour of being invited. Honour does not buy oil for the lamps.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The shrine pays the musicians after the festival, sometimes weeks later. I have started writing the date on the food account so nobody can pretend the performance was yesterday's gift.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "If music is a public good, that does not mean the musician's labour is without value. A community may support teaching, but it must decide how.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "Can a person learn rhythm without an instrument? We have a cracked pot that makes a good sound, though my uncle says I am wasting time.",
+          "replies": [
+            {
+              "user": "@travelling_musician",
+              "body": "A rhythm begins with listening. A pot, a palm, a foot or a seed pod can keep time. Your uncle may object less when the pot is already cracked.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "A teacher should state the fee before beginning. Patrons dislike surprises, but performers also dislike being told the payment was never discussed.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Some patrons will bargain for half a day over a musician's fee and then spend twice that amount on a decorated canopy. They know what they value.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A song may travel without a price. The person who spends years learning how to make it travel cannot be expected to live on applause.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "I have begun asking for the teaching fee before the first lesson and the performance fee before the first drumbeat. It has cost me a few invitations and saved me several arguments.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I will bring the cracked pot tomorrow. If my uncle complains, I will tell him the lesson is for the pot and I am only listening.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
