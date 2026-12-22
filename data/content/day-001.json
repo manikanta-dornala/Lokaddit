@@ -64,7 +64,163 @@
         [
           "@merchant_of_taxila",
           "Do not forget the palace may have fixed its own budget. Renegotiation is fair; demanding immediate payment from the treasury may not be simple."
-        ]
+        ],
+        {
+          "user": "@reed_cutter",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@herbalist",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@caravan_guard",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@wood_carver",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@widow_weaver",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@wood_carver",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@bull_trainer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@young_poet",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@tax_collector",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@village_healer",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_wife",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@oil_press_house",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@ferry_customer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@washer_at_ghat",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@river_boatman",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@seed_seller",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_buyer",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@archer_student",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@pilgrim",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@dharma_student",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@water_carrier",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@forest_hunter",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@cart_guard",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herd_woman",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@dye_maker",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@market_watch",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@weigh_scale",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@reed_cutter",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@innkeeper",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "the-price-of-clay-has-doubled-but-the-palace-still-wants-the-same-number-of-pots"
     },
@@ -111,7 +267,184 @@
         [
           "@janaka_reader",
           "The gathering in Mithila should hear this debate in person. Written arguments are useful, but so is cross-examination."
-        ]
+        ],
+        {
+          "user": "@copper_worker",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@tax_collector",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@forest_hunter",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@dye_maker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@horse_breeder",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@pilgrim",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@ferry_customer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@dancer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_student",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@market_woman",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@forest_gatherer",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@fisher_woman",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@fisher_child",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@grain_carrier",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_elder",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@young_guard",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@small_lender",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@grain_farmer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@market_watch",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@smith_apprentice",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@traveller_from_kashi",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@smith_apprentice",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@brick_maker",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@river_farmer",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@village_carpenter",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_master",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@dancer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@potter_son",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@forest_honey",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@dharma_debater",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@oil_press_house",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@temple_cook",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        }
       ],
       "slug": "if-knowledge-is-sacred-why-should-birth-determine-who-gets-to-learn-it"
     },
@@ -158,7 +491,210 @@
         [
           "@grain_seller_09",
           "Whatever the court decides, please keep the grain stores and tax offices functioning. We cannot eat succession arguments."
-        ]
+        ],
+        {
+          "user": "@widow_weaver",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@cattle_trader",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@dharma_debater",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@young_guard",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@loom_worker",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@village_elder",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@archer_mother",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@stone_mason",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@salt_trader",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@potter_neighbour",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@river_farmer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@copper_worker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@scribe_apprentice",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@pottery_buyer",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@bull_trainer",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@hermit_attendant",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@caravan_guard",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@herd_woman",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@fisher_woman",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@potter_neighbour",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@ferry_keeper",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@grain_miller",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@herbalist",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@weaver_master",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@caravan_guard",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_taxila",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@temple_cook",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@scribe_court",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@widow_weaver",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@grain_carrier",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@washer_at_ghat",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@village_healer",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@dye_maker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@scribe_wife",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "unpopular-opinion-bhishma-should-have-retired-from-advising-the-throne-decades-ago"
     },
@@ -205,7 +741,241 @@
         [
           "@skeptic_arya",
           "And who verifies the pass permits? A merchant's seal is not proof that the king issued it."
-        ]
+        ],
+        {
+          "user": "@ferry_keeper",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@young_poet",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_court",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@village_elder",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@market_woman",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@ferry_customer",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@washer_at_ghat",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@traveller_from_kashi",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@village_healer",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_taxila",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@weigh_scale",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@copper_worker",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@midwife_matsya",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@seed_seller",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_buyer",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@small_lender",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@cart_guard",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@temple_cook",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@dharma_student",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@scribe_court",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@reed_cutter",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@innkeeper",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@young_poet",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@dye_maker",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@brick_maker",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@herd_keeper",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@tax_collector",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@hermit_attendant",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@forest_hunter",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@stone_mason",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_healer",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@midwife_matsya",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@horse_breeder",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@travelling_musician",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@forest_honey",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@grain_carrier",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@market_woman",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@young_guard",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@forest_gatherer",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@archer_student",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@young_guard",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@stone_mason",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@small_lender",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@cart_repairer",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "gandhara-silk-prices-are-rising-here-is-what-the-caravan-reports-actually-say"
     },
@@ -252,7 +1022,163 @@
         [
           "@skeptic_arya",
           "I vote for a written lease. Make the sage explain the terms to the village council."
-        ]
+        ],
+        {
+          "user": "@pottery_buyer",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@dancer",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@midwife_matsya",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@scribe_taxila",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@fisher_child",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@grain_carrier",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@river_farmer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@market_woman",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@cart_repairer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@archer_student",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@potter_son",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@young_guard",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@small_lender",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dancer",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@brick_maker",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@loom_worker",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@market_woman",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@fisher_woman",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@potter_son",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@forest_honey",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@market_watch",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@village_carpenter",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@travelling_musician",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@cattle_trader",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@washer_at_ghat",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@dharma_debater",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@oil_press_house",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "there-is-a-sage-meditating-near-our-village-who-has-not-paid-rent-in-three-generations"
     },
@@ -299,7 +1225,184 @@
         [
           "@skeptic_arya",
           "And publish who gets admitted. A noble promise without a public list will invite favouritism."
-        ]
+        ],
+        {
+          "user": "@cattle_trader",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@salt_trader",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@grain_farmer",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@water_carrier",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@water_carrier",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@scribe_apprentice",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@pottery_buyer",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@scribe_court",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@potter_neighbour",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@archer_mother",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@bullock_driver",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@river_boatman",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@bullock_driver",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@bull_trainer",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@hermit_attendant",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@ferry_keeper",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@potter_guild_scribe",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@cattle_trader",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@caravan_guard",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_taxila",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@small_lender",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@grain_miller",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@tax_collector",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@wood_carver",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@young_poet",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@herd_keeper",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@scribe_court",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@widow_weaver",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@river_boatman",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@scribe_wife",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@ferry_customer",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@seed_seller",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        }
       ],
       "slug": "i-am-karna-ask-me-about-archery-leadership-charity-or-what-it-means-to-be-judged-before-you-are-heard"
     },
@@ -346,7 +1449,210 @@
         [
           "@madhava_disciple",
           "Nor does it mean that success is guaranteed. One must act well even when the result is uncertain."
-        ]
+        ],
+        {
+          "user": "@smith_apprentice",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@village_healer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_wife",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@forest_gatherer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@seed_seller",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_buyer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@reed_cutter",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@weigh_scale",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weaver_master",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@dharma_student",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@water_carrier",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@village_healer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@cart_guard",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@temple_cook",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@copper_worker",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@dye_maker",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@market_watch",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@potter_guild_scribe",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@forest_hunter",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@stone_mason",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@archer_mother",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@herd_keeper",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_student",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@pilgrim",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@dancer",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@brick_maker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@midwife_matsya",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@horse_breeder",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_elder",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@forest_gatherer",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@fisher_child",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@horse_breeder",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@market_watch",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@small_lender",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@cart_repairer",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@water_carrier",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@archer_student",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "does-the-gita-teach-detachment-or-are-we-confusing-it-with-not-caring"
     },
@@ -393,7 +1699,241 @@
         [
           "@draupadi_discourse",
           "Do not let the discussion become whether you are worthy. The authority must explain the rule it claims to enforce."
-        ]
+        ],
+        {
+          "user": "@forest_gatherer",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@market_woman",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@forest_gatherer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@dharma_debater",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@grain_miller",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@young_guard",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@small_lender",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@cart_repairer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@cart_repairer",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@smith_apprentice",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@traveller_from_kashi",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@tax_collector",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@brick_maker",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@loom_worker",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@village_carpenter",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_master",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@weaver_buyer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@loom_worker",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@dharma_debater",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@oil_press_house",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@grain_miller",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@travelling_musician",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@archer_mother",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@salt_trader",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@scribe_apprentice",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@grain_farmer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@village_elder",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@river_farmer",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_apprentice",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@forest_honey",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@hermit_attendant",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@bullock_driver",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@forest_gatherer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@river_boatman",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@fisher_woman",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@ferry_keeper",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@reed_cutter",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@potter_guild_scribe",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@herd_woman",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "the-market-inspector-says-women-cannot-hold-the-stall-licence-in-our-town-is-this-actually-a-law"
     },
@@ -440,7 +1980,163 @@
         [
           "@court_observer",
           "I will ask the palace whether there is a date for the next review. A statement that merely repeats the problem is not enough."
-        ]
+        ],
+        {
+          "user": "@stone_mason",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@potter_neighbour",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@river_farmer",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@herd_woman",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@bull_trainer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@hermit_attendant",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@salt_trader",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@bullock_driver",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@herd_woman",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@fisher_woman",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@loom_worker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@ferry_keeper",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@potter_guild_scribe",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@grain_miller",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@herbalist",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@pilgrim",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@market_woman",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@scribe_court",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@widow_weaver",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@cart_guard",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@wood_carver",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_taxila",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@washer_at_ghat",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@village_healer",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@widow_weaver",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@scribe_wife",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@ferry_customer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "can-we-talk-about-how-badly-soldiers-are-paid-when-they-are-not-on-campaign"
     },
@@ -487,7 +2183,184 @@
         [
           "@hastinapura_guard",
           "Please do not let him learn the sound of the treasury chest. We already have enough trouble getting a response."
-        ]
+        ],
+        {
+          "user": "@cart_guard",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@weigh_scale",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@copper_worker",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@weigh_scale",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@salt_trader",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@cart_guard",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@temple_cook",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@herbalist",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@dharma_student",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@reed_cutter",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@innkeeper",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@pottery_buyer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@dye_maker",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@market_watch",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@herd_keeper",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@tax_collector",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@village_carpenter",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@midwife_matsya",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@horse_breeder",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@fisher_child",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@pilgrim",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@grain_carrier",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@market_woman",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@innkeeper",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@forest_gatherer",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@fisher_child",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dancer",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@archer_student",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@young_guard",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@scribe_wife",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        }
       ],
       "slug": "my-horse-refuses-to-move-unless-i-compliment-him-first-advice"
     },
@@ -538,7 +2411,210 @@
         [
           "@skeptic_arya",
           "And if the rule is written and discriminatory? Then the question moves from the clerk to the authority that made it."
-        ]
+        ],
+        {
+          "user": "@washer_at_ghat",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@cart_repairer",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@archer_student",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@dancer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@potter_son",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@brick_maker",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@loom_worker",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@temple_cook",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@smith_apprentice",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@seed_seller",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@potter_son",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@forest_honey",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@wood_carver",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@village_carpenter",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_master",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@travelling_musician",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@cattle_trader",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@bull_trainer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@water_carrier",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@grain_farmer",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@village_elder",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@oil_press_house",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@archer_mother",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@archer_mother",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@pottery_buyer",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@potter_neighbour",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@archer_student",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@river_farmer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_apprentice",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@river_boatman",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@bull_trainer",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@forest_hunter",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@potter_guild_scribe",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@herd_woman",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@weigh_scale",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@fisher_woman",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "i-am-draupadi-ask-me-about-court-life-politics-public-responsibility-and-being-discussed-by-people-who-were-not-there"
     },
@@ -585,7 +2661,241 @@
         [
           "@dwaraka_shipping",
           "Storage near the river could help, but only if transport to the town market is dependable."
-        ]
+        ],
+        {
+          "user": "@herbalist",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@bullock_driver",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@river_boatman",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@weaver_master",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@archer_student",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@ferry_keeper",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@potter_guild_scribe",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@grain_carrier",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@herd_woman",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@wood_carver",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@caravan_guard",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_taxila",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@dye_maker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@grain_miller",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@herbalist",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@smith_apprentice",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@wood_carver",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@young_poet",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@ferry_customer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@scribe_wife",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@ferry_customer",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@fisher_woman",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@washer_at_ghat",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weaver_master",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@weaver_buyer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@weigh_scale",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@grain_farmer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@copper_worker",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@seed_seller",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@copper_worker",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@water_carrier",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@cart_guard",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@smith_apprentice",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@market_watch",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@reed_cutter",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@dancer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@innkeeper",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_student",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@stone_mason",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@herd_keeper",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@temple_cook",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@tax_collector",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@forest_hunter",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "a-question-for-economists-why-does-grain-get-expensive-exactly-when-farmers-are-selling-it-cheaply"
     },
@@ -632,7 +2942,163 @@
         [
           "@court_observer",
           "Several advisers have asked for the payment ledger to be reviewed before the next council."
-        ]
+        ],
+        {
+          "user": "@bullock_driver",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@dharma_student",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@water_carrier",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": [
+                {
+                  "user": "@hermit_attendant",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@dye_maker",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@market_watch",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@travelling_musician",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@reed_cutter",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
+          "replies": [
+            {
+              "user": "@forest_hunter",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@stone_mason",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@young_guard",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@herd_keeper",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@tax_collector",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
+          "replies": [
+            {
+              "user": "@pilgrim",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@dancer",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@stone_mason",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@grain_miller",
+          "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
+          "replies": [
+            {
+              "user": "@forest_gatherer",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@fisher_child",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@copper_worker",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@grain_carrier",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
+          "replies": [
+            {
+              "user": "@small_lender",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@cart_repairer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@caravan_guard",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@archer_student",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@young_guard",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "a-ruler-who-cannot-distinguish-pride-from-necessity-is-unfit-to-rule"
     },
@@ -679,7 +3145,184 @@
         [
           "@skeptic_arya",
           "I support open debate, but I also want the same standards of preparation for every speaker."
-        ]
+        ],
+        {
+          "user": "@grain_farmer",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@smith_apprentice",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@traveller_from_kashi",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": [
+                {
+                  "user": "@washer_at_ghat",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@dye_maker",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@village_carpenter",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@weaver_master",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@ferry_keeper",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@potter_son",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@dharma_debater",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@oil_press_house",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@village_elder",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@travelling_musician",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@cattle_trader",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@stone_mason",
+          "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
+          "replies": [
+            {
+              "user": "@archer_mother",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@salt_trader",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@traveller_from_kashi",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
+          "replies": [
+            {
+              "user": "@river_farmer",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@scribe_apprentice",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@midwife_matsya",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@pottery_buyer",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
+          "replies": [
+            {
+              "user": "@hermit_attendant",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@bullock_driver",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@dharma_student",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@river_boatman",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            },
+            {
+              "user": "@bull_trainer",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
+          "replies": [
+            {
+              "user": "@fisher_woman",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@ferry_keeper",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@young_poet",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        }
       ],
       "slug": "women-in-philosophical-debate-why-are-we-still-treated-as-a-novelty"
     },
@@ -726,7 +3369,210 @@
         [
           "@grain_seller_09",
           "Please settle this before he starts borrowing grain against the next harvest."
-        ]
+        ],
+        {
+          "user": "@forest_honey",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@herd_woman",
+              "body": "That may be true for the capital, but the district officers do not always follow the same practice.",
+              "replies": []
+            },
+            {
+              "user": "@fisher_woman",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": [
+                {
+                  "user": "@herd_keeper",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@grain_miller",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            },
+            {
+              "user": "@herbalist",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": [
+                {
+                  "user": "@seed_seller",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@caravan_guard",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@scribe_court",
+              "body": "Fair objection. I have changed my view on the narrow point, though not on the larger question.",
+              "replies": []
+            },
+            {
+              "user": "@widow_weaver",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": [
+                {
+                  "user": "@scribe_taxila",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@wood_carver",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@young_poet",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@cart_guard",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@washer_at_ghat",
+              "body": "This is why a public register matters. We should not have to rely on a cousin who knows a clerk.",
+              "replies": []
+            },
+            {
+              "user": "@village_healer",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": [
+                {
+                  "user": "@river_farmer",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@salt_trader",
+          "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
+          "replies": [
+            {
+              "user": "@copper_worker",
+              "body": "Please do not speak for all workers. The people in my lane have different arrangements and different risks.",
+              "replies": []
+            },
+            {
+              "user": "@seed_seller",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": [
+                {
+                  "user": "@potter_son",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@weaver_buyer",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
+          "replies": [
+            {
+              "user": "@temple_cook",
+              "body": "An update: I asked the scribe this morning. The answer was not encouraging, but at least it is now in writing.",
+              "replies": []
+            },
+            {
+              "user": "@dharma_student",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": [
+                {
+                  "user": "@market_woman",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@water_carrier",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": []
+            },
+            {
+              "user": "@cart_guard",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
+          "replies": [
+            {
+              "user": "@innkeeper",
+              "body": "That is not quite what I meant. I am asking who has to bear the cost when the arrangement fails.",
+              "replies": []
+            },
+            {
+              "user": "@dye_maker",
+              "body": "I disagree with the assumption that every household can wait. Some of us must sell before sunset to buy tomorrow's grain.",
+              "replies": [
+                {
+                  "user": "@market_watch",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
+          "replies": [
+            {
+              "user": "@tax_collector",
+              "body": "We tried that in our settlement. It worked until the person keeping the records left town.",
+              "replies": []
+            },
+            {
+              "user": "@forest_hunter",
+              "body": "Can you share the actual wording? I would rather read the rule than argue about what someone remembers.",
+              "replies": [
+                {
+                  "user": "@washer_at_ghat",
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                }
+              ]
+            },
+            {
+              "user": "@stone_mason",
+              "body": "Several people here are treating a rumour as a decision. Has the council actually issued anything?",
+              "replies": []
+            }
+          ]
+        }
       ],
       "slug": "my-cousin-says-the-dice-are-blessed-by-fortune-i-think-he-is-just-very-good-at-cheating"
     }
