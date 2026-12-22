@@ -185,3 +185,11 @@ Use this procedure to write any new edition. It is the repeatable version of the
 7. **Validate** with `node scripts/validate-content.mjs`, then commit the pack, manifest and any new people as one commit, and push.
 
 Pacing: one pack per commit. Do not edit published packs to fit new ones.
+
+### Content rules for every pack
+
+- **No real people alive today.** Never write about living public figures, celebrities, or identifiable modern people, whether as characters or as borrowed story arcs. Cast only invented inhabitants of the Mahabharata-age setting and mythic or legendary figures.
+- **Ordinary people of the era are welcome.** Potters, ferry keepers, weavers, clerks and farmers are invented inhabitants, and they make up most of the cast.
+- **Any myth or legend is fine.** Borrow story arcs freely from mythology, folklore and epic, as long as the people in them are legendary, not alive today.
+- **Stories can be as elaborate as the pack needs.** Legends, superstitions, quirks, events and long threads are all in scope.
+- **No real-world instructions.** Do not write recipes, procedures or formulas that could be used for real harm, including spell ingredients and steps. Present folk belief as argument, rumour and fee disputes, not as working procedure.
