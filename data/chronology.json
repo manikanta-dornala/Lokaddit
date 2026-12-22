@@ -1,0 +1,51 @@
+{
+  "title": "Vasuddit Chronology Ledger",
+  "version": 1,
+  "purpose": "Internal continuity reference for the fictional archive. This is not a claim that every regional Mahabharata tradition uses one identical chronology.",
+  "current_archive_position": {
+    "label": "Open-ended Kuru age, before the great war",
+    "status": "Provisional",
+    "known_from_published_archive": [
+      "Hastinapura remains an active Kuru court with Vidura, Bhishma and the Kuru princes participating in public affairs.",
+      "Krishna, Arjuna and Draupadi are already known public figures in the archive.",
+      "Indraprastha exists as a Pandava centre.",
+      "No dice-hall catastrophe, forest exile, peace mission immediately preceding war, Kurukshetra battle or post-war succession has been established as having occurred in the published archive."
+    ],
+    "guardrail": "Do not assume an exact year, season or sequence beyond what published packs establish. Never write a future epic event as past history. When uncertain, keep a story local, reported, disputed or undated."
+  },
+  "event_tracks": [
+    {
+      "id": "kuru-lineage",
+      "label": "Kuru lineage and succession",
+      "events": [
+        {"id":"shantanu-ganga","event":"Shantanu's marriage to Ganga and the birth of Devavrata","status":"legendary-past"},
+        {"id":"bhishma-vow","event":"Devavrata's vow and name Bhishma","status":"legendary-past"},
+        {"id":"satyavati-vyasa","event":"Satyavati, Vyasa and the continuation of the Kuru line","status":"legendary-past"},
+        {"id":"pandava-kaurava-generation","event":"Birth and upbringing of the Pandavas and Kauravas","status":"legendary-past"}
+      ]
+    },
+    {
+      "id": "pandava-public-life",
+      "label": "Pandava public life",
+      "events": [
+        {"id":"education","event":"Training under Drona and the princes' education","status":"legendary-past"},
+        {"id":"draupadi-swayamvara","event":"Draupadi's swayamvara and marriage","status":"legendary-past"},
+        {"id":"indraprastha","event":"Establishment of Indraprastha","status":"established-in-archive"},
+        {"id":"rajasuya","event":"Rajasuya and its political consequences","status":"not-yet-established-in-archive"},
+        {"id":"dice-hall","event":"Dice-hall episode and its consequences","status":"not-yet-established-in-archive"},
+        {"id":"forest-exile","event":"Forest exile and associated encounters","status":"not-yet-established-in-archive"},
+        {"id":"diplomacy","event":"Final diplomacy before war","status":"not-yet-established-in-archive"},
+        {"id":"kurukshetra","event":"Kurukshetra war","status":"not-yet-established-in-archive"},
+        {"id":"aftermath","event":"War aftermath and later succession","status":"not-yet-established-in-archive"}
+      ]
+    }
+  ],
+  "continuity_rules": [
+    "The status labels describe the current archive, not a universal scholarly chronology.",
+    "A legendary-past event may be recalled in a story, song, debate or family account; do not imply a character witnessed it unless their biography supports that.",
+    "For future events, use anticipation, rumour or foreshadowing only when appropriate; do not reveal outcomes.",
+    "Track where recurring characters plausibly are. Do not place a person in two distant locations at once without a journey or messenger explanation.",
+    "When traditions differ, label the account as one telling, regional version, bardic account or disputed interpretation.",
+    "Vasuddit-invented incidents must be clearly fictional within the project and must not be passed off as canonical scripture."
+  ]
+}
