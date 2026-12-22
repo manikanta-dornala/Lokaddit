@@ -1,0 +1,436 @@
+{
+  "id": "day-032",
+  "date": "Day 032",
+  "description": "The ferry landing repair begins under public scrutiny, loom apprentices press their claim to the pattern book, a festival kitchen runs short of oil, and fresh arguments emerge over a strange forest crossing, royal horsekeeping and an old river legend.",
+  "headlines": [
+    {
+      "section": "r/TradeRoutes",
+      "title": "The ferry landing finally has workers. The toll board still has no end date."
+    },
+    {
+      "section": "r/WomenOfAryavarta",
+      "title": "Three loom apprentices have signed the request. The guild master has answered with a locked chest."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "Festival kitchen has enough rice for everyone and oil for approximately half a lamp."
+    },
+    {
+      "section": "r/OmensAndDreams",
+      "title": "The footprints at the dry stream have appeared again, this time facing the other way."
+    },
+    {
+      "section": "r/KuruPolitics",
+      "title": "Stable workers ask why a royal horse receives more regular grain than the men who feed it."
+    },
+    {
+      "section": "r/Dharma",
+      "title": "A river story says the water remembers every promise made on its bank. Does anyone know the oldest telling?"
+    },
+    {
+      "section": "r/AMA",
+      "title": "I repair water clocks and would like people to stop blaming the sun when theirs are badly made."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day032-001",
+      "slug": "ferry-landing-repair-begins-but-toll-board-has-no-end-date",
+      "community": "r/TradeRoutes",
+      "user": "@ferry_keeper",
+      "role": "Ferry keeper · Yamuna crossing",
+      "group": "trade",
+      "title": "The ferry landing finally has workers. The toll board still has no end date.",
+      "body": "Two masons arrived this morning and began lifting the cracked stones. The guild has posted the amount collected since the extra cart measure began, which is more than I expected. It has not posted the repair cost or the day the extra charge will end. A cart owner says he will refuse to pay tomorrow. I told him to argue with the board, not the boat.",
+      "score": 476,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@tax_collector",
+          "body": "The collected amount is correct. I have asked the district office for the repair estimate and the wording for ending the levy.",
+          "replies": [
+            {
+              "user": "@caravan_accountant",
+              "body": "Put the estimate beside the collection tally. Otherwise the public can check only half the account.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "The masons are repairing the landing. Who is clearing the approach mud? My cart sank to its axle yesterday.",
+          "replies": [
+            {
+              "user": "@cart_repairer",
+              "body": "I can bring gravel after the next load of timber arrives. The road crew says the timber cart has priority.",
+              "replies": [
+                {
+                  "user": "@bullock_driver",
+                  "body": "The timber cart is the one that sank in the same mud. Excellent planning.",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "A levy should end when the stated work is complete, not when the clerk remembers to remove it.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "I saw the first stone lifted. That is more progress than last week's argument produced.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The board now has a tally, a mason's name and no completion date. We have advanced from mystery to incomplete arithmetic.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "I will leave the board visible at both ends. If anyone covers it with a garland again, I am charging the garland for passage.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day032-002",
+      "slug": "three-loom-apprentices-sign-pattern-book-petition",
+      "community": "r/WomenOfAryavarta",
+      "user": "@loom_worker",
+      "role": "Loom worker · Matsya river settlements",
+      "group": "women",
+      "title": "Three loom apprentices have signed the request. The guild master has answered with a locked chest.",
+      "body": "We brought our request to the guild meeting. The master agreed that apprentices may inspect the pattern book while a senior weaver is present, but refused to let us make copies of any design. He says the book contains work paid for by several households. We asked for a list of which patterns belong to whom. He called that an unreasonable burden. Apparently writing down ownership is harder than guarding a chest.",
+      "score": 439,
+      "rank": 2,
+      "time": "Today · late morning",
+      "thread": [
+        {
+          "user": "@weaver_master",
+          "body": "The guild is not refusing instruction. We are protecting commissioned designs from being sold by someone who did not pay for them.",
+          "replies": [
+            {
+              "user": "@loom_worker",
+              "body": "Then mark the commissioned designs. Why should every page be hidden because some pages have an owner?",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "A list of ownership is not an unreasonable burden. It is the least the guild can do if it expects workers to respect those claims.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "The senior men take the book to their houses. Is there a witness there, or does the rule become flexible when the reader is familiar?",
+          "replies": [
+            {
+              "user": "@weaver_master",
+              "body": "That practice will also be reviewed. I will not pretend it has been consistent.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A restriction can be justified, but it must be stated in terms that apply to everyone. Custom is not an explanation.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "If the designs are valuable, pay someone to make a proper register. The guild spends more on festival banners than on its own records.",
+          "replies": []
+        },
+        {
+          "user": "@loom_worker",
+          "body": "We have agreed to inspect the book together on the next market day. We will record the titles we are allowed to see and the ones kept from us.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day032-003",
+      "slug": "festival-kitchen-has-rice-but-not-enough-oil",
+      "community": "r/VillageLife",
+      "user": "@temple_cook",
+      "role": "Temple cook · Panchala",
+      "group": "women",
+      "title": "Festival kitchen has enough rice for everyone and oil for approximately half a lamp.",
+      "body": "The household donations arrived in good order: rice, lentils, greens and more jaggery than we can use. The oil jars are another matter. Two donors promised oil and sent sesame instead, apparently believing we can press it between stirring the pots. The festival begins tomorrow. If anyone knows a local press that can take a small urgent order, send the name. And please stop bringing me decorative gourds.",
+      "score": 398,
+      "rank": 3,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@oil_press_house",
+          "body": "We can press a small batch tonight, but the sesame must be clean. Last time someone brought seed mixed with pebbles and blamed my wooden press.",
+          "replies": [
+            {
+              "user": "@temple_cook",
+              "body": "I will send the clean sack with my nephew. He has been warned not to taste the offering on the way.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "I can lend two jars until the market opens. Return them after the festival; I am not asking for a donation.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "The oil donors may have misunderstood the request, but the kitchen should not have to solve their misunderstanding without help.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "I have jars. I do not have oil. Please do not ask me to make a jar shaped like a lamp and call it a contribution.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "The musicians were told there would be a meal after the evening performance. Is the kitchen still expecting us?",
+          "replies": [
+            {
+              "user": "@temple_cook",
+              "body": "Yes. You will eat. If the oil runs short, the lamps will be fewer, not the plates.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_watch",
+          "body": "The decorative gourds are now being sold outside the temple by the person who brought them. A new trade has emerged.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day032-004",
+      "slug": "dry-stream-footprints-return-facing-the-opposite-bank",
+      "community": "r/OmensAndDreams",
+      "user": "@forest_dweller",
+      "role": "Forest settlement resident · Nishada lands",
+      "group": "forest",
+      "title": "The footprints at the dry stream have appeared again, this time facing the other way.",
+      "body": "We returned to the sal grove at first light. The old prints were faint, but a fresh line crossed the same dry stream bed in the opposite direction. This time there were marks on both banks, though none in the middle. The hunter says the rock shelf explains it. My aunt says the grove keeper is walking back. I would like the grove keeper to start paying for the firewood we keep leaving as an offering.",
+      "score": 367,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@forest_hunter",
+          "body": "I found a narrow ledge under the western bank too. A person could cross by stepping on stone. The middle is hard rock, not dust.",
+          "replies": [
+            {
+              "user": "@forest_dweller",
+              "body": "Then why did the prints begin again several paces from the ledge? I am not saying spirit. I am saying your explanation has a missing part.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "In the version told by my grandmother, the grove keeper leaves no prints when the stream is dry. That is a story from our settlement, not proof of anything.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "The direction changed. Did anyone see the person who made the second line, or are we still studying marks after the fact?",
+          "replies": []
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "I found a broken reed near the western bank. It is the same kind used in the fish traps, not something from the deep grove.",
+          "replies": [
+            {
+              "user": "@fisher_woman",
+              "body": "Those reeds are cut by the lower bend. Someone from the river may be walking through there.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A mystery becomes less mysterious when someone admits there is a path they have not checked.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I am not selling a charm for this. I would, however, like to know whether the firewood offering is being counted.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day032-005",
+      "slug": "stable-workers-question-royal-horse-grain-allowance",
+      "community": "r/KuruPolitics",
+      "user": "@stable_boy",
+      "role": "Stable hand · Hastinapura",
+      "group": "common",
+      "title": "Stable workers ask why a royal horse receives more regular grain than the men who feed it.",
+      "body": "The stable stores have a separate measure for the royal horses, and no one disputes that they need good feed. But our wage allotment has been delayed twice while the horse grain arrived on the appointed day. We asked the quartermaster whether the same messenger could carry our pay notice. He said the stores are separate. The horse has not been asked to wait for an explanation.",
+      "score": 352,
+      "rank": 5,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The horse feed is drawn from the stable account. Wages are issued through the household treasury. I cannot move one account into the other by order.",
+          "replies": [
+            {
+              "user": "@hastinapura_guard",
+              "body": "No one asked you to move grain into wages. We asked why the wage order cannot travel with the grain cart.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "A horse cannot curry its own coat, clean its stall or mend a harness. The people who do those things should not be treated as invisible equipment.",
+          "replies": []
+        },
+        {
+          "user": "@horse_enthusiast",
+          "body": "The horse feed is measured because poor feed ruins a valuable animal. That is not the same as saying the workers are unimportant.",
+          "replies": [
+            {
+              "user": "@stable_boy",
+              "body": "Then measure our work with the same care. The stable roof leaks over the workers' sleeping space, not over the royal stall.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Separate accounts may explain the delay; they do not excuse a delay without notice. The workers should receive a date and a reason.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "I heard the horse has received an apple allowance. I have not received an apple allowance. I am beginning to suspect the horse has better representation.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The horse ignored the bell again today. At least one member of the stable has successfully resisted every form of administration.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day032-006",
+      "slug": "river-story-every-promise-remembered-by-water",
+      "community": "r/Dharma",
+      "user": "@young_poet",
+      "role": "Poet · Panchala",
+      "group": "scholars",
+      "title": "A river story says the water remembers every promise made on its bank. Does anyone know the oldest telling?",
+      "body": "A singer in our quarter says a king once promised a bridge to a village and the river rose whenever he delayed. Another singer says the story concerns a ferryman who swore to carry a stranger safely across. A third says there was no flood at all, only a village that refused to forget. I want to compare the tellings before I put the story into a verse. Who has heard it elsewhere?",
+      "score": 329,
+      "rank": 6,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@narada_muni",
+          "body": "I have heard a version in which the river does not punish the promise-breaker. The people simply gather at the bank and repeat the promise until the king can no longer claim he forgot.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "That is a more interesting account. The memory belongs to the people, not to the water.",
+          "replies": [
+            {
+              "user": "@vidura_speaks",
+              "body": "A public promise should not require a flood to remain in the public mind.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "Our forest telling has no king. A boatwoman promises to return for an old traveller, and the river is said to hold her place until she comes back.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "If the river remembers every promise, it has heard many apologies from people who missed the last crossing.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Ask each singer where they learned it. A story can be old without being the same story everywhere.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I will keep the versions separate. The boatwoman's promise deserves its own verse; it should not be swallowed by the king's bridge.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day032-007",
+      "slug": "water-clock-repairer-ama-stop-blaming-the-sun",
+      "community": "r/AMA",
+      "user": "@copper_worker",
+      "role": "Coppersmith · Panchala",
+      "group": "common",
+      "title": "I repair water clocks and would like people to stop blaming the sun when theirs are badly made.",
+      "body": "I make and repair small water clocks for storehouses, courtyards and travelling groups. Most complaints come from a vessel with a bent rim, a blocked opening or someone who has moved it into the shade and expected the same reading. Ask about the craft, the arguments with buyers, or why a wealthy household once demanded that I make noon arrive earlier.",
+      "score": 286,
+      "rank": 7,
+      "time": "Late night",
+      "thread": [
+        {
+          "user": "@scribe_apprentice",
+          "body": "When two clocks disagree, how do you decide which one is wrong?",
+          "replies": [
+            {
+              "user": "@copper_worker",
+              "body": "I compare them with a third vessel kept in a steady place. If all three disagree, the keeper has probably changed the conditions and forgotten to tell us.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Can a market use one shared clock for opening and closing? The traders accuse the gate keeper of choosing whichever time suits him.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "You make the metal vessel and I make the clay one. Buyers tell me yours is precise and mine is cheap, then ask me to repair theirs for half a measure.",
+          "replies": [
+            {
+              "user": "@copper_worker",
+              "body": "A clay vessel can serve well if the opening is even. The trouble begins when someone chips it and calls the new flow an improvement.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_student",
+          "body": "Could a water clock settle the argument about when a vow was made?",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "It can tell you when the water passed a mark. It cannot tell you whether the witness understood the vow.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Finally, an instrument that refuses to answer a question it was not built to answer.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
