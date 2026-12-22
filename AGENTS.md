@@ -148,9 +148,9 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-The repository currently contains 19 ordered content packs. Keep this section current when adding future editions.
+The repository currently contains 30 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–019 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 19 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Packs.** Days 001–030 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 30 ordered content packs, and stable thread slugs. Run the validator after every content change.
 - **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
 - **Interface.** Three columns on desktop, a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
 - **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
