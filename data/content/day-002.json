@@ -37,22 +37,22 @@
       "score": 88,
       "rank": 1,
       "thread": [
-        {
-          "user": "@village_headman",
-          "body": "Do not attend separately until the guild has agreed on a common position. I will ask the elders to accompany the delegation."
-        },
-        {
-          "user": "@weaver_by_the_river",
-          "body": "They want to turn a shared grievance into twenty-five private complaints."
-        },
-        {
-          "user": "@market_clerk",
-          "body": "Ask for the hearing procedure in writing. If there is a register, insist that every petition be entered."
-        },
-        {
-          "user": "@anonymous_dairywoman",
-          "body": "This is how they handled the stall licences too. Keep a copy of every submission."
-        }
+        [
+          "@village_headman",
+          "Do not attend separately until the guild has agreed on a common position. I will ask the elders to accompany the delegation."
+        ],
+        [
+          "@weaver_by_the_river",
+          "They want to turn a shared grievance into twenty-five private complaints."
+        ],
+        [
+          "@market_clerk",
+          "Ask for the hearing procedure in writing. If there is a register, insist that every petition be entered."
+        ],
+        [
+          "@anonymous_dairywoman",
+          "This is how they handled the stall licences too. Keep a copy of every submission."
+        ]
       ]
     },
     {
@@ -67,22 +67,22 @@
       "score": 143,
       "rank": 0,
       "thread": [
-        {
-          "user": "@caravan_accountant",
-          "body": "I checked two ledgers from the same route. The first two charges are recorded; the third is absent from the toll schedule."
-        },
-        {
-          "user": "@dwaraka_shipping",
-          "body": "This is why merchants are shifting certain goods to the coast. But sea passage is not a solution for grain or every inland market."
-        },
-        {
-          "user": "@grain_seller_09",
-          "body": "When the cost reaches the market, the seller is blamed for raising prices. The toll collector is never standing beside the scale."
-        },
-        {
-          "user": "@skeptic_arya",
-          "body": "You are also a large merchant. Will you publish what your own caravan earns from these delays?"
-        }
+        [
+          "@caravan_accountant",
+          "I checked two ledgers from the same route. The first two charges are recorded; the third is absent from the toll schedule."
+        ],
+        [
+          "@dwaraka_shipping",
+          "This is why merchants are shifting certain goods to the coast. But sea passage is not a solution for grain or every inland market."
+        ],
+        [
+          "@grain_seller_09",
+          "When the cost reaches the market, the seller is blamed for raising prices. The toll collector is never standing beside the scale."
+        ],
+        [
+          "@skeptic_arya",
+          "You are also a large merchant. Will you publish what your own caravan earns from these delays?"
+        ]
       ]
     },
     {
@@ -97,22 +97,22 @@
       "score": 207,
       "rank": 2,
       "thread": [
-        {
-          "user": "@hastinapura_guard",
-          "body": "My captain says the list has gone to the treasury. My landlord does not accept a list in place of rent."
-        },
-        {
-          "user": "@quartermaster_kuru",
-          "body": "The arrears are real. Some units have incomplete muster rolls, but that does not explain every delay. I will not pretend otherwise."
-        },
-        {
-          "user": "@retired_charioteer",
-          "body": "A crew can be dismissed from service in a day. It can take months to collect the wages earned before dismissal."
-        },
-        {
-          "user": "@vidura_speaks",
-          "body": "A public promise without a date becomes another burden placed on those least able to wait."
-        }
+        [
+          "@hastinapura_guard",
+          "My captain says the list has gone to the treasury. My landlord does not accept a list in place of rent."
+        ],
+        [
+          "@quartermaster_kuru",
+          "The arrears are real. Some units have incomplete muster rolls, but that does not explain every delay. I will not pretend otherwise."
+        ],
+        [
+          "@retired_charioteer",
+          "A crew can be dismissed from service in a day. It can take months to collect the wages earned before dismissal."
+        ],
+        [
+          "@vidura_speaks",
+          "A public promise without a date becomes another burden placed on those least able to wait."
+        ]
       ]
     },
     {
@@ -127,22 +127,22 @@
       "score": 176,
       "rank": 3,
       "thread": [
-        {
-          "user": "@market_clerk",
-          "body": "The register records the current holder; it does not itself establish the rule of succession. Ask the market council to cite the regulation."
-        },
-        {
-          "user": "@mithila_reader",
-          "body": "A record should describe the lawful arrangement, not become a device for making an unjust arrangement permanent."
-        },
-        {
-          "user": "@potter_from_matsya",
-          "body": "Your family has supplied our workers for years. We will sign a statement confirming you have operated the stall."
-        },
-        {
-          "user": "@draupadi_discourse",
-          "body": "Do not let them turn an administrative entry into a judgement on your capacity."
-        }
+        [
+          "@market_clerk",
+          "The register records the current holder; it does not itself establish the rule of succession. Ask the market council to cite the regulation."
+        ],
+        [
+          "@mithila_reader",
+          "A record should describe the lawful arrangement, not become a device for making an unjust arrangement permanent."
+        ],
+        [
+          "@potter_from_matsya",
+          "Your family has supplied our workers for years. We will sign a statement confirming you have operated the stall."
+        ],
+        [
+          "@draupadi_discourse",
+          "Do not let them turn an administrative entry into a judgement on your capacity."
+        ]
       ]
     },
     {
@@ -157,22 +157,22 @@
       "score": 232,
       "rank": 4,
       "thread": [
-        {
-          "user": "@village_teacher",
-          "body": "A child who asks why a rule exists is not necessarily refusing the rule. Sometimes they are trying to understand it."
-        },
-        {
-          "user": "@skeptic_arya",
-          "body": "What if the student is wrong and the question is only a display of pride?"
-        },
-        {
-          "user": "@mithila_reader",
-          "body": "Then answer the question and show the reasoning. Humiliation is not instruction."
-        },
-        {
-          "user": "@janaka_reader",
-          "body": "Our next public gathering should include this as a formal debate."
-        }
+        [
+          "@village_teacher",
+          "A child who asks why a rule exists is not necessarily refusing the rule. Sometimes they are trying to understand it."
+        ],
+        [
+          "@skeptic_arya",
+          "What if the student is wrong and the question is only a display of pride?"
+        ],
+        [
+          "@mithila_reader",
+          "Then answer the question and show the reasoning. Humiliation is not instruction."
+        ],
+        [
+          "@janaka_reader",
+          "Our next public gathering should include this as a formal debate."
+        ]
       ]
     },
     {
@@ -187,22 +187,22 @@
       "score": 319,
       "rank": 5,
       "thread": [
-        {
-          "user": "@narada_muni",
-          "body": "I visited that grove. The sage told me he had renounced possessions. He did not mention renouncing shelter."
-        },
-        {
-          "user": "@ekalavya",
-          "body": "A roof is made by someone. Even a hermitage rests on the labour of people nearby."
-        },
-        {
-          "user": "@forest_dweller",
-          "body": "Thank you. I shall write that on the repair estimate."
-        },
-        {
-          "user": "@skeptic_arya",
-          "body": "Please send the estimate to the sage with a request for three generations of interest."
-        }
+        [
+          "@narada_muni",
+          "I visited that grove. The sage told me he had renounced possessions. He did not mention renouncing shelter."
+        ],
+        [
+          "@ekalavya",
+          "A roof is made by someone. Even a hermitage rests on the labour of people nearby."
+        ],
+        [
+          "@forest_dweller",
+          "Thank you. I shall write that on the repair estimate."
+        ],
+        [
+          "@skeptic_arya",
+          "Please send the estimate to the sage with a request for three generations of interest."
+        ]
       ]
     },
     {
@@ -217,22 +217,22 @@
       "score": 121,
       "rank": 6,
       "thread": [
-        {
-          "user": "@quartermaster_kuru",
-          "body": "Send me the date and unit. I cannot correct a record from a public thread, but I can ask for the muster entry to be checked."
-        },
-        {
-          "user": "@retired_charioteer",
-          "body": "Keep your own record. I learned that lesson after leaving service."
-        },
-        {
-          "user": "@court_observer",
-          "body": "This is a separate issue from the general arrears. I will ask whether the muster rolls are being audited."
-        },
-        {
-          "user": "@vidura_speaks",
-          "body": "A record is only useful if those named in it can challenge an error."
-        }
+        [
+          "@quartermaster_kuru",
+          "Send me the date and unit. I cannot correct a record from a public thread, but I can ask for the muster entry to be checked."
+        ],
+        [
+          "@retired_charioteer",
+          "Keep your own record. I learned that lesson after leaving service."
+        ],
+        [
+          "@court_observer",
+          "This is a separate issue from the general arrears. I will ask whether the muster rolls are being audited."
+        ],
+        [
+          "@vidura_speaks",
+          "A record is only useful if those named in it can challenge an error."
+        ]
       ]
     },
     {
@@ -247,22 +247,22 @@
       "score": 198,
       "rank": 7,
       "thread": [
-        {
-          "user": "@caravan_accountant",
-          "body": "Credit terms are part of the price. Publish the loan rates alongside the sale prices and the picture may become clearer."
-        },
-        {
-          "user": "@village_headman",
-          "body": "A shared granary would give farmers the choice to wait. We have discussed it, but the first question is who will guard the stores."
-        },
-        {
-          "user": "@merchant_of_taxila",
-          "body": "Storage is costly, but so is a market where only three houses can afford to hold grain."
-        },
-        {
-          "user": "@potter_from_matsya",
-          "body": "Craft workers face the same problem. We sell when the tax is due, not when the price is fair."
-        }
+        [
+          "@caravan_accountant",
+          "Credit terms are part of the price. Publish the loan rates alongside the sale prices and the picture may become clearer."
+        ],
+        [
+          "@village_headman",
+          "A shared granary would give farmers the choice to wait. We have discussed it, but the first question is who will guard the stores."
+        ],
+        [
+          "@merchant_of_taxila",
+          "Storage is costly, but so is a market where only three houses can afford to hold grain."
+        ],
+        [
+          "@potter_from_matsya",
+          "Craft workers face the same problem. We sell when the tax is due, not when the price is fair."
+        ]
       ]
     },
     {
@@ -277,22 +277,22 @@
       "score": 164,
       "rank": 8,
       "thread": [
-        {
-          "user": "@gargi_discusses",
-          "body": "You are not my assistant. I asked the organisers to correct the notice, and I will not take the speaking place until they do."
-        },
-        {
-          "user": "@janaka_reader",
-          "body": "The hall's scribe says the wording came from an older list. That is an explanation, not a defence."
-        },
-        {
-          "user": "@draupadi_discourse",
-          "body": "A public invitation is part of the public record. Correct it publicly."
-        },
-        {
-          "user": "@village_teacher",
-          "body": "My students have copied the notice. I will tell them why the correction matters."
-        }
+        [
+          "@gargi_discusses",
+          "You are not my assistant. I asked the organisers to correct the notice, and I will not take the speaking place until they do."
+        ],
+        [
+          "@janaka_reader",
+          "The hall's scribe says the wording came from an older list. That is an explanation, not a defence."
+        ],
+        [
+          "@draupadi_discourse",
+          "A public invitation is part of the public record. Correct it publicly."
+        ],
+        [
+          "@village_teacher",
+          "My students have copied the notice. I will tell them why the correction matters."
+        ]
       ]
     },
     {
@@ -307,22 +307,22 @@
       "score": 402,
       "rank": 9,
       "thread": [
-        {
-          "user": "@potter_from_matsya",
-          "body": "Please include palace craft contracts. We have been waiting through two market cycles."
-        },
-        {
-          "user": "@quartermaster_kuru",
-          "body": "The military arrears can be separated by unit and muster record. I support publishing that distinction."
-        },
-        {
-          "user": "@court_observer",
-          "body": "The court statement is expected after the next council. I will report whether the proposal survives."
-        },
-        {
-          "user": "@karna_of_anga",
-          "body": "A ruler should not fear a ledger. The people already know when they have not been paid."
-        }
+        [
+          "@potter_from_matsya",
+          "Please include palace craft contracts. We have been waiting through two market cycles."
+        ],
+        [
+          "@quartermaster_kuru",
+          "The military arrears can be separated by unit and muster record. I support publishing that distinction."
+        ],
+        [
+          "@court_observer",
+          "The court statement is expected after the next council. I will report whether the proposal survives."
+        ],
+        [
+          "@karna_of_anga",
+          "A ruler should not fear a ledger. The people already know when they have not been paid."
+        ]
       ]
     },
     {
@@ -337,22 +337,22 @@
       "score": 267,
       "rank": 10,
       "thread": [
-        {
-          "user": "@ekalavya",
-          "body": "A public ground is a beginning. Do not make the instructor the only gatekeeper of who may learn."
-        },
-        {
-          "user": "@hastinapura_guard",
-          "body": "Would soldiers' children be allowed to train there after their parents leave service?"
-        },
-        {
-          "user": "@skeptic_arya",
-          "body": "Who pays, and who decides which instructor is qualified? Those are not small questions."
-        },
-        {
-          "user": "@karna_of_anga",
-          "body": "The treasury would pay, the council would appoint instructors, and the grounds would publish admission rules. I welcome better safeguards."
-        }
+        [
+          "@ekalavya",
+          "A public ground is a beginning. Do not make the instructor the only gatekeeper of who may learn."
+        ],
+        [
+          "@hastinapura_guard",
+          "Would soldiers' children be allowed to train there after their parents leave service?"
+        ],
+        [
+          "@skeptic_arya",
+          "Who pays, and who decides which instructor is qualified? Those are not small questions."
+        ],
+        [
+          "@karna_of_anga",
+          "The treasury would pay, the council would appoint instructors, and the grounds would publish admission rules. I welcome better safeguards."
+        ]
       ]
     },
     {
@@ -367,18 +367,18 @@
       "score": 111,
       "rank": 11,
       "thread": [
-        {
-          "user": "@potter_from_matsya",
-          "body": "Write down the hours each household may use the shed. We lost a kiln partnership because everyone assumed the others remembered the same agreement."
-        },
-        {
-          "user": "@caravan_accountant",
-          "body": "Record contributions in kind as well as coin. Labour has value even when no coin changes hands."
-        },
-        {
-          "user": "@village_headman",
-          "body": "I can ask the council scribe to witness the agreement. Do not rely on a handshake alone."
-        }
+        [
+          "@potter_from_matsya",
+          "Write down the hours each household may use the shed. We lost a kiln partnership because everyone assumed the others remembered the same agreement."
+        ],
+        [
+          "@caravan_accountant",
+          "Record contributions in kind as well as coin. Labour has value even when no coin changes hands."
+        ],
+        [
+          "@village_headman",
+          "I can ask the council scribe to witness the agreement. Do not rely on a handshake alone."
+        ]
       ]
     },
     {
@@ -393,22 +393,22 @@
       "score": 356,
       "rank": 12,
       "thread": [
-        {
-          "user": "@retired_charioteer",
-          "body": "That is not a horse. That is a senior officer."
-        },
-        {
-          "user": "@hastinapura_guard",
-          "body": "At least someone in the palace responds promptly to a signal."
-        },
-        {
-          "user": "@karna_of_anga",
-          "body": "A well-trained horse knows which calls matter."
-        },
-        {
-          "user": "@narada_muni",
-          "body": "I shall spread the news. The stable has discovered a new form of governance."
-        }
+        [
+          "@retired_charioteer",
+          "That is not a horse. That is a senior officer."
+        ],
+        [
+          "@hastinapura_guard",
+          "At least someone in the palace responds promptly to a signal."
+        ],
+        [
+          "@karna_of_anga",
+          "A well-trained horse knows which calls matter."
+        ],
+        [
+          "@narada_muni",
+          "I shall spread the news. The stable has discovered a new form of governance."
+        ]
       ]
     },
     {
@@ -423,22 +423,22 @@
       "score": 289,
       "rank": 13,
       "thread": [
-        {
-          "user": "@gargi_discusses",
-          "body": "A teaching about the mind is not a licence to evade an agreement. The person who owes wages has a duty too."
-        },
-        {
-          "user": "@vidura_speaks",
-          "body": "The obligation to pay is not erased by the worker's obligation to act honestly."
-        },
-        {
-          "user": "@village_teacher",
-          "body": "A farmer may work without controlling the rain. That does not mean the landholder may refuse the agreed share."
-        },
-        {
-          "user": "@hastinapura_guard",
-          "body": "I would like this discussion printed and delivered to the treasury."
-        }
+        [
+          "@gargi_discusses",
+          "A teaching about the mind is not a licence to evade an agreement. The person who owes wages has a duty too."
+        ],
+        [
+          "@vidura_speaks",
+          "The obligation to pay is not erased by the worker's obligation to act honestly."
+        ],
+        [
+          "@village_teacher",
+          "A farmer may work without controlling the rain. That does not mean the landholder may refuse the agreed share."
+        ],
+        [
+          "@hastinapura_guard",
+          "I would like this discussion printed and delivered to the treasury."
+        ]
       ]
     },
     {
@@ -453,22 +453,22 @@
       "score": 154,
       "rank": 14,
       "thread": [
-        {
-          "user": "@merchant_of_taxila",
-          "body": "Publish the risk of loss as well as the freight charge. A cheap route is no bargain if the cargo does not arrive."
-        },
-        {
-          "user": "@grain_seller_09",
-          "body": "Can smaller traders share space on a vessel, or is the minimum cargo too large?"
-        },
-        {
-          "user": "@caravan_accountant",
-          "body": "A common rate sheet would help compare the full cost, including storage at both ends."
-        },
-        {
-          "user": "@dwaraka_shipping",
-          "body": "We are considering pooled cargo lots. I will report back after the council meets."
-        }
+        [
+          "@merchant_of_taxila",
+          "Publish the risk of loss as well as the freight charge. A cheap route is no bargain if the cargo does not arrive."
+        ],
+        [
+          "@grain_seller_09",
+          "Can smaller traders share space on a vessel, or is the minimum cargo too large?"
+        ],
+        [
+          "@caravan_accountant",
+          "A common rate sheet would help compare the full cost, including storage at both ends."
+        ],
+        [
+          "@dwaraka_shipping",
+          "We are considering pooled cargo lots. I will report back after the council meets."
+        ]
       ]
     },
     {
@@ -483,22 +483,22 @@
       "score": 301,
       "rank": 15,
       "thread": [
-        {
-          "user": "@anonymous_dairywoman",
-          "body": "I have sent a copy of the register entry and the fee receipts. Thank you for asking for the actual rule."
-        },
-        {
-          "user": "@mithila_reader",
-          "body": "The important thing is that the women are heard as petitioners, not presented as a royal cause."
-        },
-        {
-          "user": "@vidura_speaks",
-          "body": "The council should publish its decision and the grounds for it."
-        },
-        {
-          "user": "@court_observer",
-          "body": "This petition is now being discussed beyond Matsya. The market council may find it harder to dismiss."
-        }
+        [
+          "@anonymous_dairywoman",
+          "I have sent a copy of the register entry and the fee receipts. Thank you for asking for the actual rule."
+        ],
+        [
+          "@mithila_reader",
+          "The important thing is that the women are heard as petitioners, not presented as a royal cause."
+        ],
+        [
+          "@vidura_speaks",
+          "The council should publish its decision and the grounds for it."
+        ],
+        [
+          "@court_observer",
+          "This petition is now being discussed beyond Matsya. The market council may find it harder to dismiss."
+        ]
       ]
     },
     {
@@ -513,22 +513,22 @@
       "score": 187,
       "rank": 16,
       "thread": [
-        {
-          "user": "@karna_of_anga",
-          "body": "This is why I asked about a public ground. I would like you to advise the council if the proposal proceeds."
-        },
-        {
-          "user": "@village_teacher",
-          "body": "The same is true of reading. A child can learn letters from a wall, but a teacher and a place to study make the difference."
-        },
-        {
-          "user": "@gargi_discusses",
-          "body": "Access is not charity. It is the question of whether ability is allowed to develop."
-        },
-        {
-          "user": "@skeptic_arya",
-          "body": "Then make the rules public and let the students challenge the instructors too."
-        }
+        [
+          "@karna_of_anga",
+          "This is why I asked about a public ground. I would like you to advise the council if the proposal proceeds."
+        ],
+        [
+          "@village_teacher",
+          "The same is true of reading. A child can learn letters from a wall, but a teacher and a place to study make the difference."
+        ],
+        [
+          "@gargi_discusses",
+          "Access is not charity. It is the question of whether ability is allowed to develop."
+        ],
+        [
+          "@skeptic_arya",
+          "Then make the rules public and let the students challenge the instructors too."
+        ]
       ]
     },
     {
@@ -543,22 +543,22 @@
       "score": 224,
       "rank": 17,
       "thread": [
-        {
-          "user": "@vidura_speaks",
-          "body": "The treasury's credibility is not protected by hiding its obligations."
-        },
-        {
-          "user": "@quartermaster_kuru",
-          "body": "A register must distinguish disputed claims from verified arrears. Otherwise it will create another grievance."
-        },
-        {
-          "user": "@hastinapura_guard",
-          "body": "We are not asking for our household details to be read aloud. We are asking for our wages."
-        },
-        {
-          "user": "@grain_seller_09",
-          "body": "If the list includes suppliers, please do not leave out the small workshops."
-        }
+        [
+          "@vidura_speaks",
+          "The treasury's credibility is not protected by hiding its obligations."
+        ],
+        [
+          "@quartermaster_kuru",
+          "A register must distinguish disputed claims from verified arrears. Otherwise it will create another grievance."
+        ],
+        [
+          "@hastinapura_guard",
+          "We are not asking for our household details to be read aloud. We are asking for our wages."
+        ],
+        [
+          "@grain_seller_09",
+          "If the list includes suppliers, please do not leave out the small workshops."
+        ]
       ]
     }
   ]
