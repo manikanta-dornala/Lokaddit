@@ -1,0 +1,334 @@
+{
+  "id": "day-003",
+  "date": "Day 003",
+  "description": "The craft petition reaches the district office; market rules, public accounts and village stores become the day's arguments.",
+  "headlines": [
+    {
+      "section": "MATSYA",
+      "title": "District officer agrees to hear the craft guild as a group"
+    },
+    {
+      "section": "HASTINAPURA",
+      "title": "Treasury register returns to council with a new disputed-wages column"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Faulty weighing beam clears three stallholders of short-measure claims"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "A grain store succeeds in one settlement and fails in another"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day003-001",
+      "slug": "guild-hearing-set-for-market-day-but-small-workshops-want-a-seat",
+      "community": "r/VillageLife",
+      "user": "@potter_from_matsya",
+      "role": "Potter · Matsya",
+      "group": "common",
+      "title": "Guild hearing set for market day. The small workshops want a seat too.",
+      "body": "The district officer has agreed to hear the petition as a group next market day. Good. But the guild elders have named only the larger kiln owners as speakers. Three of us who signed the petition work from rented yards and buy fuel in small lots. We are asking for two places at the table, not a second petition.",
+      "score": 142,
+      "rank": 1,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@weaver_by_the_river",
+          "body": "If the petition lists all households, the speakers should represent all of them. Otherwise the officer can say the smaller yards were not part of the agreement.",
+          "replies": [
+            {
+              "user": "@potter_neighbour",
+              "body": "I can attend. I do not want to speak for every kiln, but I can explain what small fuel orders cost us.",
+              "replies": []
+            },
+            {
+              "user": "@village_elder",
+              "body": "Choose the speakers before the hearing and write down what authority they have. A representative should not return with a private bargain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "The guild register has every signature, but it does not record the size of each workshop. We can add that before the hearing.",
+          "replies": [
+            {
+              "user": "@reed_cutter",
+              "body": "Please include people who supply the fuel too. If makers get relief but fuel sellers are squeezed, the cost just moves.",
+              "replies": []
+            },
+            {
+              "user": "@wood_carver",
+              "body": "That is a separate petition. Not unimportant, but the officer may use it to delay this one.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "Larger orders do get better transport rates. That is not a reason to silence small makers, but compare actual costs before asking for one common price.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Why should the guild decide who speaks? If the officer is willing to hear individuals, let each household speak for itself.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "A group hearing and private testimony can coexist. Let the guild present common facts, then allow anyone to submit a separate account.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "I will bring that proposal. I would rather have a messy hearing than a neat one that leaves half the petitioners outside.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day003-002",
+      "slug": "the-market-scale-was-tested-and-three-stalls-were-short-weighed",
+      "community": "r/TradeRoutes",
+      "user": "@weigh_scale",
+      "role": "Weighing clerk · Taxila market",
+      "group": "trade",
+      "title": "The market scale was tested. Three stalls were short-weighed, but not for the reason people expected.",
+      "body": "The weights were not false. One beam had a worn pin and leaned under a heavy load. The stallholders are angry because the inspection notice named them before the scale itself was checked. The market steward has suspended penalties until the beam is repaired.",
+      "score": 96,
+      "rank": 2,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@salt_trader",
+          "body": "The scale must be tested before the market opens, not after the first dispute. A correct weight on a faulty beam is still a wrong measure.",
+          "replies": [
+            {
+              "user": "@market_woman",
+              "body": "The notice should be corrected. People stopped buying from those stalls before anyone checked the instrument.",
+              "replies": []
+            },
+            {
+              "user": "@weigh_scale",
+              "body": "I asked for the notice to be amended. The steward says he will do it after the repair.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_miller",
+          "body": "Who pays for the new pin? If it comes from the stallholders, every market will learn to blame the person nearest the scale.",
+          "replies": [
+            {
+              "user": "@market_watch",
+              "body": "The market fund paid for the last repair. I cannot see why this one should be different.",
+              "replies": []
+            },
+            {
+              "user": "@tax_collector",
+              "body": "The fund is not endless, but the inspection was ordered by the steward. The charge should not be quietly assigned to traders.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@traveller_from_kashi",
+          "body": "At the western market they keep a second beam for comparison. It is not elegant, but it catches faults before the crowd arrives.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_taxila",
+          "body": "Record the date and the names of the people who tested it. Otherwise next season we will be arguing from memory again.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "I have written the repair into the market book. I will post the result when the beam is tested again.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day003-003",
+      "slug": "the-treasury-register-has-a-new-column-for-disputed-wages",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "Royal adviser · Hastinapura",
+      "group": "royalty",
+      "title": "The treasury register has a new column for disputed wages. That is a start, not a settlement.",
+      "body": "The revised proposal separates verified arrears, claims under review and payments already authorised. It also names the office responsible for each delay. Some advisers object that this invites public criticism. I would rather have a visible disagreement than a hidden debt.",
+      "score": 184,
+      "rank": 3,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@hastinapura_guard",
+          "body": "Will the register include the months owed to the outer gate guards? We have submitted the same list twice.",
+          "replies": [
+            {
+              "user": "@quartermaster_kuru",
+              "body": "The guard claims are in the review column. Duty days must be checked against the roster.",
+              "replies": []
+            },
+            {
+              "user": "@young_guard",
+              "body": "The roster is in the commander's room. We asked to see it and were told it is not for us.",
+              "replies": []
+            },
+            {
+              "user": "@vidura_speaks",
+              "body": "A person should be able to inspect the record used to decide their pay. I will add that to the procedure.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Small suppliers need the same treatment. A disputed invoice can keep a household waiting longer than a soldier's wage.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "A senior adviser says the register should be read only inside the council. That would make it a private list, not a public one.",
+          "replies": [
+            {
+              "user": "@scribe_court",
+              "body": "The draft says public access at the district office, with copies sent to the capital. It does not say every detail must be read aloud.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@small_lender",
+          "body": "If a claim is disputed, show who must resolve it and by when. Otherwise 'under review' becomes a permanent hiding place.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "A deadline is fair, but some claims involve missing records from several offices. We need a way to mark why a review is delayed.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Then publish the reason for delay too. A blank column tells the public nothing.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day003-004",
+      "slug": "our-village-grain-store-kept-the-rats-out-but-not-the-arguments",
+      "community": "r/VillageLife",
+      "user": "@grain_farmer",
+      "role": "Farmer · Kurujangala",
+      "group": "common",
+      "title": "Our village grain store kept the rats out, but not the arguments.",
+      "body": "The new store is dry and raised off the ground. That part worked. The dispute is over who may draw grain before harvest: only households that contributed, or anyone facing a failed crop? Two families say they were never told the contribution rules.",
+      "score": 111,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@grain_miller",
+          "body": "A reserve that cannot be used in a bad season is just a locked room full of grain. But there must be a limit or it will be empty before the next harvest.",
+          "replies": [
+            {
+              "user": "@seed_seller",
+              "body": "Keep a portion sealed for contributors and a smaller emergency portion for anyone in the village. Record every withdrawal.",
+              "replies": []
+            },
+            {
+              "user": "@village_elder",
+              "body": "The emergency portion is sensible. The council must decide who certifies a genuine shortage.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herd_woman",
+          "body": "We gave labour instead of grain. The store book records grain contributions but not the days spent carrying timber and clay.",
+          "replies": [
+            {
+              "user": "@scribe_wife",
+              "body": "Then the book is incomplete. Labour is a contribution if the village agreed to accept it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Make the rules public before the next contribution. A household cannot agree to terms it never heard.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "I worry the emergency portion will be distributed by whoever is closest to the elders. Put the criteria on the wall and let people appeal.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "We have a meeting on the seventh day. I will bring these points, including the labour record.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day003-005",
+      "slug": "the-training-ground-opens-at-dawn-and-the-fee-is-still-a-barrier",
+      "community": "r/WarRoom",
+      "user": "@archer_mother",
+      "role": "Householder · Anga",
+      "group": "women",
+      "title": "The training ground opens at dawn. The fee is still a barrier for half the village.",
+      "body": "The local commander has opened the practice ground to young people outside the palace household. That is real progress. But the fee for targets, arrows and instruction is more than many families can pay. A public ground that only wealthy children can use is public in name only.",
+      "score": 129,
+      "rank": 5,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@archer_student",
+          "body": "The commander says the fee covers replacement arrows. I understand that, but some of us can bring our own equipment and still have to pay the full amount.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "When I trained, the weapons were shared. Maybe there can be a shared set with a smaller fee.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Could the ground reserve a few hours each week for those who cannot pay? The instructor's time still needs support, but the equipment can be shared.",
+          "replies": [
+            {
+              "user": "@archer_mother",
+              "body": "That is what I am asking for. A schedule, not a favour.",
+              "replies": []
+            },
+            {
+              "user": "@archer_student",
+              "body": "I would volunteer to repair targets if that counted toward the fee.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The commander should publish what the fee pays for. If the cost is transparent, people can debate the amount instead of guessing.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "Training is not only a military matter. Discipline and safe practice benefit the whole settlement.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Please do not turn this into a claim that every young person must learn archery. There are other skills worth supporting.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
