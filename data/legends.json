@@ -1,0 +1,38 @@
+{
+  "title": "Legends and Character Reference",
+  "version": 1,
+  "note": "A writing reference for bringing the wider epic and legendary world into Vasuddit. Inclusion here does not mean the character has appeared in the archive or that a particular episode is canonically fixed.",
+  "figures": [
+    {"name":"Shantanu","sphere":"Kuru lineage","use":"Remembered king in court genealogies and river stories","status":"epic-tradition"},
+    {"name":"Ganga","sphere":"River and divine legend","use":"Stories about the river, vows and the Kuru line","status":"epic-tradition"},
+    {"name":"Satyavati","sphere":"Kuru lineage","use":"Dynastic memory, fishing communities and court legitimacy","status":"epic-tradition"},
+    {"name":"Devavrata / Bhishma","sphere":"Kuru court","use":"Vows, duty, succession and the cost of public promises","status":"epic-tradition"},
+    {"name":"Vyasa","sphere":"Sages and Kuru lineage","use":"Genealogy, authorship, hermitage encounters and difficult counsel","status":"epic-tradition"},
+    {"name":"Narada","sphere":"Travelling sage","use":"News, music, provocation, questions and stories crossing kingdoms","status":"epic-tradition"},
+    {"name":"Markandeya","sphere":"Sage and storyteller","use":"Long memory, cosmic tales and encounters in forest settings","status":"epic-tradition"},
+    {"name":"Durvasa","sphere":"Sage","use":"Temper, hospitality, boons and consequences; avoid making every appearance a curse","status":"epic-tradition"},
+    {"name":"Dhaumya","sphere":"Priest and adviser","use":"Ritual questions, household obligations and counsel","status":"epic-tradition"},
+    {"name":"Drupada","sphere":"Panchala court","use":"Panchala politics, old rivalries and royal alliances","status":"epic-tradition"},
+    {"name":"Shikhandi","sphere":"Panchala","use":"Identity, vows and contested accounts; handle with care and avoid flattening","status":"epic-tradition"},
+    {"name":"Dhrishtadyumna","sphere":"Panchala","use":"Royal training, military expectation and court politics","status":"epic-tradition"},
+    {"name":"Shishupala","sphere":"Chedi","use":"Inter-kingdom rivalry and public speech","status":"epic-tradition"},
+    {"name":"Jarasandha","sphere":"Magadha","use":"Power, alliances, prisoners and regional politics","status":"epic-tradition"},
+    {"name":"Nala and Damayanti","sphere":"Legendary romance","use":"Bards, gamblers, travellers and debates about fate and choice","status":"legend-cycle"},
+    {"name":"Savitri and Satyavan","sphere":"Legendary vow and death","use":"Stories told at household gatherings and debates about courage","status":"legend-cycle"},
+    {"name":"Rishyasringa","sphere":"Hermitage legend","use":"Rain, kingship, seclusion and competing regional tellings","status":"legend-cycle"},
+    {"name":"Yakshas and Nagas","sphere":"Supernatural beings","use":"Territorial claims, water, bargains, warnings and disputed encounters","status":"mythic-world"},
+    {"name":"Gandharvas and Apsaras","sphere":"Celestial beings","use":"Music, performance, unusual encounters and bardic traditions","status":"mythic-world"}
+  ],
+  "story_categories": [
+    "Dynastic memory and family genealogies",
+    "Regional versions of famous legends",
+    "Pilgrimage sites, rivers, forests and sacred geography",
+    "Sages, hermitages, hospitality, boons and curses",
+    "Yakshas, nagas, gandharvas, spirits and unexplained encounters",
+    "Trade, craft, food, seasonal rites and ordinary village life",
+    "Women’s work, learning, agency, property and public speech",
+    "Court politics, diplomacy, military preparation and rival kingdoms",
+    "Bards, performers, travellers and oral storytelling",
+    "Fraud, superstition, scepticism and genuine supernatural events"
+  ]
+}
