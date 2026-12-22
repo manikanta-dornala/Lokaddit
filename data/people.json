@@ -982,6 +982,24 @@
       "group": "trade",
       "avatar": "🎲",
       "bio": "Distrusts games of chance and is unusually attentive to how wagers are recorded."
+    },
+    {
+      "handle": "@bell_ringer",
+      "name": "Bhadra",
+      "occupation": "Stable bell keeper",
+      "location": "Hastinapura stables",
+      "group": "common",
+      "avatar": "🔔",
+      "bio": "Rings the feeding bell twice a day and has never been believed about the horse's habits. Keeps a tally of every time the royal horse ignores it."
+    },
+    {
+      "handle": "@scale_keeper",
+      "name": "Tulsi",
+      "occupation": "Market scale keeper",
+      "location": "Matsya market",
+      "group": "trade",
+      "avatar": "⚖️",
+      "bio": "Tests the market weights each season and refuses to certify a scale she has not seen with her own hands. Dislikes gossip about weights she has not checked."
     }
   ]
 }

@@ -113,6 +113,19 @@ Every commenter must exist in `data/people.json`. Reuse a handle for the same pe
 
 Do not edit old slugs just to improve titles. Do not edit old posts merely to make the new edition fit; update the story through a new post or comment instead.
 
+## Site routes
+
+The page routes on the hash, so every view can be bookmarked and shared:
+
+- `#/` home feed, `#/r/<community>` community, `#/g/<group>` life group, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`.
+- `#/t/<slug>` a thread page. Old `?thread=<slug>` links are redirected to this form on load.
+
+Threads open as full pages, not overlays, so clicks on empty space never navigate. Keep this when changing the page.
+
+## Comment uniqueness
+
+Every comment body must be unique across the whole archive. `scripts/validate-content.mjs` fails on any repeat, so write each reply for its own thread instead of reusing a line.
+
 ## Visitor experience
 
 - Vasuddit is a read-only archive. Visitors can browse, search, filter, sort, open and share threads, but cannot create posts, vote, comment, reply, award or submit poll responses.

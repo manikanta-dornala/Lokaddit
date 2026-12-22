@@ -1,175 +1,523 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f2ec"><meta name="description" content="Vasuddit — one world, a million opinions. The social network of the Mahabharata age.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eaf0f5">
+<meta name="description" content="Vasuddit — one world, a million opinions. The social network of the Mahabharata age.">
 <title>Vasuddit — One world, a million opinions</title>
 <style>
-:root{--bg:#f5f2ec;--paper:#fffefa;--ink:#28251f;--muted:#817b70;--line:#e7e0d5;--accent:#a34d2c;--accent2:#e9d6c6;--gold:#bd8b38;--green:#52735a;--shadow:0 3px 18px #34220d0b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.bar{max-width:1180px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:22px}.logo{font:800 27px Georgia,serif;letter-spacing:-1.5px;color:var(--accent);white-space:nowrap}.logo small{font:10px ui-sans-serif;letter-spacing:1.8px;color:var(--muted);display:block;margin-top:-5px}.search{flex:1;max-width:470px;position:relative}.search input{width:100%;background:#f5f1ea;border:1px solid var(--line);border-radius:8px;padding:10px 13px 10px 36px;outline:none}.search:before{content:"⌕";position:absolute;left:12px;top:5px;font-size:22px;color:var(--muted)}.btn{border:1px solid var(--line);background:var(--paper);border-radius:7px;padding:8px 12px;color:var(--ink);font-weight:650}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.avatar{width:32px;height:32px;border-radius:50%;background:#ead9c5;display:inline-grid;place-items:center;font-size:17px;flex:none}.wrap{max-width:1320px;margin:16px auto;padding:0 16px}.hero{background:#382f27;color:#fff8eb;border-radius:12px;padding:22px 25px;position:relative;overflow:hidden;margin-bottom:20px}.hero:after{content:"✺";position:absolute;right:35px;top:-38px;font-size:160px;color:#ffffff0c}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d7b78a;font-weight:800}.hero h1{font:500 27px Georgia,serif;margin:7px 0}.hero p{color:#d7cec1;margin:0;max-width:650px}.date{font-size:11px;color:#c9b9a6;margin-top:12px}.layout{display:grid;grid-template-columns:190px minmax(0,1fr) 225px;gap:12px}.wrap{max-width:1320px}.panel,.post,.composer{background:var(--paper);border:1px solid var(--line);border-radius:6px;box-shadow:none}.panel{padding:14px;margin-bottom:13px}.panel h3{font-size:11px;letter-spacing:1px;text-transform:uppercase;margin:0 0 11px;color:var(--muted)}.navitem{display:flex;align-items:center;gap:10px;padding:8px 9px;border-radius:7px;color:#5c564d;cursor:pointer;font-size:13px}.navitem:hover,.navitem.active{background:#f2e8dc;color:var(--accent);font-weight:700}.navitem .ico{width:20px;text-align:center}.community{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #f0ebe3;font-size:12px}.community:last-child{border:0}.dot{width:25px;height:25px;border-radius:7px;background:#eee4d8;display:grid;place-items:center}.sub{font-size:10px;color:var(--muted)}.feedhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px}.feedhead h2{font:600 20px Georgia,serif;margin:0}.tabs{display:flex;gap:5px;flex-wrap:wrap}.tab{border:0;background:transparent;padding:7px 10px;border-radius:6px;color:var(--muted);font-size:12px}.tab.active{background:#ead9c5;color:#6d351f;font-weight:750}.post{display:flex;padding:10px 12px;margin-bottom:5px;gap:10px;border-radius:5px;box-shadow:none}.post:hover{border-color:#cbbba7}.post h3{font-size:14px;margin:3px 0 4px}.post p{font-size:12px;line-height:1.45}.postfoot{margin-top:5px}.meta{font-size:10px}.vote{min-width:22px}.vote{display:flex;align-items:center;flex-direction:column;gap:1px;color:var(--muted);min-width:25px;font-size:12px}.vote button{border:0;background:none;color:#9b9387;padding:0 3px;font-size:17px}.vote button.on{color:var(--accent)}.postmain{min-width:0;flex:1}.meta{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap}.communitytag{color:var(--accent);font-weight:750}.post h3{font-size:15px;line-height:1.4;margin:6px 0 5px}.post p{margin:0;color:#625c52;font-size:12.5px;line-height:1.6}.postfoot{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin-top:10px}.textbtn{border:0;background:none;color:var(--muted);font-size:11px;padding:4px 6px}.textbtn:hover{color:var(--accent)}.badge{font-size:9px;text-transform:uppercase;letter-spacing:.6px;background:#f0e9df;color:#79664f;padding:3px 6px;border-radius:4px}.righttitle{font:600 17px Georgia,serif;margin-bottom:10px}.headline{padding:8px 0;border-bottom:1px solid #eee8df;font-size:12px}.headline:last-child{border:0}.headline b{display:block;color:var(--accent);font-size:10px;margin-bottom:3px}.people{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:12px}.people .sub{display:block}.composer{padding:15px;margin-bottom:12px;display:none}.composer.show{display:block}.field{width:100%;border:1px solid var(--line);background:#fffefa;border-radius:7px;padding:10px;margin:5px 0 9px;outline-color:#b66b4b}.composer textarea{min-height:90px;resize:vertical}.modalback{position:fixed;inset:0;background:#1c1712a8;z-index:10;display:none;align-items:flex-start;justify-content:center;padding:5vh 14px;overflow:auto}.modalback.show{display:flex}.modal{width:min(680px,100%);background:var(--paper);border-radius:12px;padding:20px;box-shadow:0 15px 60px #0004}.modal h2{font:600 23px Georgia,serif;margin:8px 0}.close{float:right;border:0;background:none;font-size:22px;color:var(--muted)}.comment{padding:8px 0;border-bottom:1px solid var(--line);font-size:12px}.comment .comment-meta{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:10px;margin-bottom:3px}.comment .comment-body{color:var(--ink);line-height:1.5}.comment-children{margin:6px 0 0 12px;padding-left:10px;border-left:2px solid var(--line)}.comment-tools{display:flex;gap:10px;margin-top:3px}.comment-tools button{border:0;background:none;color:var(--muted);font-size:10px;padding:2px 0}.comment-tools button:hover{color:var(--accent)}.post-preview{margin-top:7px;padding:6px 8px;background:var(--bg);border-left:2px solid var(--line);font-size:11px;color:var(--muted)}.post-preview b{color:var(--ink)}.feed-stats{font-size:10px;color:var(--muted);margin:2px 0 8px}.post .post-community{font-weight:750;color:var(--accent)}.post .post-author{font-weight:650;color:var(--ink)}.comment b{display:block;margin-bottom:4px}.comment p{margin:0;color:#5e594f;line-height:1.6}.reply{margin:12px 0 0 15px;padding-left:12px;border-left:2px solid var(--line)}.empty{text-align:center;padding:45px;color:var(--muted)}.footnote{font-size:10px;color:var(--muted);line-height:1.6}.mobileonly{display:none}
-@media(max-width:1000px){.layout{grid-template-columns:170px minmax(0,1fr)}.rightcol{display:none}}@media(max-width:620px){.bar{padding:10px 13px;gap:10px}.logo{font-size:22px}.search{display:none}.wrap{padding:0 11px;margin:13px auto}.layout{display:block}.leftcol{display:none}.hero{padding:17px}.hero h1{font-size:23px}.feedhead{align-items:flex-start;flex-direction:column}.post{padding:11px;gap:8px}.mobileonly{display:inline-flex}.bar .btn{padding:7px 9px}.date{font-size:10px}}
+:root{
+  --bg:#eaf0f5;--surface:#ffffff;--ink:#13202c;--muted:#5d6e7e;--line:#d3dde7;
+  --accent:#0b7285;--accent-soft:#d5eaf0;--chip:#e3ebf2;--shadow:0 1px 2px #13202c14;
+  --serif:Georgia,"Iowan Old Style",serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b1219;--surface:#131e28;--ink:#e2ecf4;--muted:#8fa3b5;--line:#25343f;
+    --accent:#62c3e0;--accent-soft:#183243;--chip:#1a2935;--shadow:none;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b1219;--surface:#131e28;--ink:#e2ecf4;--muted:#8fa3b5;--line:#25343f;
+  --accent:#62c3e0;--accent-soft:#183243;--chip:#1a2935;--shadow:none;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);min-height:100vh}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.25;margin:0}
+p{margin:0}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
 
-:root[data-theme="dark"]{color-scheme:dark;--bg:#171613;--paper:#22201c;--ink:#eee8dd;--muted:#aaa092;--line:#39342c;--accent:#d68a65;--accent2:#493629;--gold:#d6aa5d;--green:#8eaa8d;--shadow:0 3px 18px #0004}
-:root[data-theme="dark"] .hero{background:#30271f}
-:root[data-theme="dark"] .search input,:root[data-theme="dark"] .field{background:#292620;color:var(--ink);border-color:var(--line)}
-:root[data-theme="dark"] .navitem{color:#c5bbad}
-:root[data-theme="dark"] .navitem:hover,:root[data-theme="dark"] .navitem.active,:root[data-theme="dark"] .tab.active{background:#493629;color:#f0c5a7}
-:root[data-theme="dark"] .community,:root[data-theme="dark"] .headline{border-color:#39342c}
-:root[data-theme="dark"] .dot,:root[data-theme="dark"] .badge{background:#383127;color:#d9c5a8}
-:root[data-theme="dark"] .post p,:root[data-theme="dark"] .comment p{color:#c8beb0}
-:root[data-theme="dark"] .avatar{background:#493629}
-.mobile-nav{display:none}
-.thread-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.thread-link{font-size:11px;color:var(--muted);word-break:break-all;margin:6px 0 12px}
-.thread-page .hero,.thread-page .layout,.thread-page .mobile-nav{display:none}.thread-page .wrap{margin:18px auto}.thread-page .modalback{position:static;display:block;background:transparent;padding:0;min-height:65vh}
-.thread-page .modal{width:min(760px,100%);margin:0 auto;box-shadow:none;border:1px solid var(--line);background:var(--paper)}
-.thread-page .modal .close{display:none}
-@media(max-width:620px){
- .bar{gap:7px;flex-wrap:wrap}.logo{font-size:21px}.logo small{font-size:8px}
- .bar .search{display:block;order:5;flex:1 0 100%;max-width:none}.search input{padding:9px 10px 9px 32px}
- #random{display:none}.bar .btn{padding:7px 9px;font-size:12px}.avatar{display:none}
- .mobile-nav{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;margin-bottom:2px;scrollbar-width:none}
- .mobile-nav::-webkit-scrollbar{display:none}
- .mobile-nav button{white-space:nowrap;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:18px;padding:7px 11px;font-size:11px}
- .mobile-nav button.active{background:var(--accent2);color:var(--accent);border-color:var(--accent2)}
- .hero{margin-bottom:12px}.hero:after{right:8px;font-size:110px}
- .post{padding:12px 10px;gap:7px}.vote{min-width:23px}.post h3{font-size:14px}.post p{font-size:13px}
- .meta{font-size:10px;gap:4px}.postfoot{gap:3px}.textbtn{padding:6px 5px;font-size:11px}
- .composer{padding:12px}.modalback{padding:0;align-items:stretch}
- .modal{width:100%;min-height:100dvh;border-radius:0;padding:17px 14px;box-shadow:none}
- .modal h2{font-size:21px}.thread-page .modal{min-height:calc(100dvh - 20px);padding:17px 14px}
- .thread-page .modalback{min-height:calc(100dvh - 80px)}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{max-width:1200px;margin:auto;padding:10px 18px;display:flex;align-items:center;gap:14px}
+.logo{font:700 24px var(--serif);color:var(--accent);letter-spacing:-.5px;white-space:nowrap;line-height:1}
+.logo small{display:block;font:600 9px var(--sans);letter-spacing:2px;color:var(--muted);margin-top:3px}
+.search{flex:1;max-width:460px;margin-left:auto}
+.bar .btn.primary{padding:7px 10px}
+.search input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 12px;outline:none}
+.search input:focus{border-color:var(--accent)}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-weight:600;font-size:13px;white-space:nowrap}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{color:#fff;filter:brightness(1.05)}
+
+/* chips (mobile + quick links) */
+.chips{display:none;gap:6px;overflow-x:auto;padding:12px 16px 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{white-space:nowrap;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px}
+.chips a.active{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-soft);font-weight:600}
+
+/* layout */
+.shell{max-width:1200px;margin:0 auto;padding:18px;display:grid;grid-template-columns:200px minmax(0,1fr) 260px;gap:20px;align-items:start}
+.side{position:sticky;top:76px;display:flex;flex-direction:column;gap:16px}
+.rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:76px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.box h2{font:600 11px var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:7px;font-size:14px;color:var(--ink)}
+.nav a:hover{background:var(--chip)}
+.nav a.active{background:var(--accent-soft);color:var(--accent);font-weight:650}
+.nav .ico{width:18px;text-align:center;flex:none}
+.comms a{display:flex;gap:9px;padding:6px 4px;border-bottom:1px solid var(--line);align-items:flex-start}
+.comms a:last-child{border-bottom:0}
+.comms a:hover .cname{color:var(--accent)}
+.comms .cname{font-weight:600;font-size:13.5px;display:block;line-height:1.3}
+.comms .cdesc{font-size:12px;color:var(--muted);display:block;line-height:1.35}
+.dot{width:26px;height:26px;border-radius:7px;background:var(--chip);display:grid;place-items:center;flex:none;font-size:14px}
+.comms a.active .cname{color:var(--accent)}
+.heads a{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.heads a:last-child{border-bottom:0}
+.heads b{display:block;font-size:10px;letter-spacing:1px;color:var(--accent);margin-bottom:2px}
+.people div{padding:6px 0;font-size:13px}
+.people b{display:block}
+
+/* feed */
+.feedhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.feedhead h1{font-size:24px}
+.feedhead .sub{color:var(--muted);font-size:13.5px;margin-top:2px}
+.sorts{display:flex;gap:4px;background:var(--chip);padding:3px;border-radius:9px}
+.sorts button{border:0;background:transparent;padding:6px 11px;border-radius:7px;font-size:13px;color:var(--muted)}
+.sorts button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:650;box-shadow:var(--shadow)}
+.count{font-size:12.5px;color:var(--muted);margin:10px 0 10px}
+.feed{display:flex;flex-direction:column;gap:10px}
+.card{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.score{display:flex;flex-direction:column;align-items:center;min-width:34px;color:var(--muted);font-size:12px;padding-top:2px}
+.score b{color:var(--ink);font-size:14px}
+.card .meta,.thread .meta{display:flex;flex-wrap:wrap;gap:5px;font-size:12.5px;color:var(--muted)}
+.card .meta a{color:var(--accent);font-weight:650}
+.card .meta a:hover{text-decoration:underline}
+.card h3{font-size:18px;margin:6px 0 6px}
+.card h3 a:hover{color:var(--accent)}
+.excerpt{color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+[data-theme="dark"] .excerpt,.excerpt{color:var(--muted)}
+.preview{margin-top:10px;border-left:2px solid var(--line);padding:2px 0 2px 10px;font-size:13px;color:var(--muted)}
+.preview div{margin:3px 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.preview b{color:var(--ink);font-weight:600;margin-right:4px}
+.foot{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px;flex-wrap:wrap}
+.foot a{font-weight:650;color:var(--ink);padding:3px 0}
+.foot a:hover{color:var(--accent)}
+.tag{margin-left:auto;font-size:11px;letter-spacing:.4px;text-transform:uppercase;background:var(--chip);color:var(--muted);padding:3px 7px;border-radius:5px}
+.empty{text-align:center;padding:48px 16px;color:var(--muted)}
+.empty a{color:var(--accent);font-weight:650}
+
+/* thread page */
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumbs a:hover{color:var(--accent)}
+.thread{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.thread h1{font-size:26px;margin:10px 0 12px}
+.thread .op{font-size:15.5px;line-height:1.65;white-space:pre-line}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 4px;padding-top:14px;border-top:1px solid var(--line)}
+.actions .muted{font-size:13px;margin-left:auto}
+.thread h2{font-size:17px;margin:20px 0 6px}
+.comments{margin-top:6px}
+.comment{padding:10px 0 4px 12px;border-left:2px solid var(--line);margin-top:6px}
+.comment .cmeta{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.comment .cmeta b{color:var(--ink);font-weight:650}
+.fold{border:0;background:none;color:var(--muted);padding:0 2px;font-family:var(--sans);font-size:12px}
+.fold:hover{color:var(--accent)}
+.comment .cbody p{margin:4px 0 6px;font-size:14.5px;line-height:1.6}
+.comment.collapsed .cbody{display:none}
+.kids{margin-left:4px}
+.comment.collapsed{padding-bottom:0}
+.comment.collapsed .cmeta{opacity:.85}
+.comment.top{margin-top:14px;border-left-width:3px}
+
+/* modal (sign in only) */
+.modalback{position:fixed;inset:0;background:#1c1712a8;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.modalback.show{display:flex}
+.modal{width:min(520px,100%);background:var(--surface);border-radius:12px;padding:22px;box-shadow:0 15px 60px #0005;position:relative}
+.modal h2{font-size:23px;margin:6px 0 10px}
+.modal p{line-height:1.7;margin-bottom:10px}
+.close{position:absolute;top:10px;right:12px;border:0;background:none;font-size:22px;color:var(--muted)}
+
+footer{max-width:1200px;margin:0 auto;padding:4px 18px 30px;font-size:12px;color:var(--muted);line-height:1.6}
+footer a{text-decoration:underline}
+
+/* responsive */
+@media (max-width:1040px){
+  .shell{grid-template-columns:180px minmax(0,1fr)}
+  .rail{display:none}
+}
+@media (max-width:760px){
+  .shell{grid-template-columns:minmax(0,1fr);padding:12px 12px 0;gap:12px}
+  .side{display:none}
+  .chips{display:flex}
+  .bar{padding:10px 12px;gap:10px}
+  .bar .search{order:5;flex:1 0 100%;max-width:none;margin:0}
+  .logo{font-size:21px}
+  .logo small{display:none}
+  .bar .btn.hide-sm{display:none}
+  .feedhead h1{font-size:21px}
+  .card{padding:12px;gap:9px}
+  .card h3{font-size:16.5px}
+  .score{min-width:26px}
+  .thread{padding:16px 14px;border-radius:0 0 0 0;margin:0 -12px}
+  .thread h1{font-size:22px}
+  .actions .muted{margin-left:0;width:100%}
+  .modal{padding:18px}
 }
 </style>
 </head>
 <body>
-<header class="top"><div class="bar"><a class="logo" href="./" aria-label="Vasuddit home">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a><div class="search"><input id="search" placeholder="Search discussions, people, communities…" aria-label="Search"></div><button class="btn" id="random">Surprise me</button><button class="btn" id="themeToggle" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button><button class="btn primary" id="signIn">Sign In</button></div></header>
-<div class="wrap">
-<section class="hero"><div class="eyebrow">The public square of Aryavarta</div><h1>One world. A million opinions.</h1><p>From the royal courts of Hastinapura to the smallest village in Matsya — everyone has a story, and everyone has a say.</p><div class="date" id="edition"></div></section>
-<nav class="mobile-nav" id="mobileNav" aria-label="Explore Vasuddit"></nav>
-<div class="layout">
-<aside class="leftcol">
-<div class="panel"><h3>Your front page</h3><div class="navitem active" data-filter="all"><span class="ico">⌂</span> Home</div><div class="navitem" data-filter="popular"><span class="ico">♨</span> Popular today</div><div class="navitem" data-filter="latest"><span class="ico">◷</span> Latest</div><div class="navitem" data-filter="ama"><span class="ico">◉</span> Ask me anything</div><div class="navitem" data-filter="gita"><span class="ico">☸</span> Gita & Dharma</div></div>
-<div class="panel"><h3>Communities</h3><div id="communities"></div></div>
-<div class="panel"><h3>Explore by life</h3><div class="navitem" data-filter="common">🌾 Common folk</div><div class="navitem" data-filter="scholars">📜 Scholars</div><div class="navitem" data-filter="royalty">👑 Royalty & court</div><div class="navitem" data-filter="trade">🪙 Trade & work</div><div class="navitem" data-filter="women">🪷 Women's voices</div><div class="navitem" data-filter="forest">🌳 Forest communities</div></div>
-</aside>
-<main>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="#/" aria-label="Vasuddit home">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a>
+    <div class="search"><input id="search" type="search" placeholder="Search threads, people, communities" aria-label="Search threads"></div>
+    <button class="btn hide-sm" id="surprise" type="button">Surprise me</button>
+    <button class="btn" id="themeToggle" type="button" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button>
+    <button class="btn primary" id="signIn" type="button">Sign in</button>
+  </div>
+  <nav class="chips" id="chips" aria-label="Quick links"></nav>
+</header>
 
-<div class="feedhead"><h2 id="feedtitle">Today's conversations</h2><div class="tabs"><button class="tab active" data-sort="rank">For you</button><button class="tab" data-sort="new">New</button><button class="tab" data-sort="controversial">Controversial</button></div></div><div id="feed"></div><div class="empty" id="empty" hidden>No discussions found. Start one.</div>
-</main>
-<aside class="rightcol">
-<div class="panel"><div class="eyebrow" style="color:var(--accent)">Daily dispatch</div><div class="righttitle">The Sabha Bulletin</div><div id="headlines"></div><div class="sub" style="margin-top:8px">Fictional in-world reporting · Edition updates daily</div></div>
-<div class="panel"><div class="righttitle">Around Aryavarta</div><div class="people"><span class="avatar">🪶</span><div><b>Vidura</b><span class="sub">Hastinapura · Governance</span></div></div><div class="people"><span class="avatar">🪷</span><div><b>Gargi's study circle</b><span class="sub">Mithila · Philosophy</span></div></div><div class="people"><span class="avatar">🪙</span><div><b>Caravan guild</b><span class="sub">Taxila · Trade</span></div></div><div class="people"><span class="avatar">🏹</span><div><b>Ekalavya</b><span class="sub">Nishada lands · Archery</span></div></div><div class="people"><span class="avatar">🎵</span><div><b>Narada</b><span class="sub">Everywhere · Probably online</span></div></div></div>
-<div class="panel"><div class="righttitle">The town square poll</div><p style="font-size:12px;margin:0 0 8px">What should a good ruler prioritise?</p><div class="people">Fair laws · Food security · Trade and prosperity · Peace and security</div><div class="sub">Archived poll · visitor voting disabled</div></div>
-<div class="panel"><h3>A note on the setting</h3><div class="footnote">Vasuddit is an imagined social network set in the Mahabharata age. Historical and epic figures appear alongside fictional everyday inhabitants. Posts are fictional, written in English, and are not quotations from scripture.</div></div>
-</aside>
-</div></div>
-<div class="modalback" id="modal"><div class="modal"><button class="close" id="close">×</button><div id="modalcontent"></div></div></div>
-<div class="modalback" id="signinModal" role="dialog" aria-modal="true" aria-labelledby="signinTitle"><div class="modal"><button class="close" id="closeSignin" aria-label="Close">×</button><div class="eyebrow" style="color:var(--accent)">Temporal access office</div><h2 id="signinTitle">Hold on. What era are you from?</h2><p style="line-height:1.7">Our records indicate that you have arrived from a future age. Unfortunately, account registration is only available to residents of the Dvapara Yuga.</p><p style="line-height:1.7">Please travel back to the Common Era (CE), establish a suitably local identity, and try again. Until then, you are welcome to browse the archive. We regret the inconvenience caused by time itself.</p><button class="btn primary" id="ackSignin">I understand (probably)</button></div></div>
+<div class="shell">
+  <aside class="side" aria-label="Site navigation">
+    <div class="box nav" id="mainNav"></div>
+    <div class="box"><h2>Communities</h2><div class="comms" id="comms"></div></div>
+    <div class="box nav" id="groupNav"></div>
+  </aside>
+
+  <main id="view" aria-live="polite"><div class="empty">Loading the archive…</div></main>
+
+  <aside class="rail" aria-label="Archive information">
+    <div class="box"><h2>Daily dispatch · The Sabha Bulletin</h2><div class="heads" id="heads"></div></div>
+    <div class="box people"><h2>Around Aryavarta</h2>
+      <div><b>Vidura</b><span class="muted small">Hastinapura · Governance</span></div>
+      <div><b>Gargi's study circle</b><span class="muted small">Mithila · Philosophy</span></div>
+      <div><b>Caravan guild</b><span class="muted small">Taxila · Trade</span></div>
+      <div><b>Ekalavya</b><span class="muted small">Nishada lands · Archery</span></div>
+      <div><b>Narada</b><span class="muted small">Everywhere · Probably online</span></div>
+    </div>
+    <div class="box"><h2>A note on the setting</h2><p class="muted small">Vasuddit is an imagined social network set in the Mahabharata age. Historical and epic figures appear alongside fictional everyday inhabitants. Posts are fictional and are not quotations from scripture.</p></div>
+  </aside>
+</div>
+
+<footer>
+  <p id="edition"></p>
+  <p>Read-only archive. New threads arrive as new content packs. <a href="https://github.com/manikanta-dornala/Vasuddit">Source on GitHub</a></p>
+</footer>
+
+<div class="modalback" id="signinModal" role="dialog" aria-modal="true" aria-labelledby="signinTitle">
+  <div class="modal">
+    <button class="close" id="closeSignin" type="button" aria-label="Close">×</button>
+    <div class="small" style="letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);font-weight:700">Temporal access office</div>
+    <h2 id="signinTitle">Hold on. What era are you from?</h2>
+    <p>Our records indicate that you have arrived from a future age. Unfortunately, account registration is only available to residents of the Dvapara Yuga.</p>
+    <p>Please travel back to the Common Era (CE), establish a suitably local identity, and try again. Until then, you are welcome to browse the archive. We regret the inconvenience caused by time itself.</p>
+    <button class="btn primary" id="ackSignin" type="button">I understand (probably)</button>
+  </div>
+</div>
+
 <script>
-let communities=[];
-// Posts are loaded from JSON content packs below.
-const dayNo=Math.floor(Date.now()/86400000),dateStr=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});document.getElementById('edition').textContent='Daily edition · '+dateStr+' · Dvapara Yuga';
-const headlines=[
-[['KURU COURT','Succession questions return to the centre of debate'],['MARKETS','Northern caravan routes report rising transport costs'],['VILLAGE LIFE','Craft guilds call for a review of market levies'],['MITHILA','A public debate on who gets access to learning']],
-[['HASTINAPURA','Court watchers speculate about another closed-door meeting'],['TRADE','Merchants propose common weights and measures'],['MATSYA','Village councils discuss grain storage cooperatives'],['DHARMA','A new debate asks what duty demands of a ruler']],
-[['DWARAKA','Ship owners announce revised rates for western routes'],['EDUCATION','Teachers debate open learning beyond royal gurukuls'],['ANGa','Karna’s public Q&A draws questions from young archers'],['PUBLIC LIFE','Market women challenge an old licensing custom']]
-][dayNo%3];
-document.getElementById('headlines').innerHTML=headlines.map(x=>'<div class="headline"><b>'+x[0]+'</b>'+x[1]+'</div>').join('');
-document.getElementById('communities').innerHTML=communities.map(c=>'<div class="community"><span class="dot">'+c[1]+'</span><div><b>'+c[0]+'</b><div class="sub">'+c[2]+'</div></div></div>').join('');
-let posts=[];
-let peopleRegistry=[];
-let filter='all',sort='rank',search='';
-const $=id=>document.getElementById(id);
-function all(){return posts}
-function commentCount(list){return (list||[]).reduce((n,c)=>n+1+commentCount(c.replies),0)}
-function render(){let arr=all().filter(p=>{let f=filter==='all'||filter==='popular'||filter==='latest'||(filter==='ama'?p.community==='r/AMA':filter==='gita'?p.community==='r/Dharma':filter==='common'?p.group==='common':filter==='scholars'?p.group==='scholars':filter==='royalty'?p.group==='royalty':filter==='trade'?p.group==='trade':filter==='women'?p.group==='women':filter==='forest'?p.group==='forest':p.community===filter);let q=search.toLowerCase();return f&&(!q||(p.title+' '+p.body+' '+p.user+' '+p.community).toLowerCase().includes(q))});if(filter==='popular'||sort==='rank')arr.sort((a,b)=>b.score-a.score);if(filter==='all'&&sort==='rank')arr.sort((a,b)=>a.rank-b.rank);if(sort==='new'||filter==='latest')arr.sort((a,b)=>all().indexOf(a)-all().indexOf(b));if(sort==='controversial')arr.sort((a,b)=>commentCount(b.thread)-commentCount(a.thread));$('feedtitle').textContent=search?'Search results':({all:"Today's conversations",popular:'Popular across Aryavarta',latest:'The latest posts',ama:'Ask me anything',gita:'Gita & Dharma',common:'Common folk',scholars:'Scholars & teachers',royalty:'Royalty & court',trade:'Trade & working life',women:"Women's voices",forest:'Forest communities'})[filter]||filter;$('empty').hidden=arr.length>0;$('feed').innerHTML='<div class="feed-stats">'+arr.length+' discussions · '+arr.reduce((n,p)=>n+commentCount(p.thread),0)+' visible replies across this view</div>'+arr.map(p=>{let n=commentCount(p.thread),last=(p.thread||[]).slice(-2).reverse();return '<article class="post"><div class="vote"><b>▲</b><b>'+p.score+'</b></div><div class="postmain"><div class="meta"><span class="post-community">'+esc(p.community)+'</span> · <span class="post-author">'+esc(p.user)+'</span> · '+esc(p.role)+' · '+esc(p.time||'Archive')+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.body)+'</p>'+(last.length?'<div class="post-preview">'+last.map(c=>'<div><b>'+esc(Array.isArray(c)?c[0]:c.user)+'</b> '+esc((Array.isArray(c)?c[1]:c.body).slice(0,125))+( (Array.isArray(c)?c[1]:c.body).length>125?'…':'')+'</div>').join('')+'</div>':'')+'<div class="postfoot"><button class="textbtn" data-open="'+p.id+'">▤ '+n+' comments</button><button class="textbtn" data-open="'+p.id+'">Read thread ↗</button><span class="badge">'+esc(p.group)+'</span></div></div></article>'}).join('')}
+(() => {
+  'use strict';
 
-async function loadContent(){
- try{
-  const manifest=await fetch('./data/manifest.json').then(r=>{if(!r.ok)throw new Error('Manifest unavailable');return r.json()});
-  const registryPath=manifest.people||'data/people.json';
-  const worldPath=manifest.world||'data/world.json';
-  const registry=await fetch('./'+registryPath).then(r=>{if(!r.ok)throw new Error('People registry unavailable');return r.json()});
-  peopleRegistry=registry.people||[];
-  const world=await fetch('./'+worldPath).then(r=>{if(!r.ok)throw new Error('World data unavailable');return r.json()});
-  communities=world.communities||[];
-  $('communities').innerHTML=communities.map(c=>'<div class="community"><span class="dot">'+c.icon+'</span><div><b>'+esc(c.name)+'</b><div class="sub">'+esc(c.description)+'</div></div></div>').join('');
-  const packEntries=(manifest.packs||[]).map(entry=>typeof entry==='string'?{path:entry}:entry);
-  const packs=await Promise.all(packEntries.map(entry=>fetch('./'+entry.path).then(r=>{if(!r.ok)throw new Error('Could not load '+entry.path);return r.json()})));
-  posts=packs.flatMap((pack,packIndex)=>(pack.posts||[]).map((p,i)=>({...p,id:p.id||pack.id+'-'+i,slug:p.slug||slugify(p.title),score:p.score||0,comments:commentCount(p.thread||[]),rank:packIndex*100+(p.rank??i),time:p.time||pack.date||'In the archive'})));
-  $('edition').textContent='Content archive · '+posts.length+' discussions · '+(manifest.edition||'Dvapara Yuga')+' · '+peopleRegistry.length+' inhabitants · '+packs.length+' editions';
-  const stories=packs.flatMap(p=>p.headlines||[]);
-  if(stories.length)$('headlines').innerHTML=stories.slice(-5).map(x=>'<div class="headline"><b>'+esc(x.section)+'</b>'+esc(x.title)+'</div>').join('');
-  const mobileItems=[['all','Home'],['popular','Popular'],['latest','Latest'],['ama','AMA'],['gita','Dharma'],['common','Common folk'],['scholars','Scholars'],['royalty','Royalty'],['trade','Trade'],['women','Women'],['forest','Forest']];
-  $('mobileNav').innerHTML=mobileItems.map(x=>'<button type="button" data-filter="'+x[0]+'" class="'+(filter===x[0]?'active':'')+'">'+x[1]+'</button>').join('');
-  render();openThreadFromUrl();
- }catch(err){
-  $('feed').innerHTML='<div class="empty">The content archive could not be loaded. Please refresh the page.</div>';
-  console.error(err);
- }
-}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function threadKey(p){return p.slug||p.id}
-function findPost(key){return all().find(x=>x.id===key||x.slug===key)}
-function slugify(s){return String(s).toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
-function normalizeComment(c){if(Array.isArray(c))return {user:c[0],body:c[1],replies:[]};return {user:c.user,body:c.body,replies:c.replies||[]}}
-function renderComment(c,depth=0){c=normalizeComment(c);const person=peopleRegistry.find(x=>x.handle===c.user);const label=person?person.occupation+' · '+person.location:'resident';return '<div class="comment"><div class="comment-meta"><b>'+esc(c.user)+'</b><span>·</span><span>'+esc(label)+'</span></div><div class="comment-body">'+esc(c.body)+'</div>'+(c.replies&&c.replies.length?'<div class="comment-children">'+c.replies.map(x=>renderComment(x,depth+1)).join('')+'</div>':'')+'</div>'}
-function openPost(id,updateUrl=true){
- let p=findPost(id);if(!p)return;
- document.body.classList.add('thread-page');
- if(updateUrl){const u=new URL(location.href);u.searchParams.set('thread',threadKey(p));history.pushState({thread:threadKey(p)},'',u)}
- const total=commentCount(p.thread);
- $('modalcontent').innerHTML='<div class="eyebrow" style="color:var(--accent)">'+esc(p.community)+' · '+esc(p.role)+'</div><h2>'+esc(p.title)+'</h2><div class="sub">'+esc(p.user)+' · '+esc(p.time)+' · ▲ '+p.score+' · '+total+' comments</div><div class="thread-actions"><button class="btn" id="shareThread">↗ Share thread</button><button class="btn" id="backFeed">← Back to feed</button></div><div class="thread-link">'+esc(location.href)+'</div><p style="margin:15px 0;color:var(--muted)">'+esc(p.body)+'</p><hr style="border:0;border-top:1px solid var(--line)"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3>Discussion · '+total+' comments</h3><span class="sub">Archived discussion · read-only · nested replies</span></div><div id="comments">'+p.thread.map(c=>renderComment(c)).join('')+'</div>';
- $('modal').classList.add('show');
- $('shareThread').onclick=()=>shareThread(id);
- $('backFeed').onclick=closeThread;
+  /* ---------- constants ---------- */
+  const GROUPS = {
+    common: 'Common folk', scholars: 'Scholars', royalty: 'Royalty & court',
+    trade: 'Trade & work', women: "Women's voices", forest: 'Forest communities'
+  };
+  // key -> [label, community filter or null, default sort]
+  const LISTS = {
+    popular: ['Popular today', null, 'rank'],
+    latest: ['Latest posts', null, 'new'],
+    ama: ['Ask me anything', 'r/AMA', 'rank'],
+    dharma: ['Gita & Dharma', 'r/Dharma', 'rank']
+  };
+  const MAIN_NAV = [
+    ['#/', '⌂', 'Home'], ['#/list/popular', '♨', 'Popular today'], ['#/list/latest', '◷', 'Latest'],
+    ['#/list/ama', '◉', 'Ask me anything'], ['#/list/dharma', '☸', 'Gita & Dharma']
+  ];
+  const SORTS = [['rank', 'For you'], ['new', 'New'], ['controversial', 'Controversial']];
 
-}
-function shareThread(id){
- const p=findPost(id);if(!p)return;const u=new URL(location.href);u.searchParams.set('thread',threadKey(p));
- const btn=$('shareThread');
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u.href).then(()=>{if(btn)btn.textContent='Link copied'}).catch(()=>window.prompt('Copy this thread link',u.href));}
- else window.prompt('Copy this thread link',u.href);
-}
-function closeThread(){
- document.body.classList.remove('thread-page');$('modal').classList.remove('show');
- const u=new URL(location.href);u.searchParams.delete('thread');history.pushState({},'',u);
-}
-function openThreadFromUrl(){const key=new URLSearchParams(location.search).get('thread');if(key){if(findPost(key))openPost(key,false);else{const u=new URL(location.href);u.searchParams.delete('thread');history.replaceState({},'',u)}}}
-function setTheme(theme){
- document.documentElement.dataset.theme=theme;localStorage.setItem('vasuddit-theme',theme);
- $('themeToggle').textContent=theme==='dark'?'☀':'☾';
- $('themeToggle').title=theme==='dark'?'Switch to light theme':'Switch to dark theme';
- const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='dark'?'#171613':'#f5f2ec';
-}
-function initTheme(){const saved=localStorage.getItem('vasuddit-theme');const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;setTheme(saved||(prefersDark?'dark':'light'))}
+  /* ---------- state ---------- */
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const slugOf = name => name.replace(/^r\//, '').toLowerCase();
+  const countAll = list => (list || []).reduce((n, c) => n + 1 + countAll(c.replies), 0);
+  const newest = (a, b) => (b.pack - a.pack) || (b.index - a.index);
 
-document.addEventListener('click',e=>{
- const b=e.target.closest('button,.navitem');
- if(!b||b.disabled)return;
- if(b.dataset.filter!==undefined){
-  filter=b.dataset.filter;
-  document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));
-  render();return;
- }
- if(b.dataset.sort){
-  sort=b.dataset.sort;
-  document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));
-  render();return;
- }
- if(b.dataset.open){openPost(b.dataset.open);return}
- if(b.id==='signIn'){$('signinModal').classList.add('show');return}
- if(b.id==='closeSignin'||b.id==='ackSignin'){$('signinModal').classList.remove('show');return}
- if(b.id==='close'){closeThread();return}
- if(b.id==='random'){
-  const items=all();
-  if(items.length)openPost(items[Math.floor(Math.random()*items.length)].id);
-  return;
- }
-});
-$('search').addEventListener('input',e=>{search=e.target.value;render()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeThread()});$('signinModal').addEventListener('click',e=>{if(e.target===$('signinModal'))$('signinModal').classList.remove('show')});document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('signinModal').classList.contains('show'))$('signinModal').classList.remove('show');else if(document.body.classList.contains('thread-page'))closeThread()}});initTheme();$('themeToggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
-window.addEventListener('popstate',()=>{const id=new URLSearchParams(location.search).get('thread');if(id)openPost(id,false);else{document.body.classList.remove('thread-page');$('modal').classList.remove('show')}});
-loadContent();
+  let DATA = null;            // { posts, communities, people, headlines, edition }
+  let byId = new Map();       // slug -> post
+  let peopleByHandle = new Map();
+  let sort = 'rank';
+  let lastKey = null;
+  let loadError = false;
+
+  /* ---------- data ---------- */
+  async function load() {
+    const get = p => fetch(p).then(r => { if (!r.ok) throw new Error('Could not load ' + p); return r.json(); });
+    const m = await get('data/manifest.json');
+    const [people, world] = await Promise.all([get(m.people || 'data/people.json'), get(m.world || 'data/world.json')]);
+    const entries = (m.packs || []).map(e => typeof e === 'string' ? { path: e } : e);
+    const packs = await Promise.all(entries.map(e => get(e.path)));
+    const posts = packs.flatMap((pack, pi) => (pack.posts || []).map((p, i) => ({
+      ...p,
+      slug: p.slug,
+      score: p.score || 0,
+      thread: p.thread || [],
+      pack: pi,
+      index: i,
+      time: p.time || pack.date || 'In the archive'
+    })));
+    DATA = {
+      posts,
+      communities: world.communities || [],
+      people: people.people || [],
+      headlines: packs.flatMap(p => p.headlines || []).slice(-5).reverse(),
+      edition: m.edition || 'Dvapara Yuga'
+    };
+    byId = new Map(posts.map(p => [p.slug, p]));
+    peopleByHandle = new Map(DATA.people.map(p => [p.handle, p]));
+    $('edition').textContent = 'Content archive · ' + posts.length + ' discussions · ' + DATA.edition + ' · ' + DATA.people.length + ' inhabitants · ' + packs.length + ' editions';
+  }
+
+  /* ---------- routing ---------- */
+  // Hash routes: #/ · #/t/<slug> · #/r/<community> · #/g/<group> · #/list/<key> · #/search?q=
+  function parse() {
+    const raw = location.hash.replace(/^#\/?/, '');
+    const [path, query = ''] = raw.split('?');
+    const [kind = '', ...rest] = path.split('/');
+    return { kind: kind || 'home', arg: rest.map(decodeURIComponent).join('/'), q: new URLSearchParams(query) };
+  }
+
+  function notFound(message) {
+    return { title: 'Not found', html: `<div class="empty"><h1>Not found</h1><p style="margin:10px 0 16px">${esc(message)}</p><a href="#/">← Back to the square</a></div>` };
+  }
+
+  function matches(p, q) {
+    const hay = [p.title, p.body, p.user, p.community, p.role].join(' ') + ' ' + flatten(p.thread).join(' ');
+    return hay.toLowerCase().includes(q);
+  }
+  function flatten(list) { return (list || []).flatMap(c => [c.body, ...flatten(c.replies)]); }
+
+  function sorted(list) {
+    const arr = [...list];
+    if (sort === 'new') arr.sort(newest);
+    else if (sort === 'controversial') arr.sort((a, b) => countAll(b.thread) - countAll(a.thread) || newest(a, b));
+    else arr.sort((a, b) => b.score - a.score || newest(a, b));
+    return arr;
+  }
+
+  function feedView(r) {
+    let title, sub = '', list, defaultSort = 'rank', searchBox = false;
+    if (r.kind === 'home') {
+      title = "Today's conversations"; list = DATA.posts;
+    } else if (r.kind === 'r') {
+      const c = DATA.communities.find(c => slugOf(c.name) === r.arg);
+      if (!c) return notFound('That community is not in the archive.');
+      title = c.name; sub = c.description; list = DATA.posts.filter(p => p.community === c.name);
+    } else if (r.kind === 'g') {
+      if (!GROUPS[r.arg]) return notFound('That group is not in the archive.');
+      title = GROUPS[r.arg]; list = DATA.posts.filter(p => p.group === r.arg);
+    } else if (r.kind === 'list') {
+      const L = LISTS[r.arg];
+      if (!L) return notFound('That list is not in the archive.');
+      title = L[0]; defaultSort = L[2];
+      list = L[1] ? DATA.posts.filter(p => p.community === L[1]) : DATA.posts;
+    } else if (r.kind === 'search') {
+      const q = (r.q.get('q') || '').trim().toLowerCase();
+      title = q ? 'Results for “' + r.q.get('q').trim() + '”' : 'Search';
+      list = q ? DATA.posts.filter(p => matches(p, q)) : [];
+      searchBox = true;
+    } else {
+      return notFound('This page is not part of the archive.');
+    }
+    if (r.kind === 'home') defaultSort = 'rank';
+    return { title, defaultSort, html: `
+      <div class="feedhead">
+        <div><h1>${esc(title)}</h1>${sub ? `<div class="sub">${esc(sub)}</div>` : ''}</div>
+        <div class="sorts" role="group" aria-label="Sort posts">
+          ${SORTS.map(([k, label]) => `<button type="button" data-sort="${k}" aria-pressed="${sort === k}">${label}</button>`).join('')}
+        </div>
+      </div>
+      <div class="count">${searchBox && !r.q.get('q') ? 'Type in the search box above.' : list.length + ' discussion' + (list.length === 1 ? '' : 's')}</div>
+      <div class="feed">${list.length ? sorted(list).map(card).join('') : '<div class="empty">Nothing here yet. <a href="#/">Back to today’s conversations</a></div>'}</div>` };
+  }
+
+  function card(p) {
+    const n = countAll(p.thread);
+    const top = (p.thread || []).slice(-2);
+    return `
+    <article class="card">
+      <div class="score" title="${p.score} points"><span>▲</span><b>${p.score}</b></div>
+      <div style="min-width:0;flex:1">
+        <div class="meta"><a href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span><span>${esc(p.user)}</span><span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span></div>
+        <h3><a href="#/t/${esc(p.slug)}">${esc(p.title)}</a></h3>
+        <p class="excerpt">${esc(p.body)}</p>
+        ${top.length ? `<div class="preview">${top.map(c => `<div><b>${esc(c.user)}</b>${esc(c.body)}</div>`).join('')}</div>` : ''}
+        <div class="foot">
+          <a href="#/t/${esc(p.slug)}">▤ ${n} ${n === 1 ? 'comment' : 'comments'}</a>
+          <a href="#/g/${esc(p.group)}" class="tag" style="margin-left:auto;color:var(--muted);font-weight:600">${esc(GROUPS[p.group] || p.group)}</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function comment(c) {
+    const person = peopleByHandle.get(c.user);
+    const who = person ? person.occupation + ' · ' + person.location : 'resident';
+    const kids = c.replies || [];
+    return `
+    <div class="comment">
+      <div class="cmeta">
+        <button class="fold" type="button" data-fold aria-expanded="true" aria-label="Collapse reply">[–]</button>
+        <b>${esc(c.user)}</b><span>${esc(who)}</span>
+      </div>
+      <div class="cbody">
+        <p>${esc(c.body)}</p>
+        ${kids.length ? `<div class="kids">${kids.map(comment).join('')}</div>` : ''}
+      </div>
+    </div>`;
+  }
+
+  function threadView(slug) {
+    const p = byId.get(slug);
+    if (!p) return notFound('This thread is not in the archive.');
+    const n = countAll(p.thread);
+    return { title: p.title, html: `
+      <nav class="crumbs"><a href="#/">Home</a> / <a href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a></nav>
+      <article class="thread">
+        <div class="meta"><a href="#/r/${esc(slugOf(p.community))}" style="color:var(--accent);font-weight:650">${esc(p.community)}</a><span>·</span><span>${esc(p.user)}</span><span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span><span>·</span><span>▲ ${p.score}</span></div>
+        <h1>${esc(p.title)}</h1>
+        <p class="op">${esc(p.body)}</p>
+        <div class="actions">
+          <button class="btn" type="button" data-share="${esc(p.slug)}">Copy link</button>
+          <a class="btn" href="#/g/${esc(p.group)}">${esc(GROUPS[p.group] || p.group)}</a>
+          <span class="muted">${n} ${n === 1 ? 'comment' : 'comments'} · read-only archive</span>
+        </div>
+        <h2>Discussion</h2>
+        <div class="comments">${p.thread.length ? p.thread.map(comment).join('') : '<p class="muted">No replies have been archived yet.</p>'}</div>
+      </article>` };
+  }
+
+  function render() {
+    if (loadError) { $('view').innerHTML = '<div class="empty">The content archive could not be loaded. Please refresh the page.</div>'; return; }
+    if (!DATA) return;
+    const r = parse();
+    const key = r.kind + '/' + r.arg;
+    if (key !== lastKey) {
+      // a new page starts at the top, and a new feed starts with its own default sort
+      window.scrollTo(0, 0);
+      sort = r.kind === 'list' && LISTS[r.arg] ? LISTS[r.arg][2] : 'rank';
+      lastKey = key;
+    }
+    const out = r.kind === 't' ? threadView(r.arg) : feedView(r);
+    $('view').innerHTML = out.html;
+    document.title = (out.title ? out.title + ' · ' : '') + 'Vasuddit';
+    markActive();
+    if (r.kind !== 'search' && document.activeElement !== $('search')) $('search').value = '';
+  }
+
+  /* ---------- navigation chrome ---------- */
+  function renderChrome() {
+    $('mainNav').innerHTML = MAIN_NAV.map(([href, ico, label]) => `<a href="${href}" data-nav="${href}"><span class="ico">${ico}</span>${label}</a>`).join('');
+    $('comms').innerHTML = DATA.communities.map(c => `
+      <a href="#/r/${esc(slugOf(c.name))}" data-nav="#/r/${esc(slugOf(c.name))}">
+        <span class="dot">${esc(c.icon)}</span>
+        <span><span class="cname">${esc(c.name)}</span><span class="cdesc">${esc(c.description)}</span></span>
+      </a>`).join('');
+    $('groupNav').innerHTML = '<h2 style="font:600 11px var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);padding:0 9px;margin:4px 0 6px">Explore by life</h2>' +
+      Object.entries(GROUPS).map(([k, label]) => `<a href="#/g/${k}" data-nav="#/g/${k}">${label}</a>`).join('');
+    $('chips').innerHTML = [...MAIN_NAV.map(([href, , label]) => [href, label]), ...Object.entries(GROUPS).map(([k, l]) => ['#/g/' + k, l])]
+      .map(([href, label]) => `<a href="${href}" data-nav="${href}">${label}</a>`).join('');
+    $('heads').innerHTML = DATA.headlines.map(h => `<a href="#/list/latest"><b>${esc(h.section)}</b>${esc(h.title)}</a>`).join('');
+  }
+
+  function markActive() {
+    const current = location.hash || '#/';
+    document.querySelectorAll('[data-nav]').forEach(a => {
+      const on = a.dataset.nav === current;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* ---------- helpers ---------- */
+  function copyText(text, button) {
+    const done = () => { if (button) { const old = button.textContent; button.textContent = 'Link copied'; setTimeout(() => button.textContent = old, 1500); } };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, () => window.prompt('Copy this link', text));
+    } else window.prompt('Copy this link', text);
+  }
+  const shareUrl = slug => location.href.split('#')[0] + '#/t/' + slug;
+
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('vasuddit-theme', theme); } catch (e) {}
+    $('themeToggle').textContent = theme === 'dark' ? '☀' : '☾';
+    $('themeToggle').title = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme === 'dark' ? '#0b1219' : '#eaf0f5';
+  }
+  function initTheme() {
+    let saved = null;
+    try { saved = localStorage.getItem('vasuddit-theme'); } catch (e) {}
+    const dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+    setTheme(saved || (dark ? 'dark' : 'light'));
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener('click', e => {
+    const fold = e.target.closest('[data-fold]');
+    if (fold) {
+      const box = fold.closest('.comment');
+      const collapsed = box.classList.toggle('collapsed');
+      fold.textContent = collapsed ? '[+]' : '[–]';
+      fold.setAttribute('aria-expanded', String(!collapsed));
+      fold.setAttribute('aria-label', collapsed ? 'Expand reply' : 'Collapse reply');
+      return;
+    }
+    const share = e.target.closest('[data-share]');
+    if (share) { copyText(shareUrl(share.dataset.share), share); return; }
+    const sortBtn = e.target.closest('[data-sort]');
+    if (sortBtn) {
+      sort = sortBtn.dataset.sort;
+      const r = parse();
+      $('view').innerHTML = feedView(r).html;
+      return;
+    }
+    if (e.target.closest('#signIn')) { $('signinModal').classList.add('show'); $('closeSignin').focus(); return; }
+    if (e.target.closest('#closeSignin, #ackSignin')) { $('signinModal').classList.remove('show'); return; }
+    if (e.target.closest('#surprise') && DATA && DATA.posts.length) {
+      const p = DATA.posts[Math.floor(Math.random() * DATA.posts.length)];
+      location.hash = '#/t/' + p.slug;
+    }
+  });
+
+  $('signinModal').addEventListener('click', e => { if (e.target === $('signinModal')) $('signinModal').classList.remove('show'); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') $('signinModal').classList.remove('show'); });
+
+  $('search').addEventListener('input', e => {
+    const q = e.target.value.trim();
+    const target = q ? '#/search?q=' + encodeURIComponent(q) : (parse().kind === 'search' ? '#/' : null);
+    if (!target) return;
+    if (parse().kind === 'search') { history.replaceState(null, '', target); render(); }
+    else location.hash = target;
+  });
+  $('search').addEventListener('keydown', e => { if (e.key === 'Enter') e.preventDefault(); });
+
+  $('themeToggle').addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+
+  window.addEventListener('hashchange', render);
+
+  /* ---------- boot ---------- */
+  // Legacy links: ?thread=<slug> becomes #/t/<slug>
+  (function legacy() {
+    const t = new URLSearchParams(location.search).get('thread');
+    if (t) history.replaceState(null, '', location.pathname + '#/t/' + encodeURIComponent(t));
+  })();
+  initTheme();
+  load().then(() => { renderChrome(); render(); })
+        .catch(err => { loadError = true; console.error(err); render(); });
+})();
 </script>
-</body></html>
+</body>
+</html>

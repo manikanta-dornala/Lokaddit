@@ -250,6 +250,17 @@
           "user": "@weigh_scale",
           "body": "The beam is being tested again tomorrow. I will post the result, including the weight used for comparison.",
           "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "The rumour in the first edition said the weights in our lane had changed. I checked every one by hand. Two were honest, one had been filed down on the underside, and the stall that owned it has since sent me a gift. I did not accept the gift.",
+          "replies": [
+            {
+              "user": "@reed_cutter",
+              "body": "So the question I asked back then was right after all.",
+              "replies": []
+            }
+          ]
         }
       ]
     },

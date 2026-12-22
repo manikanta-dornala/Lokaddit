@@ -23,6 +23,7 @@ const slugs = new Set();
 let postCount = 0;
 let commentCount = 0;
 let maxDepth = 0;
+const bodySeen = new Map();
 
 function visitComments(comments, postId, depth = 1) {
   if (!Array.isArray(comments)) {
@@ -44,6 +45,8 @@ function visitComments(comments, postId, depth = 1) {
     }
     if (!handles.has(item.user)) fail(postId + ": unknown commenter " + item.user);
     if (typeof item.body !== "string" || !item.body.trim()) fail(postId + ": empty comment body");
+    else if (bodySeen.has(item.body)) fail(postId + ": comment body repeats " + bodySeen.get(item.body) + ": " + item.body.slice(0, 60));
+    else bodySeen.set(item.body, postId);
     if (item.replies !== undefined) visitComments(item.replies, postId, depth + 1);
   }
 }
