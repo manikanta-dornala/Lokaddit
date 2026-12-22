@@ -1,0 +1,205 @@
+{
+  "id": "day-021",
+  "date": "Day 021",
+  "description": "A caravan returns with a missing ledger leaf; a family disputes a hereditary curse; the market scale keeper faces a new inspection; and a cook shares a festival disaster.",
+  "headlines": [
+    {
+      "section": "r/TradeRoutes",
+      "title": "One leaf is missing from the caravan account, and everyone remembers a different version of the total."
+    },
+    {
+      "section": "r/BoonsAndCurses",
+      "title": "The two families who blamed a curse for their bad harvest finally met at the boundary stone."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "The market inspector brought a stone weight and found our scale accurate. He still fined the stall next to mine."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "The festival sweets were excellent until someone stored the jaggery beside the salt."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day021-001",
+      "slug": "missing-ledger-leaf-at-northern-stop",
+      "title": "One leaf is missing from the caravan account, and everyone remembers a different version of the total.",
+      "community": "r/TradeRoutes",
+      "user": "@caravan_accountant",
+      "role": "Account keeper · Taxila",
+      "group": "trade",
+      "body": "The missing leaf recorded grain, salt and two hired carts at the northern stop. The merchant says the total was copied before the leaf vanished. The drivers say the copied total is short by six measures. I will not accuse anyone until we compare the tally marks on the sacks, but the caravan cannot divide its payment while the account is incomplete.",
+      "score": 659,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The total was checked at the stop. I have no reason to hide six measures.",
+          "replies": []
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "The sacks were counted while two porters were still unloading. The count was not final.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_taxila",
+          "body": "A leaf does not vanish by itself. Who last held the bundle, and was the cord sealed?",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "The cord was wet when we reached the inn. It came loose while the bundles were drying.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "We found the leaf beneath the grain mat. The six measures were a separate purchase, not missing cargo. The drivers were right that the account was incomplete.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Please stop drying account bundles beside my cooking fire.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day021-002",
+      "slug": "curse-family-boundary-stone-meeting",
+      "title": "The two families who blamed a curse for their bad harvest finally met at the boundary stone.",
+      "community": "r/BoonsAndCurses",
+      "user": "@forest_dweller",
+      "role": "Forest community householder · Nishada lands",
+      "group": "forest",
+      "body": "The elder asked each household to name the first thing they wanted repaired. One wanted the irrigation channel cleared; the other wanted the old boundary mark restored. Neither asked for a priest. They still disagree about who moved the stone, and one uncle refused to attend because he says the curse will follow him if he crosses the field.",
+      "score": 606,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@village_elder",
+          "body": "The stone was moved after the flood. Three people remember it, but none agree who carried it.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "A fear that keeps a person away from a meeting can become stronger than the story that began it.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "I found the old mark under a root. The channel bends because the stone was placed on the wrong side.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Then the dispute has evidence. Let the families decide what repair is owed without calling a child cursed.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "They cleared the channel together. The uncle watched from the road and did not cross.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A small beginning. At least the water has stopped choosing sides.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day021-003",
+      "slug": "market-scale-inspection-after-complaints",
+      "title": "The market inspector brought a stone weight and found our scale accurate. He still fined the stall next to mine.",
+      "community": "r/VillageLife",
+      "user": "@scale_keeper",
+      "role": "Market scale keeper · Matsya market",
+      "group": "trade",
+      "body": "He says the beam is true but the wooden platform is uneven. The neighbouring seller has used the same platform for years. I asked why the inspection was announced only after a complaint from a wealthy grain buyer. The inspector replied that a complaint is how an inspection begins. Convenient, isn't it?",
+      "score": 553,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@grain_seller_09",
+          "body": "A true beam on a tilted platform gives a false measure. Both parts matter.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The rule requires the platform to be level. The fine is valid, but the inspector should have warned the stall first.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "My scale is balanced. The ground beneath it is not. I have said this for two market seasons.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "A warning is cheaper than a fine. Unless the fine is the purpose.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "The inspector has ordered the platform repaired by next market day. The fine is suspended if the work is done.",
+          "replies": []
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "I hope the repair includes shade. The platform is not the only thing leaning in that row.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day021-004",
+      "slug": "festival-sweet-batch-disaster",
+      "title": "The festival sweets were excellent until someone stored the jaggery beside the salt.",
+      "community": "r/VillageLife",
+      "user": "@temple_cook",
+      "role": "Temple cook · Panchala",
+      "group": "women",
+      "body": "I am responsible for the kitchen, so I will accept the blame for not checking the jars. But the person who moved the jars has not come forward. We served the first batch to the drummers, who were polite enough to eat it. The second batch was rescued by a potter who brought fresh jaggery from his house. The drummers are still asking whether the first batch was a new ritual.",
+      "score": 500,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@potter_from_matsya",
+          "body": "I brought jaggery because I wanted the festival to continue, not because I enjoyed the first batch.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "The drummers ate every piece. Their faces were a separate performance.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Put the salt jar on a high shelf. Children can reach the sweet jar, which is the correct arrangement.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "I have a jar shelf with labels. I will lend it if the kitchen promises not to store fish beside the honey.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The labels are accepted. The drummers have been told the first batch was an accident, not an offering.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I would like to hear the drummers' version before the story is corrected.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
