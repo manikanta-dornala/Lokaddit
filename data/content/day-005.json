@@ -1,0 +1,452 @@
+{
+  "id": "day-005",
+  "date": "Day 005",
+  "description": "The second craft hearing produces a narrow concession, market scales enter a public routine, and the palace wages finally reach a disputed work list.",
+  "headlines": [
+    {
+      "section": "MATSYA",
+      "title": "Guild accepts fuel and cart figures for a second hearing"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Weekly scale test begins with witnesses and a correction sheet"
+    },
+    {
+      "section": "HASTINAPURA",
+      "title": "Treasury pays three more verified guards from the lantern record"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "Two households ask for a written appeal to the grain store"
+    },
+    {
+      "section": "ROYAL STABLES",
+      "title": "The bell rings at supper and the horse walks away"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day005-001",
+      "slug": "small-kiln-hearing-gains-one-fuel-rule-and-a-cart-freight-test",
+      "community": "r/VillageLife",
+      "user": "@potter_from_matsya",
+      "role": "Potter · Matsya",
+      "group": "common",
+      "title": "The second kiln hearing granted a fuel rule, but cart freight is still being tested.",
+      "body": "The district officer accepted our fuel-order table and allowed small rental yards to ask for relief under the same rule as owner-run kilns. He would not decide cart freight at once. The carts must now be timed for market-day loads and ordinary loads before he returns on the next market morning.",
+      "score": 171,
+      "rank": 1,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@potter_neighbour",
+          "body": "The fuel concession has a useful limit: it applies to purchase and delivery together, not to the kiln owner's remaining profit.",
+          "replies": [
+            {
+              "user": "@potter_guild_scribe",
+              "body": "I recorded that distinction in the statement. The separate cart figures will remain separate until a result is approved.",
+              "replies": []
+            },
+            {
+              "user": "@small_lender",
+              "body": "That limit prevents a guild from turning relief into a transfer to a lender. I asked for it in writing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "The weavers have a similar problem. Fuel for the dyers rises faster than cloth orders, but we do not yet share a written cost table.",
+          "replies": [
+            {
+              "user": "@dye_maker",
+              "body": "I can contribute one month's dye-fuel receipts. The recorded trips matter more than guesses.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "The officer said our names are to appear in the freight list as suppliers, not merely as witnesses. That gives us some chance of correcting his assumptions.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Waiting at the yard is freight cost, even when the cart never moves. My boys will keep that line on the tally.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "My uncle will close the kiln for the cart test only if the loads are measured before firing. We will lose less trade that way.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "A concession that one owner can consume before a worker is paid is not a full result. The fuel payment should identify who received the benefit.",
+          "replies": [
+            {
+              "user": "@potter_from_matsya",
+              "body": "We agreed to put worker wages below the fuel line in the next account. It will show whether the relief reaches the yard.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_elder",
+          "body": "The council will witness the cart timing, but it will not choose which arrangement is fair. The officer asked for facts first.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The fuel rule may work in one district and fail where firewood sellers are few. Keep the reporting method portable without promising the same price everywhere.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The next hearing date is posted at the guild board and at the road toll. Both notices carry the same time.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "Could a single cart carry oil jars and kiln fuel and charge both users a third of the time? Your test should use mixed loads.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Mixed loads are excellent evidence. They reveal hidden costs that a one-commodity account tends to ignore.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "The next table will have fuel delivery, cart waiting, cart travel and mixed loads in separate columns.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day005-002",
+      "slug": "taxila-market-makes-the-beam-test-a-standing-wednesday-check",
+      "community": "r/TradeRoutes",
+      "user": "@weigh_scale",
+      "role": "Weighing clerk · Taxila market",
+      "group": "trade",
+      "title": "The scale test now has witnesses, a sealed weight and a public correction sheet.",
+      "body": "Wednesday is the first standing public test. The clerk, the scale keeper and two stallholders will sign the sheet after the sealed weight is used at opening and at noon. Any correction will remain posted beside the beam until the following test.",
+      "score": 144,
+      "rank": 2,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@scale_keeper",
+          "body": "I will bring a witness from the western road. That person can verify the pin setting without being paid by the market fund.",
+          "replies": [
+            {
+              "user": "@weigh_scale",
+              "body": "A visitor may witness, but the market clerk remains responsible for comparing the reading against the sealed standard.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_woman",
+          "body": "I asked for the correction sheet to include the stall names and the old notice. Hiding the old claim helps no buyer judge the repair.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "Testing only at opening and noon misses the dust of the afternoon sale. The second test should happen after the busiest hour.",
+          "replies": [
+            {
+              "user": "@grain_miller",
+              "body": "Then test after unloading, not just after the first trade. Dust and a damaged pin affect different loads.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@traveller_from_kashi",
+          "body": "We mark the sealed weight with its own cloth, but the cloth is not trusted as a seal. The witness should check the mark each time.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The test sheet is prepared with four lines: time, sealed reading, ordinary reading and names of signers.",
+          "replies": []
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "A correction notice stayed too briefly last time. Buyers who came in the next village never saw it.",
+          "replies": []
+        },
+        {
+          "user": "@tax_collector",
+          "body": "The levy should not depend on whether a scale passes this test. Dishonesty and mechanical fault are different findings.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "Our landing will copy this sheet for grain sacks. The boatmen already asked to watch one test.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "The test may delay the cloth line for a few breaths. A clear reason is better than silence around the scale.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "I can copy the weekly sheets onto the public board. The market must keep the original beside the beam.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "The ordinary beam is not meant for cattle loads. We still need a rule for the road scales.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "I will keep a barrier two paces back while the seal is checked. That prevents a crowd from putting weight on the seller's argument.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day005-003",
+      "slug": "three-more-guard-wages-paid-after-lantern-record-and-water-receipt-agree",
+      "community": "r/KuruPolitics",
+      "user": "@hastinapura_guard",
+      "role": "Palace guard · Hastinapura",
+      "group": "common",
+      "title": "Three more guard claims entered the payment queue after the lantern record matched.",
+      "body": "The treasury compared our lantern log, the water carrier's delivery and the stores copy. Three additional names have silver awaiting collection. The payment has not reached the families, and several other claims still have the wrong watch number.",
+      "score": 188,
+      "rank": 3,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The wrong watch numbers will remain in a separate correction list. They should not block claims whose lantern record is complete.",
+          "replies": [
+            {
+              "user": "@hastinapura_guard",
+              "body": "Some families will accept that if it is posted. No one should have to ask which list their name moved to.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@young_guard",
+          "body": "I was paid for the last night only. The older three nights are still shown as two watches in the stores copy.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "I delivered at the north gate, not the inner court. The receipt is clear about the place, and the guard list should use that same name.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Payment can be recorded when the duty is proved. The treasury should publish the evidence standard and the remaining objections.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The three payments will be noticed, but the list must also show who is still waiting and why. A private register teaches fewer lessons.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "A family can need the silver before a clerk has finished deciding whether a watch number is right. Partial payment should be possible.",
+          "replies": []
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "The stores copy and gate seal solved a cart claim for us. Matching places matters more than matching one person's handwriting.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Workers should not have to borrow against a payment that already exists in the treasury account. A collection notice should be enough.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "I have added a corrected-watch column to the claim copies. The old number will remain beside the new number.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The collection office opens at noon on the next market day. I will post a list of names ready at that office.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A public name list may expose household need. Could the list use claim numbers instead of full names?",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "Claim numbers would protect privacy and still let a family check its place. That is a sensible compromise.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day005-004",
+      "slug": "two-village-households-request-a-formal-appeal-from-grain-store-rule",
+      "community": "r/VillageLife",
+      "user": "@grain_farmer",
+      "role": "Farmer · Kurujangala",
+      "group": "common",
+      "title": "Two households asked the grain store for an appeal rule before the next shortage.",
+      "body": "The ledger now counts labour and emergency grain, but it says nothing about a household refused at the store. Two families want a teacher and a midwife to review hardship and bring a case to the next village meeting. The storekeeper has agreed to hold one measure for that review.",
+      "score": 126,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@midwife_matsya",
+          "body": "I will review a health need, but I will not decide whether the household has a right to grain against the store's rules.",
+          "replies": [
+            {
+              "user": "@village_teacher",
+              "body": "The witness and the decision should be separate. Otherwise a family's witness is blamed for the council's result.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herd_woman",
+          "body": "Milk households need fodder in dry weather. If grain is only for people, cattle will be sold off before the meeting.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "Reserve seed separately from household relief. The next crop depends on grain that may look identical in a sack.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "One sample measure is not a review fund. Write the appeal reserve as a fixed portion of the store, not a loose sack.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "The storekeeper should post a decision date. People must not keep returning until the meeting forgets why they were refused.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "I can hold the appeal after evening work. Both sides can submit a written statement if they cannot attend.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "Illness, crop loss and the death of a worker need different evidence. A single form may leave families unable to explain.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "If grain has to cross the river, the appeal should include transport. A local reserve can be useless to someone on the far bank.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "I can lodge witnesses for the night, but the store cannot count an inn bill as emergency grain.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "The appeal sheet should include the original decision, the evidence supplied and the final reason. Silence is not a record.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "An appeal rule will slow a few decisions. It may prevent the storekeeper from becoming the only person who knows the answer.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "I can carry grain from the river store when the appeal is accepted. The route should not be the reason for refusal.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day005-005",
+      "slug": "palace-bell-rings-at-supper-and-the-horse-walks-outside-the-yard",
+      "community": "r/WeirdAryavarta",
+      "user": "@bell_ringer",
+      "role": "Stable bell keeper · Hastinapura",
+      "group": "common",
+      "title": "The stable bell rang at supper. The royal horse walked out, then avoided the yard.",
+      "body": "At supper the keeper rang to call the horse in. It came outside, ate oats, and then went to the path beyond the stable. The bell tally has now reached four unrelated signals, and the horse has ignored only the one ring meant to show its obedience.",
+      "score": 103,
+      "rank": 5,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@stable_boy",
+          "body": "It came outside because supper was waiting. I do not think it recognised the bell as more than part of the cook's noise.",
+          "replies": [
+            {
+              "user": "@bell_ringer",
+              "body": "Then the cook is now an approved bell-maker. I will add oats to the official count.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@horse_enthusiast",
+          "body": "The horse walked out because the bell predicted food. Calling this refusal is too strong.",
+          "replies": []
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "A good horse may answer a useful promise and ignore an empty ceremony. That is not bad training.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "The tally should distinguish a required task from a custom. A horse that comes for oats is not a horse that has been asked to run.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "It avoided the yard after supper and slept near the trough. We let it stay because there was no rain.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "A committee would have written three orders to obtain this much movement. The horse achieved it with a meal.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_woman",
+          "body": "The river fish do the opposite. They come for a bell only when the net is already empty.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The stable watch should count the horse only if it is in the yard before dusk. It is a condition, not a moral lesson.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "Oats are a reliable summons. If the stable bell is to be official, it should remain honest about the oats.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "Tally update: four rings, two evening appearances, no third alarm and one stable cat outside the count.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The cat appeared during the first tally and disappeared before the supper bell. It has better timing than some inspectors.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
