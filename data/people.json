@@ -1,0 +1,231 @@
+{
+  "title": "Vasuddit People Registry",
+  "description": "Persistent fictional inhabitants. Handles and biographies are invented for this simulation.",
+  "people": [
+    {
+      "handle": "@potter_from_matsya",
+      "name": "Keshava",
+      "occupation": "Potter",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🏺",
+      "bio": "A kiln owner whose palace contract is becoming unprofitable; outspoken about craft levies."
+    },
+    {
+      "handle": "@weaver_by_the_river",
+      "name": "Nila",
+      "occupation": "Weaver",
+      "location": "Matsya river settlements",
+      "group": "common",
+      "avatar": "🧵",
+      "bio": "A skilled weaver who tracks yarn prices and organises other craft workers."
+    },
+    {
+      "handle": "@village_headman",
+      "name": "Dhruva",
+      "occupation": "Village headman",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🌾",
+      "bio": "A cautious local leader who prefers petitions and collective bargaining."
+    },
+    {
+      "handle": "@grain_seller_09",
+      "name": "Soma",
+      "occupation": "Grain seller",
+      "location": "Kurujangala",
+      "group": "trade",
+      "avatar": "🌾",
+      "bio": "A market trader concerned about the gap between harvest prices and household prices."
+    },
+    {
+      "handle": "@merchant_of_taxila",
+      "name": "Rudra Datta",
+      "occupation": "Caravan merchant",
+      "location": "Taxila",
+      "group": "trade",
+      "avatar": "🐪",
+      "bio": "A route trader who shares practical reports but is accused of protecting merchant interests."
+    },
+    {
+      "handle": "@dwaraka_shipping",
+      "name": "Mitra",
+      "occupation": "Ship-owner",
+      "location": "Dwaraka",
+      "group": "trade",
+      "avatar": "⛵",
+      "bio": "A coastal trader arguing for safer and more predictable sea routes."
+    },
+    {
+      "handle": "@gargi_discusses",
+      "name": "Gargi",
+      "occupation": "Teacher and philosopher",
+      "location": "Mithila",
+      "group": "scholars",
+      "avatar": "📜",
+      "bio": "A formidable public debater who insists that arguments be judged on their merits."
+    },
+    {
+      "handle": "@mithila_reader",
+      "name": "Maitreyi",
+      "occupation": "Scholar",
+      "location": "Mithila",
+      "group": "women",
+      "avatar": "🪷",
+      "bio": "A scholar who challenges the treatment of women's learning as an exception."
+    },
+    {
+      "handle": "@village_teacher",
+      "name": "Satyaka",
+      "occupation": "Teacher",
+      "location": "Matsya villages",
+      "group": "scholars",
+      "avatar": "📚",
+      "bio": "A village teacher who wants learning to be available beyond wealthy households."
+    },
+    {
+      "handle": "@vidura_speaks",
+      "name": "Vidura",
+      "occupation": "Royal administrator",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "🪶",
+      "bio": "A senior adviser who argues for accountable use of public resources."
+    },
+    {
+      "handle": "@court_observer",
+      "name": "Sanjaya",
+      "occupation": "Court correspondent",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "🪶",
+      "bio": "A careful observer of court decisions, succession debates and their public consequences."
+    },
+    {
+      "handle": "@karna_of_anga",
+      "name": "Karna",
+      "occupation": "King of Anga",
+      "location": "Anga",
+      "group": "royalty",
+      "avatar": "☀️",
+      "bio": "A ruler and archer who speaks often about dignity, training and public duty."
+    },
+    {
+      "handle": "@draupadi_discourse",
+      "name": "Draupadi",
+      "occupation": "Queen",
+      "location": "Panchala",
+      "group": "women",
+      "avatar": "🪷",
+      "bio": "A politically engaged queen who rejects gossip disguised as public concern."
+    },
+    {
+      "handle": "@ekalavya",
+      "name": "Ekalavya",
+      "occupation": "Archer",
+      "location": "Nishada lands",
+      "group": "forest",
+      "avatar": "🏹",
+      "bio": "An accomplished archer whose experience informs debates about access to teachers."
+    },
+    {
+      "handle": "@forest_dweller",
+      "name": "Madhuka",
+      "occupation": "Forest community householder",
+      "location": "Nishada lands",
+      "group": "forest",
+      "avatar": "🌳",
+      "bio": "A landholder with a long-running dispute involving a wandering ascetic."
+    },
+    {
+      "handle": "@narada_muni",
+      "name": "Narada",
+      "occupation": "Wandering sage",
+      "location": "Across Aryavarta",
+      "group": "scholars",
+      "avatar": " वी",
+      "bio": "A travelling interlocutor who carries news between distant communities."
+    },
+    {
+      "handle": "@hastinapura_guard",
+      "name": "Aruni",
+      "occupation": "Palace guard",
+      "location": "Hastinapura",
+      "group": "common",
+      "avatar": "🛡",
+      "bio": "A guard concerned with delayed wages and the households dependent on them."
+    },
+    {
+      "handle": "@quartermaster_kuru",
+      "name": "Pratipa",
+      "occupation": "Quartermaster",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "📦",
+      "bio": "A treasury officer who understands the paperwork behind military pay delays."
+    },
+    {
+      "handle": "@retired_charioteer",
+      "name": "Vajra",
+      "occupation": "Retired charioteer",
+      "location": "Hastinapura",
+      "group": "common",
+      "avatar": "🐎",
+      "bio": "A former chariot crewman who advocates for workers below the rank of commanders."
+    },
+    {
+      "handle": "@anonymous_dairywoman",
+      "name": "Yashoda",
+      "occupation": "Dairy seller",
+      "location": "Matsya",
+      "group": "women",
+      "avatar": "🥛",
+      "bio": "A market woman challenging a local rule that appears to bar women from holding stall licences."
+    },
+    {
+      "handle": "@market_clerk",
+      "name": "Kumuda",
+      "occupation": "Market clerk",
+      "location": "Matsya",
+      "group": "trade",
+      "avatar": "🪙",
+      "bio": "A clerk familiar with local market records and licensing procedures."
+    },
+    {
+      "handle": "@caravan_accountant",
+      "name": "Suvrata",
+      "occupation": "Account keeper",
+      "location": "Taxila",
+      "group": "trade",
+      "avatar": "🧮",
+      "bio": "A meticulous caravan accountant who distrusts claims unsupported by ledgers."
+    },
+    {
+      "handle": "@stable_boy",
+      "name": "Chitra",
+      "occupation": "Stable hand",
+      "location": "Hastinapura",
+      "group": "common",
+      "avatar": "🐎",
+      "bio": "A young worker who knows the temperaments of the royal stables."
+    },
+    {
+      "handle": "@skeptic_arya",
+      "name": "Arya",
+      "occupation": "Student",
+      "location": "Panchala",
+      "group": "scholars",
+      "avatar": "🪔",
+      "bio": "A persistent questioner who dislikes easy answers."
+    },
+    {
+      "handle": "@janaka_reader",
+      "name": "Janaki",
+      "occupation": "Court reader",
+      "location": "Mithila",
+      "group": "women",
+      "avatar": "📜",
+      "bio": "A reader and organiser of public philosophical gatherings."
+    }
+  ]
+}
