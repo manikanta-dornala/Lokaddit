@@ -113,6 +113,46 @@
       "id": "day-022",
       "path": "data/content/day-022.json",
       "date": "Day 022"
+    },
+    {
+      "id": "day-023",
+      "path": "data/content/day-023.json",
+      "date": "Day 023"
+    },
+    {
+      "id": "day-024",
+      "path": "data/content/day-024.json",
+      "date": "Day 024"
+    },
+    {
+      "id": "day-025",
+      "path": "data/content/day-025.json",
+      "date": "Day 025"
+    },
+    {
+      "id": "day-026",
+      "path": "data/content/day-026.json",
+      "date": "Day 026"
+    },
+    {
+      "id": "day-027",
+      "path": "data/content/day-027.json",
+      "date": "Day 027"
+    },
+    {
+      "id": "day-028",
+      "path": "data/content/day-028.json",
+      "date": "Day 028"
+    },
+    {
+      "id": "day-029",
+      "path": "data/content/day-029.json",
+      "date": "Day 029"
+    },
+    {
+      "id": "day-030",
+      "path": "data/content/day-030.json",
+      "date": "Day 030"
     }
   ]
 }
