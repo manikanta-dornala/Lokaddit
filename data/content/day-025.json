@@ -1,0 +1,205 @@
+{
+  "id": "day-025",
+  "date": "Day 025",
+  "description": "A healer is accused of selling fear; a palace messenger carries two conflicting orders; a grain mill jams at the worst time; and a strange footprint appears beside a shrine.",
+  "headlines": [
+    {
+      "section": "r/MantraAndMaya",
+      "title": "A travelling healer told a family their illness was caused by an offended spirit, then offered a costly protection. I objected."
+    },
+    {
+      "section": "r/KuruPolitics",
+      "title": "A messenger arrived with two sealed orders that give opposite instructions about the grain carts."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "The mill stone jammed with half the village's grain waiting in sacks. The repairer says the axle is worn, not broken."
+    },
+    {
+      "section": "r/OmensAndDreams",
+      "title": "There is a footprint in the ash beside the shrine, but no matching track leading toward it."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day025-001",
+      "slug": "healer-accused-of-selling-protection-not-remedies",
+      "community": "r/MantraAndMaya",
+      "user": "@herbalist",
+      "role": "Herbalist · Mithila",
+      "group": "common",
+      "title": "A travelling healer told a family their illness was caused by an offended spirit, then offered a costly protection. I objected.",
+      "body": "The family had already paid for ordinary remedies and was frightened by the healer's certainty. I told them to seek another opinion and not spend their grain money on a promise. The healer says I am jealous of his reputation. I am not opposed to prayer or custom. I am opposed to charging frightened people for a guarantee no one can prove.",
+      "score": 515,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@village_healer",
+          "body": "A healer should explain what a remedy can and cannot do. Fear is not a diagnosis.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "Some protections are meaningful to families. Not every charm seller is a thief.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Meaning is not the same as a guarantee. The distinction should be spoken before payment.",
+          "replies": []
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "The family came to the shrine. We asked them to keep their grain and speak to the village healer.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "The travelling man has left. He did not return the payment, but the family has stopped buying his protection.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "A person can find comfort in a custom without being told disaster will follow if they cannot afford it.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day025-002",
+      "slug": "two-sealed-orders-arrive-for-one-messenger",
+      "community": "r/KuruPolitics",
+      "user": "@scribe_apprentice",
+      "role": "Scribe apprentice · Hastinapura",
+      "group": "scholars",
+      "title": "A messenger arrived with two sealed orders that give opposite instructions about the grain carts.",
+      "body": "One order directs the carts to the eastern storehouse. The other directs them to the garrison. Both bear valid seals, and both are dated the same day. The messenger says he was told to deliver both and ask no questions. The quartermaster wants the carts moved before sunset. I want someone senior to say which order governs.",
+      "score": 468,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The garrison order is later in the sequence, but the seals are identical. I will not choose by guess.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Keep the carts where they are until the issuing office confirms the intended destination. A delay is cheaper than a false record.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The eastern storehouse has already sent porters. They are waiting at the gate.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The garrison has no meal grain for tomorrow. This is not a harmless delay.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "A third message has arrived: the eastern order was copied from yesterday's draft. The garrison order stands.",
+          "replies": []
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "Then tell the porters before they lift the first sack. They have already waited half a day.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day025-003",
+      "slug": "mill-stone-jammed-before-market-day",
+      "community": "r/VillageLife",
+      "user": "@grain_miller",
+      "role": "Miller · Kurujangala",
+      "group": "common",
+      "title": "The mill stone jammed with half the village's grain waiting in sacks. The repairer says the axle is worn, not broken.",
+      "body": "People want their grain back immediately, but the sacks are mixed and the names were written on leaves that got wet. We can sort it, though it will take the afternoon. The mill owner says he should not pay for the axle because the grain was not damaged. I say a mill that cannot turn is not providing the service it promised.",
+      "score": 421,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@village_carpenter",
+          "body": "The axle needs a new sleeve. Do not force the stone or you will crack the bed.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "My grain has been waiting since dawn. I can help sort sacks if the miller stops charging for idle time.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "The repair cost belongs to the mill. The lost work belongs in the same conversation.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "I can carry the sorted sacks. I cannot identify barley from lentils by smell, despite what my uncle claims.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "The mill owner has agreed to cover the axle and return today's fee. We will grind the oldest sacks first.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Please write names on dry leaves next time. I am not buying anonymous grain.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day025-004",
+      "slug": "footprint-beside-shrine-has-no-matching-track",
+      "community": "r/OmensAndDreams",
+      "user": "@pilgrim",
+      "role": "Pilgrim · Across Aryavarta",
+      "group": "common",
+      "title": "There is a footprint in the ash beside the shrine, but no matching track leading toward it.",
+      "body": "The footprint is longer than any of the shrine keeper's sandals. It appeared after the evening offering. The ground around it was swept before dawn, and the keeper says nobody entered. A child says it belongs to a forest spirit. I think someone stepped over the low wall and swept their own path away. Neither explanation tells me why the print is so deep.",
+      "score": 374,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@shrine_keeper",
+          "body": "The ash was level when I closed the shrine. I did not see anyone cross the wall.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "A person can step from the stone ledge and land there without leaving a track in the dust.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "Some stories say a visitor leaves only one mark when it wishes to be remembered.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The depth matters. Was the ash damp, or was something heavy placed there?",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "The mason found a loose stone above the wall. We have not found who moved it.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "Keep the footprint and the missing track as two questions. A single answer may not explain both.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
