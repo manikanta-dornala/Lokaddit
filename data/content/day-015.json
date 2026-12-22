@@ -1,0 +1,423 @@
+{
+  "id": "day-015",
+  "date": "Day 015",
+  "description": "The Dwaraka boat inquiry widens, a disputed dowry reaches the guild, the council goat returns with a witness, and a river dream is put to the test.",
+  "headlines": [
+    {
+      "section": "DWARAKA HARBOUR",
+      "title": "Families demand the missing crew be named before the drifting boat is released"
+    },
+    {
+      "section": "MATSYA",
+      "title": "Weavers bring the disputed dowry cloth to the guild for a public count"
+    },
+    {
+      "section": "KURU COURT",
+      "title": "The council goat returns the missing minute, though one line has been eaten"
+    },
+    {
+      "section": "RIVER & RITES",
+      "title": "Boatmen hold a dawn vigil for forgotten dreams and disagree over what they heard"
+    },
+    {
+      "section": "CRAFT GUILDS",
+      "title": "Bronze bell repair delayed after shrine and caster dispute who pays for the crack"
+    },
+    {
+      "section": "MARKET",
+      "title": "Oil sellers refuse the priest's sleeping prices as a lawful market measure"
+    },
+    {
+      "section": "FESTIVAL",
+      "title": "Spring flower procession delayed because garland makers demand their wages first"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day015-001",
+      "slug": "dwaraka-families-demand-the-missing-crew-be-named-before-the-boat-is-released",
+      "community": "r/TradeRoutes",
+      "user": "@dwaraka_shipping",
+      "role": "Ship-owner · Dwaraka",
+      "group": "trade",
+      "title": "The families of the missing boat crew want their names entered before the harbour releases the vessel.",
+      "body": "The drifting boat has been brought inside the harbour. Its cargo space is empty, its sail is still tied, and the oars remain shipped. Three families have now come forward. The harbour master says he will not enter names until the owner of the boat appears. The owner is one of the missing men. We have asked the harbour council to hear the families first.",
+      "score": 361,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@widow_weaver",
+          "body": "One of the men was my brother. His wife has been sent from one doorway to another for four days. Write his name first; the boat can wait.",
+          "replies": [
+            {
+              "user": "@dwaraka_shipping",
+              "body": "I have written the names on my own copy of the harbour roll. The master says only his hand can make them official.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "A vessel does not drift out with its oars put away unless somebody has decided not to row. Ask who last saw the crew together, not who last saw the boat.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "If the owner is missing, the cargo debt will be placed on the nearest living relative. I have seen this done on the northern road. Do not let the harbour clerk write that line quietly.",
+          "replies": [
+            {
+              "user": "@market_clerk",
+              "body": "A debt cannot be assigned by a harbour clerk without a named agreement. If he writes it, ask for the seal and the witness.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@river_boatman",
+          "body": "The empty boat was seen beyond the outer marker before dawn. The tide was moving out. Somebody aboard knew the channel well enough to leave without striking the rocks.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Everyone has a theory and nobody has produced a passenger list. Find the list before turning a missing crew into a tale about the sea.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The harbour master has sent a message to the court asking for a royal seal. The families asked for names, not a royal seal. This is how a small question becomes a season of waiting.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The families will be heard tomorrow at the outer hall. I will attend, and I will bring the boat's old account leaf even if the master refuses to read it.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day015-002",
+      "slug": "the-dowry-cloth-has-been-brought-to-the-matsya-guild-for-a-public-count",
+      "community": "r/WomensVoices",
+      "user": "@weaver_by_the_river",
+      "role": "Weaver · Matsya",
+      "group": "women",
+      "title": "The disputed dowry cloth has reached the guild. Both families have brought their own count.",
+      "body": "The bride's family says seven lengths of cloth were woven and delivered. The groom's family says five arrived, and that two were promised but never given. We laid the pieces on the guild floor today. There are six. The seventh is not in either household, and both families have now accused the weavers of hiding it.",
+      "score": 348,
+      "rank": 2,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@widow_weaver",
+          "body": "A length can be cut after delivery. Count the selvedges and ask whether the missing piece was ever whole.",
+          "replies": [
+            {
+              "user": "@weaver_by_the_river",
+              "body": "We did. One edge is cut cleanly, but the other has the old loom finish. It may have been divided in the bride's house.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_woman",
+          "body": "My sister bought one of those lengths for a wedding wrap. She says the cloth was already short when she saw it. Nobody asked her because she sells vegetables and not silk.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The guild should not decide a family quarrel by counting cloth alone. Ask the two women who carried the bundle. They know where it was opened.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "If the families have enough time to argue over one length, they have enough time to mend the cracked water jars they borrowed from my yard last month.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "The delivery leaf says seven, but the witness mark beside the number is smudged. I can read either seven or a badly written one. The scribe who made it has gone to Panchala.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "Do not make the bride stand before a row of elders while men count what was carried into her new home. Let her say what she received and whether she was asked to surrender any of it.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "The bride has asked to speak at the next guild sitting. We will hear her before either family is allowed to accuse the loom workers again.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day015-003",
+      "slug": "the-council-goat-has-returned-the-minute-but-one-line-is-missing",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "Royal administrator · Hastinapura",
+      "group": "royalty",
+      "title": "The council goat has returned the missing minute. One line is gone, and the goat has declined to explain.",
+      "body": "The goat was found behind the grain shed with the council minute caught beneath its collar. Most of the palm leaf is intact. The line recording who proposed the peacock's grain allotment seal has been eaten. The clerk says the remaining text is enough to preserve the ruling. The sergeant says the goat has destroyed the only useful part.",
+      "score": 329,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@hastinapura_guard",
+          "body": "The goat was not behind the grain shed. It was in the guard room, and it ate the corner of my duty tally before anyone noticed the council leaf.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "The missing line can be restored if two people who heard the proposal agree on its wording. Unfortunately, the two people are the clerk and the sergeant.",
+          "replies": [
+            {
+              "user": "@court_observer",
+              "body": "I heard the proposal. It was the clerk, and he said the bird had already been entered in the grain roll.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "The goat has more influence over the council than half the men seated in it. Give it a stool and let it vote.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Before the goat is blamed, ask why the leaf was left beside grain. A hungry animal follows the smell. A clerk should know this.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The goat is not accused of misconduct. The clerk is instructed to make a copy from the witnesses, and the original will remain as it is.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The stable horse has heard of the goat's success and is now standing beside the council door with a folded leaf in its mouth.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "That leaf is my feed tally. Please do not make the horse a witness; it cannot count and it knows it.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day015-004",
+      "slug": "the-boatmen-held-a-dawn-vigil-for-forgotten-dreams-and-heard-three-different-things",
+      "community": "r/Dharma",
+      "user": "@river_boatman",
+      "role": "Boatman · Dwaraka hinterland",
+      "group": "common",
+      "title": "We held the dawn vigil for forgotten dreams. Three boatmen remember three different voices.",
+      "body": "The old tellers say a dream forgotten at dawn is carried downriver. We sat by the bank before sunrise and listened. One man heard a woman singing, one heard a child calling from the reeds, and I heard nothing but the ferry rope against the post. The storyteller who began this claim says the river was quiet because we did not bring an offering. The other boatmen say he is collecting offerings for himself.",
+      "score": 302,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@wandering_rishi",
+          "body": "A dream is not a message merely because it has been forgotten. Sometimes the mind puts away what it cannot carry into the day.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The rope makes that sound when the current turns. I have heard it through thirty monsoons. If it was a voice, it was a very patient one.",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "My mother told me the river keeps the names of those who leave without farewell. I have come to ask whether a name can be returned.",
+          "replies": [
+            {
+              "user": "@widow_weaver",
+              "body": "If the river kept every name, it would have no room for water. Your mother gave you a story so you would keep remembering.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The storyteller heard three accounts and asked for an offering. That is the only part of this tale that has a witness.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "There were children playing by the reeds before sunrise. One was singing and another was calling. The river has been accused of carrying what was already on its bank.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A story that asks for payment before it answers a question is a merchant's story wearing a sage's robe.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "We will sit again tomorrow without the storyteller and without an offering. If the river speaks, it can do so to people who have already paid their ferry fare.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day015-005",
+      "slug": "the-south-shrine-bell-repair-is-delayed-over-who-must-pay-for-the-crack",
+      "community": "r/ArtisansGuild",
+      "user": "@copper_worker",
+      "role": "Bronze caster · Panchala",
+      "group": "common",
+      "title": "The south shrine bell repair is delayed. The priest says the caster made it badly; I say the beam was never sound.",
+      "body": "The bell has been silent since the last west wind. I examined the crack and found that the iron hook above it has worn through the beam. The priest wants a new bell at the old price. I have asked for payment for the repair of the beam as well. He says the shrine pays for bronze, not carpentry. The carpenter says the shrine owes him for the last beam already.",
+      "score": 287,
+      "rank": 5,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@village_carpenter",
+          "body": "The beam was sound when I fitted it. The hook was replaced by the shrine's own attendant, who chose a thinner piece because the proper iron cost more.",
+          "replies": [
+            {
+              "user": "@temple_cook",
+              "body": "I remember the attendant carrying the old hook away. He said it was being kept as an offering, which seemed a strange use for a piece of iron.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "I told the priest the bell was shifting before the crack appeared. He said a bell keeper should ring bells, not inspect their hooks.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "If the beam is replaced, the wall above it must be checked too. I will not stand beneath a new bell while old stone is shedding dust.",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "I will cast no replacement until the hook and beam are settled. I have no wish to hear my work blamed for a second failure.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The shrine elders will meet with the carpenter and caster together. Neither should be asked to repair what the other has not inspected.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "A bell is meant to call people together. It has instead brought three craftsmen to a dispute and not one priest to the meeting.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The priest has asked me to serve the craftsmen rice at the meeting. I will do so, but I am not paying for the rice from the kitchen stores again.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day015-006",
+      "slug": "oil-sellers-refuse-to-use-the-priests-sleeping-prices-as-the-market-measure",
+      "community": "r/TradeRoutes",
+      "user": "@market_watch",
+      "role": "Market watchman · Matsya",
+      "group": "trade",
+      "title": "Oil sellers refuse the priest's sleeping prices as the market measure.",
+      "body": "The hill priest's night recitation has become a market problem. Two oil sellers say buyers are demanding the prices he spoke in his sleep. A third says the priest named a price from last season. The market clerk has posted a notice that only the public measure and the day's declared price count at the stalls. The priest's students are calling the notice an insult to the shrine.",
+      "score": 263,
+      "rank": 6,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@market_clerk",
+          "body": "The notice is plain. A price spoken in a courtyard is not a price declared at a stall, and no seller is bound by a sleeping man's words.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "If the priest's words are not binding, why did the students write them down and carry them to the market? They have made a private dream into a public demand.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Yesterday a buyer accused me of hiding barley because the priest had named a lower price in his sleep. I told him to buy his grain from the priest's pillow.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "A market price is an agreement between seller and buyer. A dream may be a warning, but it cannot set the measure for another person's labour.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "The students should copy the priest's words beside the actual market prices for seven mornings. If they differ, they may learn something about dreams and memory.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "The priest has been given a bitter sleeping draught for his cough. Ask whether he began reciting prices after the draught, before asking the gods to explain it.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The sellers have agreed to keep the notice posted. The students may observe the market, but they may not collect a fee for reading a priest's sleep aloud.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day015-007",
+      "slug": "the-spring-flower-procession-is-delayed-until-the-garland-makers-are-paid",
+      "community": "r/Villages",
+      "user": "@travelling_musician",
+      "role": "Musician · travelling between kingdoms",
+      "group": "women",
+      "title": "The spring flower procession is delayed. The garland makers want their wages before they decorate the shrine.",
+      "body": "The procession was meant to begin at sunrise. The garland makers have left the flowers in baskets and refused to string them until the temple steward pays the wages promised after last year's festival. The steward says the shrine's grain offering was smaller this season. The dancers say they have already practised for a month and should not be made to wait for a quarrel over accounts.",
+      "score": 249,
+      "rank": 7,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@dancer",
+          "body": "We have practised the steps in the courtyard until our feet bled. I support the garland makers, but I would like the steward to stop calling our work a voluntary offering.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The kitchen has also been told to wait for payment. The steward still expects a full meal for the priests and guests. We are not flowers; we cannot be left in a basket.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "My stall supplied the marigolds. I was promised payment in grain, and the steward has not brought even a handful. I will take the flowers home if the sun gets too high.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The procession can begin with fewer garlands. The shrine should not borrow labour and call the debt devotion.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A festival that begins with unpaid work is a hymn sung out of tune. I will write that on the first banner if anyone gives me cloth.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "The drums are ready and the dancers are waiting. I have offered to play one song for the workers, not for the steward. He can decide whether that is an insult.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "The steward has agreed to pay half today and name a date for the rest before the procession. We will dance after the first payment is counted, not before.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
