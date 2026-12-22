@@ -236,7 +236,9 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     <button class="btn primary" id="signIn" type="button">Sign in</button>
   </div>
 </header>
-<nav class="chips" id="chips" aria-label="Quick links"></nav>\n<div class="mobile-communities"><button class="btn" id="openCommunities" type="button" aria-controls="communityDrawer" aria-expanded="false">☰ Communities</button><span class="muted small">Browse all communities</span></div>\n<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="community-drawer" id="communityDrawer" aria-label="Communities navigation" aria-hidden="true"><div class="drawer-head"><strong>Explore Vasuddit</strong><button class="drawer-close" id="closeCommunities" type="button" aria-label="Close communities">×</button></div><div id="drawerNav"></div></aside>
+<nav class="chips" id="chips" aria-label="Quick links"></nav>
+<div class="mobile-communities"><button class="btn" id="openCommunities" type="button" aria-controls="communityDrawer" aria-expanded="false">☰ Communities</button><span class="muted small">Browse all communities</span></div>
+<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="community-drawer" id="communityDrawer" aria-label="Communities navigation" aria-hidden="true"><div class="drawer-head"><strong>Explore Vasuddit</strong><button class="drawer-close" id="closeCommunities" type="button" aria-label="Close communities">×</button></div><div id="drawerNav"></div></aside>
 
 <div class="shell">
   <aside class="side" aria-label="Site navigation">
@@ -528,7 +530,10 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     setTheme(saved || (dark ? 'dark' : 'light'));
   }
 
-  function openDrawer() { $('communityDrawer').classList.add('show'); $('drawerBackdrop').classList.add('show'); $('communityDrawer').setAttribute('aria-hidden','false'); $('openCommunities').setAttribute('aria-expanded','true'); $('closeCommunities').focus(); }\n  function closeDrawer() { if (!$('communityDrawer')) return; $('communityDrawer').classList.remove('show'); $('drawerBackdrop').classList.remove('show'); $('communityDrawer').setAttribute('aria-hidden','true'); $('openCommunities').setAttribute('aria-expanded','false'); }\n\n  /* ---------- events ---------- */
+  function openDrawer() { $('communityDrawer').classList.add('show'); $('drawerBackdrop').classList.add('show'); $('communityDrawer').setAttribute('aria-hidden','false'); $('openCommunities').setAttribute('aria-expanded','true'); $('closeCommunities').focus(); }
+  function closeDrawer() { if (!$('communityDrawer')) return; $('communityDrawer').classList.remove('show'); $('drawerBackdrop').classList.remove('show'); $('communityDrawer').setAttribute('aria-hidden','true'); $('openCommunities').setAttribute('aria-expanded','false'); }
+
+  /* ---------- events ---------- */
   document.addEventListener('click', e => {
     const fold = e.target.closest('[data-fold]');
     if (fold) {
@@ -548,7 +553,9 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       $('view').innerHTML = feedView(r).html;
       return;
     }
-    if (e.target.closest('#openCommunities')) { openDrawer(); return; }\n    if (e.target.closest('#closeCommunities, #drawerBackdrop')) { closeDrawer(); return; }\n    if (e.target.closest('#signIn')) { $('signinModal').classList.add('show'); $('closeSignin').focus(); return; }
+    if (e.target.closest('#openCommunities')) { openDrawer(); return; }
+    if (e.target.closest('#closeCommunities, #drawerBackdrop')) { closeDrawer(); return; }
+    if (e.target.closest('#signIn')) { $('signinModal').classList.add('show'); $('closeSignin').focus(); return; }
     if (e.target.closest('#closeSignin, #ackSignin')) { $('signinModal').classList.remove('show'); return; }
     if (e.target.closest('#surprise') && DATA && DATA.posts.length) {
       const p = DATA.posts[Math.floor(Math.random() * DATA.posts.length)];
