@@ -68,7 +68,7 @@
         },
         {
           "user": "@stone_mason",
-          "body": "It is sitting on the step I repaired last spring and it has cracked the seam. I want the bird's name on the repair invoice.",
+          "body": "It is sitting on the step I repaired last spring and it has cracked the seam. I want the bird's name on the repair cost.",
           "replies": []
         },
         {
@@ -145,15 +145,15 @@
       "user": "@stone_mason",
       "role": "",
       "group": "common",
-      "title": "The bridge lottery is open. The winner gets to walk across a bridge that is not finished. Tickets are a copper.",
-      "body": "The council says it cannot pay for the last span of the Yamuna bridge, so it has sold a lottery instead. The first prize is a walk across the unfinished span on the day of the opening. Second prize is a sack of grain. Third prize is a letter from the council regretting the delay. I have built the span's footings and I have told the council that a rope is not a bridge. They have sold me four tickets anyway.",
+      "title": "The bridge drawing is open. The winner gets to walk across a bridge that is not finished. Each place in the drawing costs a copper.",
+      "body": "The council says it cannot pay for the last span of the Yamuna bridge, so it has sold a lottery instead. The first prize is a walk across the unfinished span on the day of the opening. Second prize is a sack of grain. Third prize is a letter from the council regretting the delay. I have built the span's footings and I have told the council that a rope is not a bridge. They have sold me four marked clay lots anyway.",
       "score": 529,
       "rank": 3,
       "time": "Today · afternoon",
       "thread": [
         {
           "user": "@river_farmer",
-          "body": "I bought ten tickets. If I win I will walk across the gap with my eggs and then sue the council for the eggs.",
+          "body": "I bought ten marked clay lots. If I win I will walk across the gap with my eggs and then sue the council for the eggs.",
           "replies": []
         },
         {
@@ -173,7 +173,7 @@
         },
         {
           "user": "@market_clerk",
-          "body": "Tickets are non-refundable. The proceeds go to the footings. The footings go to the council. The council goes to the lottery. The lottery goes to you.",
+          "body": "No copper will be returned once a lot is drawn. The proceeds go to the footings. The footings go to the council. The council goes to the lottery. The lottery goes to you.",
           "replies": []
         },
         {
@@ -188,7 +188,7 @@
         },
         {
           "user": "@river_boatman",
-          "body": "Ferry keeper, you should buy a ticket. If the bridge opens, the fare drops by half and you can finally afford to be insulted by the gourd.",
+          "body": "Ferry keeper, you should enter the drawing. If the bridge opens, the fare drops by half and you can finally afford to be insulted by the gourd.",
           "replies": []
         }
       ]
@@ -251,7 +251,7 @@
       "role": "",
       "group": "common",
       "title": "Small frogs rained on the market square at noon. The clerk has filed a claim with the sky. The sky has not replied.",
-      "body": "A brief shower of small frogs fell on the Matsya square during the noon bell. Stallholders put up their awnings and were ignored. The frogs hopped into the oil stall and the grain scale and one sat on the council minute. The clerk has written up the event, given it a file number, and sent it to the council with a request for compensation from the weather.",
+      "body": "A brief shower of small frogs fell on the Matsya square during the noon bell. Stallholders put up their awnings and were ignored. The frogs hopped into the oil stall and the grain scale and one sat on the council minute. The clerk has written up the event, given it a record mark, and sent it to the council with a request for compensation from the weather.",
       "score": 673,
       "rank": 5,
       "time": "Today · late afternoon",
