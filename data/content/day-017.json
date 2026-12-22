@@ -1,0 +1,486 @@
+{
+  "id": "day-017",
+  "date": "Day 017",
+  "description": "A disputed well, a travelling storyteller's bad bargain, a failed harvest prediction, and a royal stable's missing horseshoe share the day's attention.",
+  "headlines": [
+    {
+      "section": "WATER & VILLAGE LIFE",
+      "title": "Two hamlets argue over a well that was dug by both and maintained by neither"
+    },
+    {
+      "section": "NORTHERN ROAD",
+      "title": "A storyteller's promised lodging turns into a dispute over what counts as a performance"
+    },
+    {
+      "section": "AGRICULTURE",
+      "title": "Farmers challenge an astrologer's harvest calendar after the rains arrive early"
+    },
+    {
+      "section": "HASTINAPURA STABLES",
+      "title": "A missing horseshoe has delayed a royal inspection and irritated three grooms"
+    },
+    {
+      "section": "MITHILA",
+      "title": "A school debate asks whether a teacher may refuse a student who cannot pay"
+    },
+    {
+      "section": "MARKET",
+      "title": "A spice seller's new measure is accurate, but nobody trusts the box"
+    },
+    {
+      "section": "FOREST EDGE",
+      "title": "A night of drums brings five explanations and one very tired watchman"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day017-001",
+      "slug": "two-hamlets-argue-over-a-shared-well-neither-has-maintained",
+      "community": "r/VillageLife",
+      "user": "@water_carrier",
+      "role": "Water carrier · Hastinapura outskirts",
+      "group": "common",
+      "title": "Two hamlets are arguing over a well they both claim. Neither has repaired it in years.",
+      "body": "The eastern hamlet says the well is on its side of the old boundary. The western hamlet says its grandmothers helped dig it. Both send people to draw water, and both refuse to pay for the cracked lining. Yesterday a child slipped on the loose stones. Nobody was hurt, but now each side says the other must repair the well before anyone uses it again.",
+      "score": 371,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@village_headman",
+          "body": "The boundary stone was moved after the last flood. I remember where it stood, but memory is not a measure. We should ask the oldest households from both sides to show the original line.",
+          "replies": []
+        },
+        {
+          "user": "@river_farmer",
+          "body": "The well was dug by both hamlets. My mother carried baskets of gravel there. If one side claims it now, it should also carry the cost of lining it.",
+          "replies": [
+            {
+              "user": "@water_carrier",
+              "body": "That is what I said at the meeting. They asked whether I had a written account. I carry water, not a family archive.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@small_lender",
+          "body": "I will lend the copper for repairs if both hamlets sign that they share the well. I will not lend to one side while the other draws water for free.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A loan is not a settlement. If the well belongs to both, why should the people who need water pay interest to prove it?",
+          "replies": [
+            {
+              "user": "@small_lender",
+              "body": "Because the stone mason does not accept a promise of future gratitude. If the hamlets have another way to pay him, I am listening.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@stone_mason",
+          "body": "I inspected the lining. The crack is old, and the stones around the mouth are loose. I can repair it, but not while people keep dropping buckets against the edge.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "My goats drink there too. Nobody asked the animals which hamlet they belong to. They simply walk to the water and wait.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The repair should begin before the boundary argument is finished. The two hamlets can each provide labour and settle the copper later.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "The headmen have agreed to send four workers each tomorrow. The well is still disputed, but at least the stones will not be left for a child to find with a bare foot.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Please put a rope around the loose edge until the work begins. People will ignore a warning shouted from a doorway; they may notice a rope.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day017-002",
+      "slug": "travelling-storyteller-and-innkeeper-disagree-about-what-was-promised",
+      "community": "r/TradeRoutes",
+      "user": "@innkeeper",
+      "role": "Innkeeper · Northern road",
+      "group": "trade",
+      "title": "A storyteller says I promised him a bed for one tale. I remember promising him a meal.",
+      "body": "A travelling storyteller arrived at my house after sunset and offered a tale in exchange for lodging. I said I could give him a meal if the story pleased the guests. He told a long account, the guests stayed awake, and now he says the bargain included a bed. I say the bargain was never made. He has told the same story in the courtyard this morning, but with me as the villain.",
+      "score": 342,
+      "rank": 2,
+      "time": "Today · late morning",
+      "thread": [
+        {
+          "user": "@travelling_musician",
+          "body": "If you invite a performer to entertain your guests, say what you will pay before the first verse. A meal is not a bed, and applause is not a coin.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The innkeeper is right if the terms were clear. The storyteller is right if the offer was made in front of witnesses and the innkeeper changed it after hearing the tale.",
+          "replies": [
+            {
+              "user": "@innkeeper",
+              "body": "The witnesses heard me offer food. They also heard him ask whether there was a place to sleep, and I said I would see after the meal.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@young_poet",
+          "body": "What was the story? If it was good enough to keep the guests awake, I may pay for the second telling.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "A promise to see is not a promise to provide. But the innkeeper should have answered before the storyteller began.",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "I slept in the courtyard after paying for a meal last month. The innkeeper gave me a blanket. Perhaps the storyteller heard that and expected the same.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "The pilgrim had a fever and I did not want him outside. I cannot make every kindness into a price list.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "Kindness is welcome. A working performer still needs to know whether the kindness is part of the bargain or an exception.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "The storyteller has been telling his version beside the well. He is getting more listeners than you are getting customers. You may wish to settle this before he writes a song.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "I have offered him a bed tonight and a copper for the trouble. He says the story has already earned him more than that. We have reached a settlement, though neither of us is pleased.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day017-003",
+      "slug": "farmers-challenge-the-astrologers-harvest-calendar-after-early-rains",
+      "community": "r/Dharma",
+      "user": "@grain_farmer",
+      "role": "Farmer · Kurujangala",
+      "group": "common",
+      "title": "The rains arrived early. The astrologer says his calendar was misunderstood; the fields say otherwise.",
+      "body": "Several farmers waited to sow because the village astrologer marked the next fortnight as dry. Rain came three days ago and the upper fields are already wet. Some households have begun sowing; others say the seed should not be risked until the astrologer explains his reading. He now says he predicted the arrival of clouds, not the rain itself. The clouds appear to have misunderstood him.",
+      "score": 329,
+      "rank": 3,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@seed_seller",
+          "body": "I kept the seed sacks ready because people asked me to wait. Now everyone wants the same seed on the same morning and blames me for not having twice the stock.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "A calendar can help people plan, but it cannot command the sky. The astrologer should explain what he observed and what he inferred, separately.",
+          "replies": [
+            {
+              "user": "@dharma_debater",
+              "body": "And the farmers should not be mocked for trusting a person whose work is to study these signs. The failure deserves an explanation, not a joke alone.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_miller",
+          "body": "If the sowing is delayed, the harvest is delayed, and then the mill is blamed for having no grain. I would like the sky to consult the mill before changing its schedule.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Did anyone ask the herders who watched the clouds all week? They were outside while the astrologer was reading his charts.",
+          "replies": [
+            {
+              "user": "@herd_keeper",
+              "body": "The wind changed twice and the cattle moved uphill. We expected rain. Nobody asked us because we do not sit beside a chart.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "Knowledge is not made worthless by an error. It becomes less useful when the person who made the error refuses to name it.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "I have divided the remaining seed into smaller lots. The late buyers will pay the same price, but I cannot promise the same variety.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The astrologer has agreed to meet the farmers at the field edge. Let him explain his signs there, where the result can be seen.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "I have sown the lower plot. If the upper one stays wet, I will wait. A man may read the sky, but he does not have to put my seed into the mud.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day017-004",
+      "slug": "missing-horseshoe-delays-the-royal-stable-inspection",
+      "community": "r/WarRoom",
+      "user": "@stable_boy",
+      "role": "Stable hand · Hastinapura",
+      "group": "common",
+      "title": "A missing horseshoe has delayed the royal stable inspection. Three grooms are blaming one another.",
+      "body": "The inspection was meant to begin at first light. One of the older horses was found with a loose shoe, and the spare shoe that should have been beside the forge is missing. The smith says he delivered it. The groom says he never received it. The quartermaster says the stable tally records two shoes, not one. The horse is standing comfortably while the men argue around its feet.",
+      "score": 311,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@horse_breeder",
+          "body": "A loose shoe should be dealt with before anyone walks the horse across the yard. The inspection can wait. The animal cannot explain that its hoof hurts.",
+          "replies": []
+        },
+        {
+          "user": "@smith_apprentice",
+          "body": "I carried the shoe to the stable door. The groom told me to leave it on the low shelf. I did. If it is gone, ask who moved the feed baskets.",
+          "replies": [
+            {
+              "user": "@stable_boy",
+              "body": "The shelf was empty when I arrived. The feed baskets were moved after the morning count, not before.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The tally says two shoes were received. It does not say where they were placed. I will amend the record only when the person who signed for them is found.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The inspection has been delayed three times this month. One day it is a shoe, another day a missing brush. The horses are better organised than the stable.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "Check the old tack chest. Grooms often put small iron pieces there when the forge is crowded. I once found a whole set of reins beneath a saddle blanket.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "It was in the tack chest, wrapped in a piece of cloth. The groom says he put it there to keep it from being stepped on. Nobody told the rest of us.",
+          "replies": []
+        },
+        {
+          "user": "@horse_enthusiast",
+          "body": "The horse has now walked away from the argument and begun eating. It may be the only one in the stable with a sensible plan.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The shoe has been fitted. The inspection will proceed tomorrow. I have added a place for temporary storage to the stable tally, which should prevent another search through the tack.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day017-005",
+      "slug": "mithila-school-debates-whether-teachers-may-refuse-students-who-cannot-pay",
+      "community": "r/Dharma",
+      "user": "@mithila_reader",
+      "role": "Scholar · Mithila",
+      "group": "scholars",
+      "title": "Our school is debating whether a teacher may refuse a student who cannot pay.",
+      "body": "A teacher in our quarter has refused to take two children whose households cannot provide the customary gift at the beginning of study. He says the gift supports the school and that teaching without it will bring more requests than he can meet. Another teacher says a student should be judged by attention and effort, not by the contents of a family's store. The children have been listening from the courtyard and have not been asked what they want to learn.",
+      "score": 296,
+      "rank": 5,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@gargi_discusses",
+          "body": "A teacher has limited time and must eat. That is real. But if learning is offered only to those who can bring a gift, the school should not call itself open to all.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "The gift is not always wealth. Some students bring fuel, sweep the hall or help younger pupils. Perhaps the teacher has made one custom into a single rule.",
+          "replies": [
+            {
+              "user": "@mithila_reader",
+              "body": "The two children offered to help with the courtyard. He refused because he wanted the customary gift, not labour.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_teacher",
+          "body": "I teach three children without a gift. Their families help when they can, and one brings water for the others. But I cannot take twenty more and pretend my household has no needs.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "Then say how many places are available and what kind of support is needed. Do not make a child's poverty sound like a failure of character.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The court library has a similar problem. We say the texts are for learning, then keep the shelves behind a door that only certain families may enter.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A teacher who accepts every student may teach none well. A teacher who accepts only the wealthy may teach well and still fail the purpose of learning.",
+          "replies": []
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "The school elders have agreed to create two places supported by household contributions. The teacher has not agreed to take the children yet, but he will meet them and hear what they wish to study.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "That is a practical beginning. Let the children speak at the meeting. They should not be discussed as though they are sacks of grain being allocated.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day017-006",
+      "slug": "spice-sellers-new-measure-is-accurate-but-buyers-distrust-the-box",
+      "community": "r/TradeRoutes",
+      "user": "@scale_keeper",
+      "role": "Market scale keeper · Matsya",
+      "group": "trade",
+      "title": "The spice seller's new measure is accurate. Buyers still think the box is cheating them.",
+      "body": "A spice seller has replaced his old wooden measure with a new box made by a carpenter. I checked it against the market standard and it is accurate. Buyers say it looks smaller because the sides are thicker. The seller says the old box had worn corners and gave away extra spice. The carpenter says nobody complained when the old measure favoured the buyer. I have been asked to settle an argument about a box that weighs correctly.",
+      "score": 278,
+      "rank": 6,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@market_clerk",
+          "body": "Mark the measure with the guild seal and display the standard beside it. People should be able to compare the box without trusting the seller's word.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "The old box gave a little extra. We noticed. We liked it. Now the seller has become exact and expects us to praise him for removing a kindness.",
+          "replies": [
+            {
+              "user": "@scale_keeper",
+              "body": "A market measure cannot be a kindness on one day and a complaint on the next. If he wants to give extra, he can do so openly.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Thick walls do not change the inside measure if the inner space is correct. But the carpenter should have made the box look less like a grain chest.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The seller has a right to use a sound measure. Buyers have a right to know what they are paying for. Both are solved by showing the standard, not by arguing about appearance.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "If the seller has been giving away extra for years, he may have trained his customers to expect a different price. He should have announced the change before using the new box.",
+          "replies": []
+        },
+        {
+          "user": "@dye_maker",
+          "body": "The new box has a sharp smell. Is it fresh wood? Some spices take on the smell of a container. The seller should let it air before filling it.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "The guild seal is now on the lid, and the standard measure is displayed beside the stall. The seller has also agreed to announce the exact quantity before weighing.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "I still miss the extra pinch. But at least now I know exactly how much I am complaining about.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day017-007",
+      "slug": "night-drums-at-the-forest-edge-have-five-explanations-and-one-tired-watchman",
+      "community": "r/WeirdAryavarta",
+      "user": "@forest_hunter",
+      "role": "Hunter · Nishada lands",
+      "group": "forest",
+      "title": "There were drums in the forest after midnight. The watchman says he heard them too, but refuses to investigate again.",
+      "body": "People near the eastern tree line heard a steady drumbeat after midnight. Some say it came from a spirit procession. Others say a hunting party was marking its return. The watchman says he found no footprints at the clearing, only a broken clay pot and a sleeping dog. He has announced that he will not walk out there a second time without another person and a better lamp.",
+      "score": 265,
+      "rank": 7,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@forest_gatherer",
+          "body": "The sound came from the old fig grove. I was awake because the roof leaked. It was not a hunting drum; the rhythm kept stopping as if someone forgot the next beat.",
+          "replies": []
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "A group of novices practised a chant there at dusk. They may have left a drum behind, and the night wind could have moved it.",
+          "replies": []
+        },
+        {
+          "user": "@forest_honey",
+          "body": "The dog belongs to my cousin. It sleeps through thunder. If it was asleep beside the pot, I would not use it as a witness.",
+          "replies": [
+            {
+              "user": "@forest_hunter",
+              "body": "The watchman did. He said the dog looked calm, which was the only evidence he trusted.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A broken pot and a sound in the dark are not proof of a spirit. Ask who was carrying the pot and why it was broken.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Perhaps the spirit was practising and forgot the rhythm. I would like to meet it; I have forgotten several verses myself.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "The clearing is used by children during the day. Someone may have left a pot there. The watchman should ask the households before making a night patrol into a tale.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "The watchman has not slept properly for three nights. Let another person take the next watch. Fear grows when a tired person has to explain every sound alone.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "Two hunters walked the path at dawn. They found a small drum under the fig roots, with one skin loose. The novices have admitted they were practising there and ran when they heard the watchman's call.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
