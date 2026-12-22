@@ -1,0 +1,353 @@
+{
+  "id": "day-008",
+  "date": "Day 008",
+  "description": "The kitchen and the square: barley and jaggery, a feud over puffed rice, festival sweets and a fee, a missing milk cake, flatbreads, and an AMA from the palace dancer.",
+  "headlines": [
+    {
+      "section": "VILLAGES",
+      "title": "Barley porridge splits the cooks between ghee and jaggery"
+    },
+    {
+      "section": "MARKETS",
+      "title": "A puffed rice stall has a new spice mix and a feud with the old one"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Festival sweets stay on the table after a fee is put on the stall"
+    },
+    {
+      "section": "WOMEN OF ARYAVARTA",
+      "title": "Musician accuses the palace dancer over a milk cake at a Panchala wedding"
+    },
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "Innkeeper ranks four flatbreads and disqualifies the oil"
+    },
+    {
+      "section": "AMA",
+      "title": "The palace dancer answers questions about rings, sweets and the council"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day008-001",
+      "slug": "my-barley-porridge-with-jaggery-is-better-than-your-ghee-and-i-will-prove-it-with-a-bowl",
+      "community": "r/VillageLife",
+      "user": "@temple_cook",
+      "role": "",
+      "group": "women",
+      "title": "My barley porridge with jaggery beats your ghee-heavy version. I will prove it with a bowl.",
+      "body": "Soak the barley overnight, cook it slow with twice its water until it splits, then stir in jaggery while it is still hot so it melts into the grain. A pinch of cardamom if you have it, dry ginger if you do not. Ghee goes on top, not in the pot, or the barley tastes of the ghee and forgets itself. Every cook in the palace has tried to make it richer. Every one of them has made it heavy.",
+      "score": 188,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@market_woman",
+          "body": "Ghee in the pot is how my mother did it and her porridge was loved in three villages. Do not tell me my mother was wrong with a wooden spoon in her hand.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "Jaggery in hot barley is fine, but the cardamom is a rich man's habit. Out here we use salt and whatever the goat has not already eaten.",
+          "replies": []
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "For a fever child, I always make it thin with extra water and no ghee at all. The grain is the medicine, the sugar is the comfort, and the ghee can wait until the child is sitting up.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "Dry ginger is a warming herb and I agree with it, but do not add it to a porridge for a child with a hot head. Ask your healer first, cook.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "Midwife, thin porridge for a fever is sensible and I will say so. But I will not change my cardamom for anybody's grandmother.",
+          "replies": []
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "I burned mine twice last winter because I stirred it too early. Once the jaggery is in, you must leave the pot alone, which is hard for a woman with a family shouting at her.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "Your barley is the problem, cook. Half of what is sold at the Matsya market is last year's grain with a fresh label. Soak a sample first before you blame the pot.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "I serve this at the inn every morning and the carters pay for it twice. Nobody has ever sent it back, which is the only review that counts.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day008-002",
+      "slug": "the-puffed-rice-snack-stall-has-a-new-spice-mix-and-the-old-stall-says-it-is-a-betrayal",
+      "community": "r/VillageLife",
+      "user": "@market_woman",
+      "role": "",
+      "group": "women",
+      "title": "The puffed rice stall at the square has a new spice mix. The old stall says it is a betrayal. I say it is about time.",
+      "body": "For eleven years the rice stall sold plain puffed rice with salt and a squeeze of lime. This month the new seller added roasted cumin, black salt and a little dried chilli. The old seller has put up a sign calling the mix a theft of her recipe. I bought two paper cones of it this morning. I am not a judge. I am a woman with an empty stomach and a sharp tongue.",
+      "score": 241,
+      "rank": 2,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@grain_farmer",
+          "body": "A recipe is not a field. Nobody owns cumin by planting a hedge around it. The old seller should share the mix at a fair price or stop shouting.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "Roasted cumin in puffed rice is the same argument as mustard in oil. Everyone thinks their version is the original and everyone is wrong.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "I ate both and the new one is better. The old stall will hate me for saying so, and I do not care, the cone is warm.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "The new seller learned from my hands for two seasons and then went off to sell her own mix. That is not a betrayal of the recipe, it is a betrayal of the teaching.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Two sellers, one square, one rule: the price stays the same. If it goes up, the square will hear about it in the council.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Old stall, I have heard your side. You taught the cumin to her and then complained about the cumin. The cone does not care who taught whom.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "I came in for my lunch and left with four cones. Whoever is fighting over the cumin, please keep the fighting at the back where the carts are.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "Black salt from my cart went into the new mix, so I am now the silent partner in this feud. Nobody has offered me a cone.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day008-003",
+      "slug": "sesame-and-jaggery-balls-are-a-festival-snack-and-my-aunt-thinks-the-festival-is-canceled-because-of-the-tax",
+      "community": "r/Dharma",
+      "user": "@grain_miller",
+      "role": "",
+      "group": "common",
+      "title": "Sesame and jaggery balls for the festival. My aunt says the festival is off because of the new tax. I say bring the jaggery.",
+      "body": "The miller's family makes sesame and jaggery balls for the spring festival: roast the sesame until it smells, melt the jaggery with a splash of water, mix, shape while still warm, let them cool on a stone. The council has put a fee on the sweet sellers' stalls this year, so my aunt wants to skip the festival entirely. I think a festival that cannot afford a sweet is not a festival, it is a queue.",
+      "score": 167,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@temple_cook",
+          "body": "Do not let the council decide your festival. The sesame goes to the gods first, and a fee cannot touch what is offered.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "The students always bring sesame balls to the recitation and then sit on them. Nothing in the scriptures forbids a sweet with a fee on it.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Every performer in the square eats sesame balls before going on, and nobody has ever sung better for skipping them. Bring the jaggery, miller's daughter.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The fee is for the stall, not the sweet. Sell the balls off a cart and the fee does not apply. I checked the book this morning, you are welcome.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "Clerk, I did not ask for a loophole at breakfast. I asked whether my aunt can stop being miserable about it.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Put the balls on the back of my cart and I will sell them at the gate. I will give you a cut, which is what everyone in this square is trying to do anyway.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A festival that depends on a sweet is still a festival. The sesame does not know whether the council is watching, and neither should you.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day008-004",
+      "slug": "the-travelling-musician-says-the-palace-dancer-ate-the-last-sweet-and-the-dancer-says-she-was-never-hungry",
+      "community": "r/WomenOfAryavarta",
+      "user": "@travelling_musician",
+      "role": "",
+      "group": "women",
+      "title": "The travelling musician says the palace dancer ate the last sweet at the wedding. The dancer says she was never hungry. Who is lying?",
+      "body": "At the wedding in Panchala the last tray of milk sweets went missing before the musicians were fed. I saw the dancer walk past it twice with a face like a shut door. She says she was never hungry and that the tray was already empty when she arrived. I have sung for thirty weddings and I can tell when a woman is refusing a dessert and when she is refusing the truth.",
+      "score": 209,
+      "rank": 4,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@dancer",
+          "body": "Musician, you were eating the milk cake yourself when you said this. I have seen your hands. Stop accusing the one person in that hall who did not touch the tray.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "The tray was in the hands of the cook's helper and she gave it to the guests in order of rank. Nobody asked the musicians, and the musicians have never been ranked anywhere.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "I was at that wedding and I saw the dancer give her portion to a child at the back. The sweet did not go missing. It went to someone who needed it more than a musician.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "A milk cake is not a crime, and nobody should be shamed for it. But the musicians are right that the tray was emptied too early. I will be stricter with the next one.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "Karna, you are being kind to a dancer and I am not impressed by kindness that makes me look foolish. Say what happened, plainly.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "It was my cousin's wedding and the milk came from my cows. I can tell you the cake was made with less milk than promised, and that is a bigger scandal than the dancer's appetite.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Herd woman, your cows are not on trial. The milk was fine. The musicians are simply hungry and it makes them cruel.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "I bought the sugar for that cake. It was not a shortage of sweets, it was a shortage of manners, and the manners were not in stock.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day008-005",
+      "slug": "ranking-the-best-flatbreads-of-aryavarta-the-western-one-is-cheating-and-i-want-it-disqualified",
+      "community": "r/WeirdAryavarta",
+      "user": "@innkeeper",
+      "role": "",
+      "group": "trade",
+      "title": "Ranking flatbreads across Aryavarta. The western one is cheating and I want it disqualified.",
+      "body": "I have served flatbread at the northern inn for twenty years. Thick ones on hot stone, thin ones on an iron pan, and the western bread, which is pressed flat and folded with oil and herbs and eaten with the hands like a cloth. I rank them: the Hastinapura thin, the Matsya thick, the Kashi sweet, and the western one, which I refuse to put a number beside because the oil is a cheat.",
+      "score": 175,
+      "rank": 5,
+      "time": "Today · late night",
+      "thread": [
+        {
+          "user": "@traveller_from_kashi",
+          "body": "The Kashi sweet is not bread, innkeeper, it is a pudding that has been put on a stick. Remove it from the list before you embarrass the city.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "The western one is the best of the four and you know it. The oil keeps it soft for the whole road, which is why the caravans order it by the cart.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "I ate the western bread on a ship for a month and never once wanted anything else. Disqualify it and you disqualify the ship.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The thin one from Hastinapura is the only bread a man can eat on watch without getting crumbs in his beard. Put it first and be done.",
+          "replies": []
+        },
+        {
+          "user": "@matsya_barber",
+          "body": "A thick bread cannot be folded in a pocket, and a man who folds his bread in his pocket is a man who has his priorities in the wrong place.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "The thick one is the only bread I recommend for a child with a weak stomach. Sort the list by stomach, innkeeper, not by arrogance.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "I will put the western bread on the list, since you are all shouting, and I will give it the last place because the oil is still a cheat.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day008-006",
+      "slug": "the-celebrity-of-the-week-is-a-man-who-juggles-clay-pots-and-the-potters-want-a-cut",
+      "community": "r/AMA",
+      "user": "@dancer",
+      "role": "",
+      "group": "women",
+      "title": "AMA: I am the palace dancer and I have been asked to stop eating sweets before the festival. Ask anything.",
+      "body": "I have danced at four palace weddings and two coronations. I am told my hands are too quick for the older courtiers and my feet are too loud for the council. I eat sweets when I want to and I sleep on the floor when the bed is too soft. Ask me about the dance, the rings I refuse, the musicians, the cook, or the sweet tray. I will tell you the truth and then say something rude.",
+      "score": 249,
+      "rank": 6,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@travelling_musician",
+          "body": "Is it true you refused the gold ring from the Panchala king? The whole square says you did it so you could keep the sweet tray for yourself.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "Can you dance on a pot? The clay juggler in the square says he can, and the potters want to know whether you have ever done it without breaking one.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The council wants a dancer at the gate on the festival night. Will you come, or are you too grand for a stone floor?",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "What do you eat before a performance? Every girl in the market wants to know, and you are the only one who will say it without lying.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "You told the council to stop shouting at the musicians. I agreed with you. Do you want to tell the square why you refused the ring?",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Karna, I refused the ring because the king wanted me to stop dancing and start standing still. A ring is a chain with better manners. Next question.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "A ring is a ring, dancer. You are too proud for a gift that every courtier in the hall would have killed for. That is the real answer.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Curious, I am proud. I would kill for a sweet before a gift, so your envy has a sugar coating. Ask me a better question or go and feed your horse.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
