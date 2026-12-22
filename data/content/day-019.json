@@ -1,0 +1,429 @@
+{
+  "id": "day-019",
+  "date": "Day 019",
+  "description": "A new set of communities opens for the uncanny: vows, omens, curses, blessings and the people who claim to understand them.",
+  "headlines": [
+    {
+      "section": "Mantra & mystery",
+      "title": "A travelling singer says a forgotten verse has followed him between kingdoms"
+    },
+    {
+      "section": "Boons & curses",
+      "title": "A family believes an old curse has returned; the village elder remembers a broken promise"
+    },
+    {
+      "section": "Omens & dreams",
+      "title": "Three people dream of the same river, but none agree on what it means"
+    },
+    {
+      "section": "Folk protection",
+      "title": "The protective thread sold at the north gate is unravelling"
+    },
+    {
+      "section": "Strange sightings",
+      "title": "A lamp burns blue in an empty shrine, according to six witnesses and one goat"
+    },
+    {
+      "section": "Sacred vows",
+      "title": "A merchant claims a boon saved his caravan; his drivers tell a different story"
+    },
+    {
+      "section": "The court",
+      "title": "Narada is asked whether a curse can be inherited"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day019-001",
+      "slug": "forgotten-verse-follows-travelling-singer-between-kingdoms",
+      "community": "r/MantraAndMaya",
+      "user": "@forest_storyteller",
+      "role": "Storyteller · Nishada forest settlements",
+      "group": "forest",
+      "title": "A travelling singer says a forgotten verse has followed him between kingdoms. Has anyone heard this tale?",
+      "body": "A singer passing through our settlement says he heard a short verse in a dream, forgot it by morning, and then heard it again from a stranger at the next ferry. He now refuses to sing it. One listener says it is an old protective chant. Another says it is a common line from a harvest song. The singer has begun charging extra for every story except this one.",
+      "score": 731,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@narada_muni",
+          "body": "A verse travelling ahead of its singer is an excellent story. It is also how songs usually travel: one person remembers a line and carries it to the next village.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "Dreams often borrow sounds heard days earlier. The stranger may have sung the same tune without either person noticing the resemblance.",
+          "replies": [
+            {
+              "user": "@forest_storyteller",
+              "body": "The singer says the stranger used the same unusual pause. That is the part he cannot explain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_student",
+          "body": "If he fears the verse, why repeat it to every innkeeper and ferry passenger?",
+          "replies": [
+            {
+              "user": "@innkeeper",
+              "body": "Because he tells the story and then asks for a larger meal. I have heard it twice. The verse itself remains missing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@young_poet",
+          "body": "I once forgot a whole poem and heard my own line from a potter three villages away. He had improved the ending.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Do not confuse an unexplained event with proof of a supernatural cause. But do not mock the fear either. Ask what the singer believes will happen if he speaks the words.",
+          "replies": []
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "People bring half-remembered verses to shrines every season. Some are prayers, some are work songs, and some are simply lines that survived when their stories did not.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "The singer left before dawn. He did sing the harvest song at the ferry, though. The boatman knew the missing line and supplied it without being asked.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day019-002",
+      "slug": "family-blames-old-curse-for-three-years-of-bad-harvests",
+      "community": "r/BoonsAndCurses",
+      "user": "@village_elder",
+      "role": "Village elder · Panchala",
+      "group": "common",
+      "title": "A family says an old curse has returned. The oldest person in the village remembers a broken agreement instead.",
+      "body": "A household has had three poor harvests and two sick cattle. They say their great-grandfather was cursed after refusing shelter to a wandering ascetic. The family has paid several visitors to remove the curse, but the trouble continues. An elderly neighbour says the original dispute was over a boundary stone and a water channel. Nobody has produced the old account.",
+      "score": 984,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@forest_dweller",
+          "body": "A wandering ascetic once asked my family for shelter. We could not offer a room, so we gave him food and a place under the eaves. He blessed the house and left. The story changes in every retelling.",
+          "replies": []
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "A blessing or curse is not a substitute for repairing a water channel. If the boundary dispute is real, find the people who remember it and settle the land question.",
+          "replies": [
+            {
+              "user": "@village_elder",
+              "body": "I have asked both households to bring whoever remembers the old channel. They have agreed to meet, though neither has agreed to bring the stone.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I sell protective tokens, but I will not promise that a thread can restore a harvest. Anyone who guarantees that is selling certainty, not protection.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Three bad harvests are frightening. They are not evidence that a dead ancestor's quarrel has reached across generations.",
+          "replies": [
+            {
+              "user": "@dream_reader",
+              "body": "Fear can be inherited as easily as a story. That does not make the family's distress imaginary.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@narada_muni",
+          "body": "Some curses are remembered because the injury was never repaired. The words remain after the witnesses are gone.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "How much have they paid these visitors? If the family is borrowing to buy another promise of relief, the debt may become the newest curse.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The younger son has found a broken channel stone behind the cattle shed. It bears the mark of the neighbouring household. The meeting will now be less comfortable.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "Please do not let this become a tale where the stone speaks. I have enough work already.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day019-003",
+      "slug": "three-dreams-of-one-river-and-three-opposite-interpretations",
+      "community": "r/OmensAndDreams",
+      "user": "@dream_reader",
+      "role": "Dream interpreter · Mithila",
+      "group": "scholars",
+      "title": "Three people from one caravan dreamed of the same river. One saw a warning, one saw a wedding, and one saw a fish stealing his sandals.",
+      "body": "A merchant, a cook and a guard came to ask what their shared dream meant. In each telling, a river crossed the road and a white bird circled above it. The merchant thinks it predicts loss, the cook expects a marriage in the family, and the guard is certain the fish was trying to steal his sandals. I told them to ask what they had been discussing before sleep. They were not satisfied.",
+      "score": 816,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@merchant_of_taxila",
+          "body": "We were discussing the flooded crossing and the price of hiring a second boat. The dream is clearly about the journey.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "If the river is rising, that is not an omen. It is a river. I can show you the bank marks.",
+          "replies": [
+            {
+              "user": "@dream_reader",
+              "body": "I asked them to check the crossing before deciding what the dream foretold. They called that an unromantic interpretation.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "A white bird circled our camp at dusk. The cook fed it crumbs. Perhaps the bird simply made an impression on all three.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The guard's sandals are the only detail worth investigating. Was he missing one when he woke?",
+          "replies": [
+            {
+              "user": "@dream_reader",
+              "body": "He was. It was under his blanket. He has apologised to the fish.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A shared dream is a fine way for a caravan to discover that three people have been listening to the same conversation.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Dreams can matter to the dreamer without becoming instructions for everyone else. Interpretation should not outrank evidence.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "We checked the crossing. It is unsafe until the water falls. I still think the bird was a warning, but I have hired the second boat.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day019-004",
+      "slug": "protective-thread-sold-at-north-gate-unravels-before-the-journey",
+      "community": "r/TradeRoutes",
+      "user": "@amulet_seller",
+      "role": "Charm seller · Kashi market",
+      "group": "trade",
+      "title": "The protective thread sold at the north gate is unravelling. Buyers say it means the protection has failed.",
+      "body": "A batch of coloured threads has come apart after a few days of wear. Some buyers say the knot was meant to hold until the journey ended. Others say the seller promised protection against misfortune and should return the payment. I sold no part of this batch, but the market is now asking every charm seller to explain what a token can honestly promise.",
+      "score": 669,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@market_clerk",
+          "body": "A seller can promise that a thread is well made. He cannot promise that a traveller will never meet danger. Those are different claims.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "My mother tied one around my wrist before my first long journey. It comforted her more than it protected me, and I kept it anyway.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "If the thread was sold as a guarantee, return the money. If it was sold as a token of goodwill, the seller should still replace a badly made one.",
+          "replies": []
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "A vow belongs to the person who makes it. A token may remind them of the vow; it cannot make the choice on their behalf.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The thread broke because it was poorly spun. Please do not turn a craft failure into a contest over invisible forces.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I have asked the guild to inspect the batch. I will replace the threads that fail, and I will stop using the word guarantee in my stall's notice.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "Good. Bring the broken threads to a weaver before blaming the blessing. The twist is uneven; I can see it from here.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day019-005",
+      "slug": "blue-lamp-at-empty-shrine-has-six-witnesses-and-one-goat",
+      "community": "r/WeirdAryavarta",
+      "user": "@shrine_keeper",
+      "role": "Shrine keeper · Kurujangala",
+      "group": "scholars",
+      "title": "A lamp burned blue in the empty shrine last night. Six people saw it. The goat is the only witness who refuses to elaborate.",
+      "body": "The lamp near the old banyan shrine appeared blue for a short while after the evening offering. Six passers-by say they saw it. The goat tethered beside the wall ate the flower garland and showed no concern. Some call it a sign of divine favour; others say the oil was mixed with something from a trader's broken jar. I have asked people not to crowd the shrine until the lamp and its oil can be examined.",
+      "score": 1201,
+      "rank": 5,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@herbalist",
+          "body": "A strange colour can come from what has entered the oil or the lamp itself. Keep the vessel aside and ask someone who knows the materials to inspect it.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "Six witnesses and one goat. The goat is likely the least interested in improving the story.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The flower garland was made by my niece. I would like it recorded that the goat ate the whole thing, not merely the blue part.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A sign of favour that requires a crowd to interpret it is a very demanding sign.",
+          "replies": []
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "The lamp has been set aside. The oil seller says a small jar of blue mineral pigment broke near his stall yesterday. He is checking whether any reached the oil measure.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The goat has made no statement, but its silence is being quoted everywhere.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "I am writing down both versions. In the first, a god visits. In the second, a goat eats the evidence. I know which one will be remembered.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day019-006",
+      "slug": "merchant-credits-boon-for-safe-caravan-drivers-credit-road-crew",
+      "community": "r/BoonsAndCurses",
+      "user": "@merchant_of_taxila",
+      "role": "Caravan merchant · Taxila",
+      "group": "trade",
+      "title": "A merchant credits a boon for his safe caravan. His drivers say the road crew deserves the thanks.",
+      "body": "Our caravan crossed the northern pass without losing a cart, despite a storm that held us for two nights. I had made a vow at a roadside shrine before departure and believe the blessing was fulfilled. The drivers say the road crew who cleared the fallen branches and the cook who rationed grain deserve the credit. I do not see why these explanations must compete.",
+      "score": 744,
+      "rank": 6,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@bullock_driver",
+          "body": "The road crew deserves thanks. They worked in the rain while you were under a roof asking the shrine for a safe passage.",
+          "replies": [
+            {
+              "user": "@merchant_of_taxila",
+              "body": "I have sent payment to the crew. I did not say the vow moved the branches.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "A boon is sometimes remembered as a gift. Gratitude should make the recipient more generous, not less attentive to the hands that helped.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "If the vow gave you courage to continue, it may have mattered to you. It did not replace the drivers' skill.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_guard",
+          "body": "We also turned back once when the slope began to move. The merchant wanted to continue. The drivers refused. Please include that in the blessing.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "The gods may accept a share of the praise. They should not be offended if the road crew receives the larger meal.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The crew has been invited to eat with us at the next stop. I will tell the story there and let them interrupt whenever I become inaccurate.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day019-007",
+      "slug": "narada-asked-whether-a-curse-can-be-inherited",
+      "community": "r/BoonsAndCurses",
+      "user": "@narada_muni",
+      "role": "Wandering sage · Across Aryavarta",
+      "group": "scholars",
+      "title": "A question I keep receiving: can a curse pass from parent to child?",
+      "body": "People ask whether a curse spoken against one person can follow their descendants. Some tell stories of families who prospered after a blessing and families who suffered after an insult. Others say the descendants inherit only the consequences of old choices: disputed land, unpaid debts, broken alliances and fear. I have heard no account that settles every case. What do you think is inherited: a curse, a promise, or the memory of both?",
+      "score": 1322,
+      "rank": 7,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@gargi_discusses",
+          "body": "A child cannot be morally responsible for an ancestor's act. If a curse is treated as inherited guilt, it becomes an excuse to punish someone who did not choose the deed.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "In my settlement, a feud lasted four generations because every child was taught the other household was cursed. The feud ended when two young people shared a fishing net.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "Fear can be handed down in stories, gestures and silences. It may feel like a force outside the family because nobody remembers where it began.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "A person should be judged by their own conduct. Yet a ruler cannot pretend that old injuries vanish merely because the people who caused them are dead.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "Then repair the injury, not the imagined stain on the descendants. That is harder work, but it has a result that can be seen.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I have heard a hundred answers on the road. The most useful one may be the family that stopped repeating the curse and began repairing the boundary.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Please tell that family to stop repairing at night. Their hammering woke the whole lane.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
