@@ -226,6 +226,618 @@
       "group": "women",
       "avatar": "📜",
       "bio": "A reader and organiser of public philosophical gatherings."
+    },
+    {
+      "handle": "@reed_cutter",
+      "name": "Bala",
+      "occupation": "Reed cutter",
+      "location": "Matsya marshes",
+      "group": "common",
+      "avatar": "🌾",
+      "bio": "Cuts and sells reeds for roofing and basket work."
+    },
+    {
+      "handle": "@oil_press_house",
+      "name": "Devaki",
+      "occupation": "Oil presser",
+      "location": "Virata market",
+      "group": "common",
+      "avatar": "🪔",
+      "bio": "Runs a small oil press with two relatives."
+    },
+    {
+      "handle": "@washer_at_ghat",
+      "name": "Rohini",
+      "occupation": "Washer",
+      "location": "Yamuna ghat",
+      "group": "common",
+      "avatar": "🫧",
+      "bio": "Washes cloth for households and travellers."
+    },
+    {
+      "handle": "@cart_repairer",
+      "name": "Nanda",
+      "occupation": "Cartwright",
+      "location": "Kurujangala road",
+      "group": "common",
+      "avatar": "🛞",
+      "bio": "Repairs carts and complains about road levies."
+    },
+    {
+      "handle": "@fisher_woman",
+      "name": "Kali",
+      "occupation": "Fisher",
+      "location": "Matsya river",
+      "group": "women",
+      "avatar": "🐟",
+      "bio": "Sells river fish and knows the river levels."
+    },
+    {
+      "handle": "@herd_keeper",
+      "name": "Gopa",
+      "occupation": "Cowherd",
+      "location": "Vrindavana outskirts",
+      "group": "common",
+      "avatar": "🐄",
+      "bio": "Keeps cattle for several households."
+    },
+    {
+      "handle": "@salt_trader",
+      "name": "Lohita",
+      "occupation": "Salt trader",
+      "location": "Western road",
+      "group": "trade",
+      "avatar": "🧂",
+      "bio": "Carries salt inland and tracks seasonal prices."
+    },
+    {
+      "handle": "@copper_worker",
+      "name": "Tvashta",
+      "occupation": "Coppersmith",
+      "location": "Panchala",
+      "group": "common",
+      "avatar": "🔨",
+      "bio": "Makes household vessels and repairs tools."
+    },
+    {
+      "handle": "@brick_maker",
+      "name": "Malli",
+      "occupation": "Brick maker",
+      "location": "Hastinapura outskirts",
+      "group": "common",
+      "avatar": "🧱",
+      "bio": "Supplies bricks to builders and public works."
+    },
+    {
+      "handle": "@herbalist",
+      "name": "Jivaka",
+      "occupation": "Herbalist",
+      "location": "Mithila",
+      "group": "common",
+      "avatar": "🌿",
+      "bio": "Collects medicinal plants and prepares remedies."
+    },
+    {
+      "handle": "@midwife_matsya",
+      "name": "Revati",
+      "occupation": "Midwife",
+      "location": "Matsya villages",
+      "group": "women",
+      "avatar": "🌼",
+      "bio": "Travels between villages assisting births."
+    },
+    {
+      "handle": "@scribe_apprentice",
+      "name": "Lekha",
+      "occupation": "Scribe apprentice",
+      "location": "Hastinapura",
+      "group": "scholars",
+      "avatar": "✍️",
+      "bio": "Copies records and wants access to the royal archive."
+    },
+    {
+      "handle": "@temple_cook",
+      "name": "Anasuya",
+      "occupation": "Temple cook",
+      "location": "Panchala",
+      "group": "women",
+      "avatar": "🍲",
+      "bio": "Feeds pilgrims and temple workers."
+    },
+    {
+      "handle": "@potter_son",
+      "name": "Madhava",
+      "occupation": "Potter's apprentice",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🏺",
+      "bio": "Learning the kiln trade from his uncle."
+    },
+    {
+      "handle": "@widow_weaver",
+      "name": "Sila",
+      "occupation": "Weaver",
+      "location": "Mithila",
+      "group": "women",
+      "avatar": "🧵",
+      "bio": "Supports her household through weaving."
+    },
+    {
+      "handle": "@grain_carrier",
+      "name": "Ketu",
+      "occupation": "Grain porter",
+      "location": "Kurujangala",
+      "group": "common",
+      "avatar": "🌾",
+      "bio": "Carries grain sacks between storehouses and markets."
+    },
+    {
+      "handle": "@bullock_driver",
+      "name": "Purna",
+      "occupation": "Cart driver",
+      "location": "Taxila road",
+      "group": "common",
+      "avatar": "🐂",
+      "bio": "Moves goods between caravan stops."
+    },
+    {
+      "handle": "@innkeeper",
+      "name": "Padma",
+      "occupation": "Innkeeper",
+      "location": "Northern road",
+      "group": "trade",
+      "avatar": "🏠",
+      "bio": "Runs a modest caravanserai outside a toll town."
+    },
+    {
+      "handle": "@travelling_musician",
+      "name": "Madhuri",
+      "occupation": "Musician",
+      "location": "Across Aryavarta",
+      "group": "women",
+      "avatar": "🎶",
+      "bio": "Performs at markets and household gatherings."
+    },
+    {
+      "handle": "@village_healer",
+      "name": "Dhanvant",
+      "occupation": "Healer",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🌿",
+      "bio": "Treats ordinary ailments and keeps a small herb garden."
+    },
+    {
+      "handle": "@archer_student",
+      "name": "Ritupala",
+      "occupation": "Apprentice archer",
+      "location": "Anga",
+      "group": "common",
+      "avatar": "🏹",
+      "bio": "Practises with a village group and hopes to join a public ground."
+    },
+    {
+      "handle": "@ferry_keeper",
+      "name": "Nakul",
+      "occupation": "Ferry keeper",
+      "location": "Yamuna crossing",
+      "group": "common",
+      "avatar": "⛵",
+      "bio": "Operates a small ferry and tracks water levels."
+    },
+    {
+      "handle": "@tax_collector",
+      "name": "Somila",
+      "occupation": "Revenue clerk",
+      "location": "Matsya district",
+      "group": "trade",
+      "avatar": "🪙",
+      "bio": "Collects levies and is often blamed for rules made elsewhere."
+    },
+    {
+      "handle": "@grain_farmer",
+      "name": "Harita",
+      "occupation": "Farmer",
+      "location": "Kurujangala",
+      "group": "common",
+      "avatar": "🌱",
+      "bio": "Grows barley and lentils on leased land."
+    },
+    {
+      "handle": "@seed_seller",
+      "name": "Vasanti",
+      "occupation": "Seed seller",
+      "location": "Matsya",
+      "group": "women",
+      "avatar": "🌾",
+      "bio": "Sells seed and knows which varieties survive poor rain."
+    },
+    {
+      "handle": "@loom_worker",
+      "name": "Tara",
+      "occupation": "Loom worker",
+      "location": "Matsya river settlements",
+      "group": "women",
+      "avatar": "🧶",
+      "bio": "Works on a shared loom and wants more predictable orders."
+    },
+    {
+      "handle": "@caravan_guard",
+      "name": "Bhima_dat",
+      "occupation": "Caravan guard",
+      "location": "Taxila road",
+      "group": "common",
+      "avatar": "🛡",
+      "bio": "Protects caravans and knows the dangers of the northern route."
+    },
+    {
+      "handle": "@horse_breeder",
+      "name": "Ashva",
+      "occupation": "Horse breeder",
+      "location": "Anga",
+      "group": "trade",
+      "avatar": "🐎",
+      "bio": "Breeds and trades horses for local patrons."
+    },
+    {
+      "handle": "@pottery_buyer",
+      "name": "Sudar",
+      "occupation": "Household buyer",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🏺",
+      "bio": "Buys utensils for a large extended household."
+    },
+    {
+      "handle": "@dharma_student",
+      "name": "Kosha",
+      "occupation": "Student",
+      "location": "Mithila",
+      "group": "scholars",
+      "avatar": "📚",
+      "bio": "Studies debate and recitation under several teachers."
+    },
+    {
+      "handle": "@forest_honey",
+      "name": "Madhu",
+      "occupation": "Honey gatherer",
+      "location": "Nishada lands",
+      "group": "forest",
+      "avatar": "🍯",
+      "bio": "Gathers honey and trades it at nearby settlements."
+    },
+    {
+      "handle": "@wood_carver",
+      "name": "Tarak",
+      "occupation": "Wood carver",
+      "location": "Panchala",
+      "group": "common",
+      "avatar": "🪵",
+      "bio": "Makes handles, stools and cart fittings."
+    },
+    {
+      "handle": "@market_woman",
+      "name": "Lata",
+      "occupation": "Vegetable seller",
+      "location": "Matsya",
+      "group": "women",
+      "avatar": "🥬",
+      "bio": "Sells greens and seasonal vegetables."
+    },
+    {
+      "handle": "@river_boatman",
+      "name": "Sena",
+      "occupation": "Boatman",
+      "location": "Dwaraka hinterland",
+      "group": "common",
+      "avatar": "🛶",
+      "bio": "Carries passengers and cargo along the river."
+    },
+    {
+      "handle": "@dye_maker",
+      "name": "Ranga",
+      "occupation": "Dye maker",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🎨",
+      "bio": "Prepares plant dyes for local weavers."
+    },
+    {
+      "handle": "@cattle_trader",
+      "name": "Garga",
+      "occupation": "Cattle trader",
+      "location": "Kurujangala",
+      "group": "trade",
+      "avatar": "🐄",
+      "bio": "Trades cattle and knows the cost of fodder."
+    },
+    {
+      "handle": "@scribe_wife",
+      "name": "Malini",
+      "occupation": "Record keeper",
+      "location": "Mithila",
+      "group": "women",
+      "avatar": "📜",
+      "bio": "Keeps household and guild accounts."
+    },
+    {
+      "handle": "@young_guard",
+      "name": "Satyajit",
+      "occupation": "Junior guard",
+      "location": "Hastinapura",
+      "group": "common",
+      "avatar": "🛡",
+      "bio": "Recently entered palace service."
+    },
+    {
+      "handle": "@potter_guild_scribe",
+      "name": "Chandaka",
+      "occupation": "Guild scribe",
+      "location": "Matsya",
+      "group": "trade",
+      "avatar": "✍️",
+      "bio": "Records contracts and guild contributions."
+    },
+    {
+      "handle": "@forest_hunter",
+      "name": "Kirik",
+      "occupation": "Hunter",
+      "location": "Nishada lands",
+      "group": "forest",
+      "avatar": "🏹",
+      "bio": "Knows forest paths and seasonal animal movements."
+    },
+    {
+      "handle": "@village_elder",
+      "name": "Somadatta",
+      "occupation": "Village elder",
+      "location": "Panchala",
+      "group": "common",
+      "avatar": "🌳",
+      "bio": "Settles local disputes and remembers old agreements."
+    },
+    {
+      "handle": "@weaver_buyer",
+      "name": "Kanchana",
+      "occupation": "Cloth buyer",
+      "location": "Mithila",
+      "group": "women",
+      "avatar": "🧵",
+      "bio": "Buys cloth for a group of household customers."
+    },
+    {
+      "handle": "@smith_apprentice",
+      "name": "Ayu",
+      "occupation": "Blacksmith apprentice",
+      "location": "Hastinapura outskirts",
+      "group": "common",
+      "avatar": "⚒️",
+      "bio": "Works at a forge and wants to learn finer metalwork."
+    },
+    {
+      "handle": "@scribe_taxila",
+      "name": "Prabha",
+      "occupation": "Scribe",
+      "location": "Taxila",
+      "group": "women",
+      "avatar": "📜",
+      "bio": "Copies caravan accounts and correspondence."
+    },
+    {
+      "handle": "@pilgrim",
+      "name": "Uddal",
+      "occupation": "Pilgrim",
+      "location": "Across Aryavarta",
+      "group": "common",
+      "avatar": "🧳",
+      "bio": "Travels between sacred sites on a limited budget."
+    },
+    {
+      "handle": "@potter_neighbour",
+      "name": "Gauri",
+      "occupation": "Potter",
+      "location": "Matsya",
+      "group": "women",
+      "avatar": "🏺",
+      "bio": "Runs a small kiln with her sisters."
+    },
+    {
+      "handle": "@water_carrier",
+      "name": "Kalyan",
+      "occupation": "Water carrier",
+      "location": "Hastinapura",
+      "group": "common",
+      "avatar": "💧",
+      "bio": "Delivers water to homes and workshops."
+    },
+    {
+      "handle": "@village_carpenter",
+      "name": "Rukma",
+      "occupation": "Carpenter",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🪚",
+      "bio": "Builds doors, carts and agricultural tools."
+    },
+    {
+      "handle": "@young_poet",
+      "name": "Kavya",
+      "occupation": "Poet",
+      "location": "Panchala",
+      "group": "scholars",
+      "avatar": "🪶",
+      "bio": "Writes verses for patrons but prefers public debate."
+    },
+    {
+      "handle": "@forest_gatherer",
+      "name": "Ila",
+      "occupation": "Forest gatherer",
+      "location": "Nishada lands",
+      "group": "women",
+      "avatar": "🌿",
+      "bio": "Collects roots, leaves and edible forest plants."
+    },
+    {
+      "handle": "@bull_trainer",
+      "name": "Vatsa",
+      "occupation": "Bull trainer",
+      "location": "Kurujangala",
+      "group": "common",
+      "avatar": "🐂",
+      "bio": "Trains draught animals for farms and caravans."
+    },
+    {
+      "handle": "@market_watch",
+      "name": "Rajan",
+      "occupation": "Market watchman",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🛡",
+      "bio": "Keeps order near the market stalls."
+    },
+    {
+      "handle": "@dharma_debater",
+      "name": "Shvet",
+      "occupation": "Debate student",
+      "location": "Mithila",
+      "group": "scholars",
+      "avatar": "🪔",
+      "bio": "Enjoys disputation but is learning to listen."
+    },
+    {
+      "handle": "@ferry_customer",
+      "name": "Mina",
+      "occupation": "Ferry passenger",
+      "location": "Yamuna crossing",
+      "group": "women",
+      "avatar": "🛶",
+      "bio": "Travels to market twice a week."
+    },
+    {
+      "handle": "@small_lender",
+      "name": "Krit",
+      "occupation": "Moneylender",
+      "location": "Matsya",
+      "group": "trade",
+      "avatar": "🪙",
+      "bio": "Lends small sums and argues that written terms protect both sides."
+    },
+    {
+      "handle": "@herd_woman",
+      "name": "Dhenu",
+      "occupation": "Cattle keeper",
+      "location": "Vrindavana outskirts",
+      "group": "women",
+      "avatar": "🐄",
+      "bio": "Keeps a small herd and sells milk and curds."
+    },
+    {
+      "handle": "@stone_mason",
+      "name": "Ratha",
+      "occupation": "Mason",
+      "location": "Hastinapura",
+      "group": "common",
+      "avatar": "🪨",
+      "bio": "Works on walls and public buildings."
+    },
+    {
+      "handle": "@archer_mother",
+      "name": "Sujata",
+      "occupation": "Householder",
+      "location": "Anga",
+      "group": "women",
+      "avatar": "🏹",
+      "bio": "Wants local training access for her daughter and sons."
+    },
+    {
+      "handle": "@weigh_scale",
+      "name": "Mitra_s",
+      "occupation": "Weighing clerk",
+      "location": "Taxila market",
+      "group": "trade",
+      "avatar": "⚖️",
+      "bio": "Maintains market scales and disputes false weights."
+    },
+    {
+      "handle": "@traveller_from_kashi",
+      "name": "Kashi_guest",
+      "occupation": "Travelling trader",
+      "location": "Kashi",
+      "group": "trade",
+      "avatar": "🧺",
+      "bio": "Carries fine goods between river towns."
+    },
+    {
+      "handle": "@grain_miller",
+      "name": "Pavaka",
+      "occupation": "Miller",
+      "location": "Kurujangala",
+      "group": "common",
+      "avatar": "🌾",
+      "bio": "Operates a mill and buys grain from small farmers."
+    },
+    {
+      "handle": "@dancer",
+      "name": "Chandri",
+      "occupation": "Performer",
+      "location": "Panchala",
+      "group": "women",
+      "avatar": "💃",
+      "bio": "Performs at festivals and court gatherings."
+    },
+    {
+      "handle": "@river_farmer",
+      "name": "Ahalya",
+      "occupation": "Farmer",
+      "location": "Yamuna banks",
+      "group": "women",
+      "avatar": "🌱",
+      "bio": "Works leased fields with her brothers."
+    },
+    {
+      "handle": "@cart_guard",
+      "name": "Drona_s",
+      "occupation": "Cart guard",
+      "location": "Northern road",
+      "group": "common",
+      "avatar": "🛞",
+      "bio": "Travels with merchant carts and sleeps at roadside inns."
+    },
+    {
+      "handle": "@weaver_master",
+      "name": "Rukmini",
+      "occupation": "Weaver",
+      "location": "Mithila",
+      "group": "women",
+      "avatar": "🧵",
+      "bio": "Teaches weaving to younger women in her neighbourhood."
+    },
+    {
+      "handle": "@scribe_court",
+      "name": "Nirad",
+      "occupation": "Court scribe",
+      "location": "Hastinapura",
+      "group": "scholars",
+      "avatar": "✍️",
+      "bio": "Copies council orders and knows how often drafts change."
+    },
+    {
+      "handle": "@fisher_child",
+      "name": "Matsya",
+      "occupation": "Fisher apprentice",
+      "location": "Matsya river",
+      "group": "common",
+      "avatar": "🐟",
+      "bio": "Helps sort the catch before school."
+    },
+    {
+      "handle": "@hermit_attendant",
+      "name": "Bhadra",
+      "occupation": "Hermitage attendant",
+      "location": "Forest edge",
+      "group": "common",
+      "avatar": "🌳",
+      "bio": "Maintains paths and stores at a small hermitage."
     }
   ]
 }
