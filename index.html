@@ -360,7 +360,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     ['#/', '⌂', 'Home'], ['#/list/popular', '♨', 'Popular today'], ['#/list/latest', '◷', 'Latest'],
     ['#/list/ama', '◉', 'Ask me anything'], ['#/list/dharma', '☸', 'Gita & Dharma'], ['#/people', '◎', 'Inhabitants']
   ];
-  const SORTS = [['rank', 'For you'], ['new', 'New'], ['controversial', 'Controversial']];
+  const SORTS = [['rank', 'For you'], ['active', 'Active'], ['new', 'New'], ['controversial', 'Controversial']];
 
   /* ---------- state ---------- */
   const $ = id => document.getElementById(id);
@@ -373,16 +373,31 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   const authorLink = h => peopleByHandle.has(h)
     ? `<a class="author" href="#/u/${handleSlug(h)}">${esc(h)}</a>`
     : `<span>${esc(h)}</span>`;
-  function formatTime(rawTime, packDate) {
-    if (!rawTime) return packDate || 'In the archive';
-    if (!packDate) return rawTime;
-    if (rawTime.startsWith('Today · ')) return packDate + ' · ' + rawTime.slice(8);
-    if (rawTime.startsWith('Today')) return packDate + rawTime.slice(5);
-    if (rawTime.toLowerCase().includes(packDate.toLowerCase())) return rawTime;
-    return packDate + ' · ' + rawTime.toLowerCase();
+  function relativeDay(packIndex, maxPack) {
+    const ago = Math.max(0, maxPack - packIndex);
+    if (ago === 0) return 'Today';
+    if (ago === 1) return 'Yesterday';
+    if (ago < 7) return ago + ' days ago';
+    if (ago < 14) return 'Last week';
+    if (ago < 28) return Math.floor(ago / 7) + ' weeks ago';
+    if (ago < 60) return 'Last month';
+    return Math.floor(ago / 30) + ' months ago';
+  }
+  function formatTime(rawTime, packIndex, maxPack) {
+    const dayLabel = relativeDay(packIndex, maxPack);
+    if (!rawTime) return dayLabel;
+    // Strip any internal "Day NNN" or "Archive Day NNN" prefix and extract time-of-day if present.
+    const cleaned = String(rawTime)
+      .replace(/^Today\s*·\s*/i, '')
+      .replace(/^Today$/i, '')
+      .replace(/^(?:Dvapara Yuga\s*·\s*)?(?:Archive\s*)?Day\s*\d+\s*·?\s*/i, '')
+      .trim();
+    if (!cleaned) return dayLabel;
+    if (maxPack - packIndex <= 6) return dayLabel + ' · ' + cleaned.toLowerCase();
+    return dayLabel;
   }
 
-  let DATA = null;            // { posts, communities, people, headlines, edition, packCount }
+  let DATA = null;            // { posts, communities, people, headlines }
   let byId = new Map();       // slug -> post
   let peopleByHandle = new Map();
   let statsByHandle = new Map();
@@ -397,6 +412,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     const [people, world] = await Promise.all([get(m.people || 'data/people.json'), get(m.world || 'data/world.json')]);
     const entries = (m.packs || []).map(e => typeof e === 'string' ? { path: e } : e);
     const packs = await Promise.all(entries.map(e => get(e.path)));
+    const maxPack = Math.max(0, packs.length - 1);
     const posts = packs.flatMap((pack, pi) => (pack.posts || []).map((p, i) => ({
       ...p,
       slug: p.slug,
@@ -404,10 +420,10 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       thread: structuredClone(p.thread || []),
       pack: pi,
       index: i,
-      packDate: pack.date || '',
+      packDate: relativeDay(pi, maxPack),
       lastActivityPack: pi,
-      lastActivityDate: pack.date || '',
-      time: formatTime(p.time, pack.date)
+      lastActivityDate: relativeDay(pi, maxPack),
+      time: formatTime(p.time, pi, maxPack)
     })));
     byId = new Map(posts.map(p => [p.slug, p]));
 
@@ -430,8 +446,8 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
           replies: [],
           media: rep.media,
           pack: pi,
-          packDate: pack.date || '',
-          time: formatTime(rep.time, pack.date)
+          packDate: relativeDay(pi, maxPack),
+          time: formatTime(rep.time, pi, maxPack)
         };
         const parent = rep.parentCommentBody ? findCommentByBody(target.thread, rep.parentCommentBody) : null;
         if (parent && !Array.isArray(parent)) {
@@ -442,16 +458,16 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
         }
         if (pi > target.lastActivityPack) {
           target.lastActivityPack = pi;
-          target.lastActivityDate = pack.date || '';
+          target.lastActivityDate = relativeDay(pi, maxPack);
         }
       }
     });
 
-    const headlines = packs.flatMap(pack => {
+    const headlines = packs.flatMap((pack, pi) => {
       const pp = pack.posts || [];
       return (pack.headlines || []).map(h => {
         const hit = pp.find(p => p.title === h.title) || pp.find(p => p.community === h.section);
-        return { ...h, slug: hit ? hit.slug : null, date: pack.date || '' };
+        return { ...h, slug: hit ? hit.slug : null, date: relativeDay(pi, maxPack) };
       });
     }).slice(-5).reverse();
 
@@ -513,6 +529,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   function sorted(list) {
     const arr = [...list];
     if (sort === 'new') arr.sort(newest);
+    else if (sort === 'active') arr.sort((a, b) => (b.lastActivityPack - a.lastActivityPack) || (countAll(b.thread) - countAll(a.thread)) || newest(a, b));
     else if (sort === 'controversial') arr.sort((a, b) => countAll(b.thread) - countAll(a.thread) || newest(a, b));
     else arr.sort((a, b) => b.score - a.score || newest(a, b));
     return arr;
@@ -568,8 +585,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     const style = ART_STYLES.has(media.style) ? media.style : 'palm-leaf';
     const cls = `art-frame art-${style}${compact ? ' compact' : ''}`;
     const alt = esc(media.alt || 'Illustration');
-    const badge = esc(media.badge || (media.type === 'ascii' ? 'ASCII' : 'Art'));
-    const cap = media.caption ? `<figcaption class="art-cap"><span>${esc(media.caption)}</span><span class="art-badge">${badge}</span></figcaption>` : '';
+    const cap = media.caption ? `<figcaption class="art-cap"><span>${esc(media.caption)}</span></figcaption>` : '';
     if (media.type === 'ascii' && typeof media.text === 'string') {
       return `<figure class="${cls}"><pre class="art-ascii" role="img" aria-label="${alt}">${esc(media.text)}</pre>${cap}</figure>`;
     }
@@ -582,7 +598,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   function card(p) {
     const n = countAll(p.thread);
     const top = (p.thread || []).slice(-2).map(normComment);
-    const updated = p.lastActivityPack > p.pack && p.lastActivityDate ? `<span>·</span><span>active ${esc(p.lastActivityDate)}</span>` : '';
+    const updated = p.lastActivityPack > p.pack && p.lastActivityDate ? `<span>·</span><span>active ${esc(p.lastActivityDate.toLowerCase())}</span>` : '';
     return `
     <article class="card">
       <div class="score" title="${p.score} points"><span>▲</span><b>${p.score}</b></div>

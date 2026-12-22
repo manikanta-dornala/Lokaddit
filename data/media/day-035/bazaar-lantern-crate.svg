@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270">
+  <title>Bazaar Flipper's Fourteen Lightly Smoked Caravan Lanterns</title>
+  <rect width="600" height="270" rx="12" fill="#18242e"/>
+  <rect x="14" y="14" width="572" height="242" rx="8" fill="none" stroke="#314657" stroke-width="2"/>
+
+  <text x="300" y="46" text-anchor="middle" fill="#f3ecd9" font-family="Georgia, serif" font-size="19" font-weight="bold">GHATAKA'S CRATE · "LIGHTLY TESTED PATINA"</text>
+  <line x1="60" y1="58" x2="540" y2="58" stroke="#314657" stroke-width="1.5"/>
+
+  <!-- Dented brass lantern -->
+  <g transform="translate(175, 148)">
+    <!-- Handle -->
+    <path d="M-24,-62 Q0,-96 24,-62" fill="none" stroke="#d9a441" stroke-width="4" stroke-linecap="round"/>
+    <!-- Cap -->
+    <path d="M-38,-50 L38,-50 L24,-68 L-24,-68 Z" fill="#c78b32" stroke="#f4d483" stroke-width="1.5"/>
+    <!-- Body (notice the suspiciously dented right cheek!) -->
+    <path d="M-32,-50 L32,-50 Q16,-14 30,22 L-32,22 Z" fill="#2d3e4c" stroke="#d9a441" stroke-width="3"/>
+    <!-- Flickering flame inside -->
+    <path d="M0,10 Q-12,-8 0,-30 Q12,-8 0,10 Z" fill="#f6b93b">
+      <animate attributeName="d" values="M0,10 Q-12,-8 0,-30 Q12,-8 0,10 Z; M2,10 Q-9,-12 -2,-34 Q14,-10 2,10 Z; M0,10 Q-12,-8 0,-30 Q12,-8 0,10 Z" dur="0.9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,8 Q-6,-4 0,-18 Q6,-4 0,8 Z" fill="#fff3c4"/>
+    <!-- Base -->
+    <path d="M-38,22 L38,22 L44,36 L-44,36 Z" fill="#b57a29" stroke="#f4d483" stroke-width="1.5"/>
+    <!-- Rising smoke curl -->
+    <path d="M18,-68 Q34,-88 18,-108" fill="none" stroke="#9db2c0" stroke-width="3" stroke-linecap="round">
+      <animate attributeName="opacity" values="0.15;0.75;0.15" dur="2.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,4; 6,-8; 0,4" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <!-- Callout to dent -->
+    <line x1="28" y1="-16" x2="96" y2="-28" stroke="#f28c28" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="23" cy="-14" r="4" fill="#f28c28"/>
+  </g>
+
+  <g transform="translate(280, 106)">
+    <text x="0" y="0" fill="#f6b93b" font-family="ui-monospace, monospace" font-size="13" font-weight="bold">"RARE WEST-ROAD TILT!"</text>
+    <text x="0" y="20" fill="#b6c6d4" font-family="ui-sans-serif, sans-serif" font-size="12.5">(Definitely not wagon-fire damage.)</text>
+    <line x1="0" y1="36" x2="265" y2="36" stroke="#314657" stroke-width="1.2"/>
+    <text x="0" y="62" fill="#e6eef4" font-family="ui-monospace, monospace" font-size="13">9 Brass + 5 Clay Lanterns</text>
+    <text x="0" y="84" fill="#8be0a4" font-family="ui-monospace, monospace" font-size="14" font-weight="bold">58 COPPER CASH-IN-HAND</text>
+    <text x="0" y="106" fill="#f0a8a0" font-family="ui-sans-serif, sans-serif" font-size="12">Leave @scale_keeper at home. Serious only.</text>
+  </g>
+</svg>

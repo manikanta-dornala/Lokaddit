@@ -9,7 +9,9 @@
       "Hastinapura remains an active Kuru court with Vidura, Bhishma and the Kuru princes participating in public affairs.",
       "Krishna, Arjuna and Draupadi are already known public figures in the archive.",
       "Indraprastha exists as a Pandava centre.",
-      "No dice-hall catastrophe, forest exile, peace mission immediately preceding war, Kurukshetra battle or post-war succession has been established as having occurred in the published archive."
+      "No dice-hall catastrophe, forest exile, peace mission immediately preceding war, Kurukshetra battle or post-war succession has been established as having occurred in the published archive.",
+      "Day 033–036: Bhishma debuted publicly on Day 033 and enforced a sealed payment date beside the stable roll by Day 036.",
+      "Day 035–036: Karna, Draupadi, Suyodhana, Krishna, Arjuna, and Vidura all participated across Day 034–036 threads; earlier ages (Bharata, Shantanu, Rama-era relics) entered public discussion via r/OldAges archaeology."
     ],
     "guardrail": "Do not assume an exact year, season or sequence beyond what published packs establish. Never write a future epic event as past history. When uncertain, keep a story local, reported, disputed or undated."
   },
@@ -18,25 +20,77 @@
       "id": "kuru-lineage",
       "label": "Kuru lineage and succession",
       "events": [
-        {"id":"shantanu-ganga","event":"Shantanu's marriage to Ganga and the birth of Devavrata","status":"legendary-past"},
-        {"id":"bhishma-vow","event":"Devavrata's vow and name Bhishma","status":"legendary-past"},
-        {"id":"satyavati-vyasa","event":"Satyavati, Vyasa and the continuation of the Kuru line","status":"legendary-past"},
-        {"id":"pandava-kaurava-generation","event":"Birth and upbringing of the Pandavas and Kauravas","status":"legendary-past"}
+        {
+          "id": "shantanu-ganga",
+          "event": "Shantanu's marriage to Ganga and the birth of Devavrata",
+          "status": "legendary-past"
+        },
+        {
+          "id": "bhishma-vow",
+          "event": "Devavrata's vow and name Bhishma",
+          "status": "legendary-past"
+        },
+        {
+          "id": "satyavati-vyasa",
+          "event": "Satyavati, Vyasa and the continuation of the Kuru line",
+          "status": "legendary-past"
+        },
+        {
+          "id": "pandava-kaurava-generation",
+          "event": "Birth and upbringing of the Pandavas and Kauravas",
+          "status": "legendary-past"
+        }
       ]
     },
     {
       "id": "pandava-public-life",
       "label": "Pandava public life",
       "events": [
-        {"id":"education","event":"Training under Drona and the princes' education","status":"legendary-past"},
-        {"id":"draupadi-swayamvara","event":"Draupadi's swayamvara and marriage","status":"legendary-past"},
-        {"id":"indraprastha","event":"Establishment of Indraprastha","status":"established-in-archive"},
-        {"id":"rajasuya","event":"Rajasuya and its political consequences","status":"not-yet-established-in-archive"},
-        {"id":"dice-hall","event":"Dice-hall episode and its consequences","status":"not-yet-established-in-archive"},
-        {"id":"forest-exile","event":"Forest exile and associated encounters","status":"not-yet-established-in-archive"},
-        {"id":"diplomacy","event":"Final diplomacy before war","status":"not-yet-established-in-archive"},
-        {"id":"kurukshetra","event":"Kurukshetra war","status":"not-yet-established-in-archive"},
-        {"id":"aftermath","event":"War aftermath and later succession","status":"not-yet-established-in-archive"}
+        {
+          "id": "education",
+          "event": "Training under Drona and the princes' education",
+          "status": "legendary-past"
+        },
+        {
+          "id": "draupadi-swayamvara",
+          "event": "Draupadi's swayamvara and marriage",
+          "status": "legendary-past"
+        },
+        {
+          "id": "indraprastha",
+          "event": "Establishment of Indraprastha",
+          "status": "established-in-archive"
+        },
+        {
+          "id": "rajasuya",
+          "event": "Rajasuya and its political consequences",
+          "status": "not-yet-established-in-archive"
+        },
+        {
+          "id": "dice-hall",
+          "event": "Dice-hall episode and its consequences",
+          "status": "not-yet-established-in-archive"
+        },
+        {
+          "id": "forest-exile",
+          "event": "Forest exile and associated encounters",
+          "status": "not-yet-established-in-archive"
+        },
+        {
+          "id": "diplomacy",
+          "event": "Final diplomacy before war",
+          "status": "not-yet-established-in-archive"
+        },
+        {
+          "id": "kurukshetra",
+          "event": "Kurukshetra war",
+          "status": "not-yet-established-in-archive"
+        },
+        {
+          "id": "aftermath",
+          "event": "War aftermath and later succession",
+          "status": "not-yet-established-in-archive"
+        }
       ]
     }
   ],

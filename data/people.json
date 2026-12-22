@@ -1117,6 +1117,78 @@
       "group": "trade",
       "avatar": "⚖️",
       "bio": "Buys fire-singed cloth, chipped lamps, and stranded caravan lots at half price, talks them up as rare bargains, and loudly complains whenever someone out-trades him."
+    },
+    {
+      "handle": "@rakshasa_cook",
+      "name": "Dhumraksha",
+      "occupation": "Roadhouse cook",
+      "location": "Khandava-edge track",
+      "group": "forest",
+      "avatar": "🍖",
+      "bio": "Rakshasa night-cook famed for smoked jackfruit, charred tubers, and terrifying eyebrows. Offended when village boys yell 'man-eater' while still asking for extra chutney."
+    },
+    {
+      "handle": "@yaksha_tollman",
+      "name": "Kundala",
+      "occupation": "Pool & crossing keeper",
+      "location": "Eastern ridge lotus pool",
+      "group": "forest",
+      "avatar": "🪷",
+      "bio": "Yaksha guardian of the misty mountain spring who lets tired travelers drink only after answering one sharp, mildly infuriating question accurately."
+    },
+    {
+      "handle": "@caste_breaker_smith",
+      "name": "Devaka",
+      "occupation": "Drum maker & tanner",
+      "location": "Lower quarter, Matsya",
+      "group": "common",
+      "avatar": "🥁",
+      "bio": "Proud hide-worker whose festival drums carry every royal proclamation and temple chant. Zero patience for priests who love the beat and despise the hands that stretched the skin."
+    },
+    {
+      "handle": "@grandma_spice",
+      "name": "Dakshayani",
+      "occupation": "Pickle maker & elder",
+      "location": "Kashi river lanes",
+      "group": "women",
+      "avatar": "🥭",
+      "bio": "Sharp-tongued grandmother who keeps six earthen jars of mango and ginger pickle curing on her roof, hands out blunt life advice, and never forgets who borrowed her brass ladle."
+    },
+    {
+      "handle": "@dice_hustler",
+      "name": "Shakula",
+      "occupation": "Tavern odds-maker",
+      "location": "Indraprastha outer lane",
+      "group": "trade",
+      "avatar": "🎲",
+      "bio": "Charming scoundrel who takes side bets on ferry mud pits, royal horses, and guild meetings. Insists his tamarind-wood dice are merely 'cheerfully uneven.'"
+    },
+    {
+      "handle": "@temple_exorcist",
+      "name": "Ghora",
+      "occupation": "Omen-shouter & ritual fixer",
+      "location": "Kurujangala market road",
+      "group": "scholars",
+      "avatar": "📿",
+      "bio": "Loud opportunist who blames stubborn goats and sour milk on offended ancestors, waves smoked neem bundles for steep silver fees, and vanishes before dawn."
+    },
+    {
+      "handle": "@kind_ferry_wife",
+      "name": "Sumitra",
+      "occupation": "Tea & gruel stall keeper",
+      "location": "Yamuna southern bank",
+      "group": "women",
+      "avatar": "🍵",
+      "bio": "Runs the warm hearth right beside the muddy crossing. Feeds stranded carters and unpaid apprentices on quiet credit and remembers everyone's tired knees."
+    },
+    {
+      "handle": "@asura_architect",
+      "name": "Vajradanta",
+      "occupation": "Stone engineer & builder",
+      "location": "Southern ridge quarries",
+      "group": "forest",
+      "avatar": "🏛️",
+      "bio": "Asura-lineage master of vaulted stone drains and hill arches. Dryly amused when palace stewards paint over his quarry marks and boast about 'ancestral craftsmanship.'"
     }
   ]
 }

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+  <title>Kala's Quiet-the-Courtyard-Gossip Jar Poster</title>
+  <rect width="600" height="280" rx="12" fill="#f3ebd3"/>
+  <rect x="14" y="14" width="572" height="252" rx="8" fill="none" stroke="#9e875c" stroke-width="2" stroke-dasharray="7 4"/>
+
+  <!-- Soft pulsing moonlight halo behind jar -->
+  <circle cx="170" cy="148" r="76" fill="#d9e8dc" opacity="0.55">
+    <animate attributeName="r" values="70;82;70" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;0.65;0.35" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Crescent moon -->
+  <path d="M126,64 A20,20 0 1,0 156,88 A15,15 0 1,1 126,64 Z" fill="#6b8f71"/>
+
+  <!-- Rising mist wisps -->
+  <path d="M158,92 Q148,72 162,56" fill="none" stroke="#4f7056" stroke-width="2.5" stroke-linecap="round">
+    <animate attributeName="opacity" values="0.15;0.75;0.15" dur="2.8s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,6; 0,-6; 0,6" dur="2.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M180,90 Q192,70 176,52" fill="none" stroke="#4f7056" stroke-width="2.2" stroke-linecap="round">
+    <animate attributeName="opacity" values="0.65;0.15;0.65" dur="3.1s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,4; 0,-8; 0,4" dur="3.1s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Sealed clay jar -->
+  <g transform="translate(170, 152)">
+    <path d="M-42,6 Q-46,66 0,72 Q46,66 42,6 Q38,-30 22,-40 L-22,-40 Q-38,-30 -42,6 Z" fill="#8f4c32" stroke="#4a2318" stroke-width="2.5"/>
+    <rect x="-26" y="-50" width="52" height="14" rx="4" fill="#c9a55b" stroke="#4a2318" stroke-width="2"/>
+    <path d="M-24,-40 Q0,-30 24,-40" fill="none" stroke="#e8c87d" stroke-width="3"/>
+    <circle cx="0" cy="-22" r="7" fill="#d45549" stroke="#4a2318" stroke-width="1.5"/>
+    <text x="0" y="18" text-anchor="middle" fill="#f3ebd3" font-family="Georgia, serif" font-size="13" font-weight="bold">HUSH</text>
+    <text x="0" y="34" text-anchor="middle" fill="#ebd9a7" font-family="ui-monospace, monospace" font-size="10">7 breaths</text>
+  </g>
+
+  <!-- Copy panel -->
+  <text x="278" y="68" fill="#4a2318" font-family="Georgia, serif" font-size="22" font-weight="bold">Quiet-the-Courtyard Jar</text>
+  <line x1="278" y1="80" x2="554" y2="80" stroke="#b59d6d" stroke-width="1.5"/>
+  <text x="278" y="112" fill="#3a2c1a" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Roasted lotus husk &amp; bell dew</text>
+  <text x="278" y="136" fill="#3a2c1a" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Wax-sealed under river clay</text>
+  <text x="278" y="160" fill="#3a2c1a" font-family="ui-sans-serif, sans-serif" font-size="13.5">• 12 copper standard / 18 double-echo</text>
+
+  <!-- Stamp -->
+  <g transform="translate(415, 212) rotate(-5)">
+    <rect x="-126" y="-20" width="252" height="36" rx="4" fill="none" stroke="#9e3326" stroke-width="2.5"/>
+    <text x="0" y="4" text-anchor="middle" fill="#9e3326" font-family="ui-monospace, monospace" font-size="13" font-weight="bold" letter-spacing="1">2-BIT OFFERS GET A NEEM TWIG</text>
+  </g>
+</svg>
