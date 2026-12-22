@@ -1,0 +1,387 @@
+{
+  "id": "day-010",
+  "date": "Day 010",
+  "description": "Legends and superstitions: a stone fish that sings before floods, two rival origin tales for the first lamp, a dusk-count taboo, a name-remembering honey tree, the storyteller's first peacock, a city founding myth fight, and the omen on the steps.",
+  "headlines": [
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "The stone fish sings under the crossing and the ferry keeper keeps the bell"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Two versions of the first lamp, each of which insults somebody"
+    },
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "Herder counts fourteen cows at dusk and hides the extra one"
+    },
+    {
+      "section": "FOREST",
+      "title": "A honey tree that remembers names is credited with a child's recovery"
+    },
+    {
+      "section": "AMA",
+      "title": "The storyteller of the first peacock answers questions and asks for a lamp"
+    },
+    {
+      "section": "KURU COURT",
+      "title": "Council commissions a founding legend and three versions are already fighting"
+    },
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "The village reads the peacock on the steps as an omen and the skeptics disagree"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day010-001",
+      "slug": "the-stone-fish-sings-under-the-yamuna-before-every-flood-my-grandmother-swore-it-on-her-teeth",
+      "community": "r/WeirdAryavarta",
+      "user": "@ferry_keeper",
+      "role": "",
+      "group": "common",
+      "title": "The stone fish under the Yamuna sings before every flood. My grandmother swore it on her teeth.",
+      "body": "Every flood year, the old ferry families say, a stone fish under the crossing hums for three nights before the water rises. You hear it through the hull. My grandmother said it sang the night her husband drowned, and that is why the ferry has a bell on the prow that nobody is allowed to ring. I have been hearing a hum for four nights now. It might be the wind in the rope. It might be my grandmother.",
+      "score": 268,
+      "rank": 1,
+      "time": "Today · dusk",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "The hum is the current against the old pier posts. Every boatman hears it in a flood. The fish is a story we tell so nobody takes the bell down.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_child",
+          "body": "I dived for the stone fish last spring and found only a broken pot with a fish painted on it. Do not tell me it does not sing, it just hides from people who look.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "My mother said you should not sleep on the side of the house that faces the water when the fish is singing. I did, and I was fine, so the fish is a liar or the bed was good.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A hum through a hull is a pressure wave, and the flood is a pressure too. The fish is the least likely explanation and the most loved, which is why it keeps getting told.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "Skeptic, your pressure wave has never kept a widow awake. The fish does, every flood year, and I am keeping the bell.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "There is a version of the tale where the fish is the river's own memory, singing the names of the drowned. I have heard it in three valleys and each time the list was longer.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "Put a bowl on the pier and listen. If the water in the bowl trembles, then it is the river. If it does not, then it is your grandmother, ferry keeper.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day010-002",
+      "slug": "was-the-first-lamp-lit-by-a-crow-or-by-a-child-the-legend-has-two-versions-and-both-are-rude",
+      "community": "r/Dharma",
+      "user": "@gargi_discusses",
+      "role": "",
+      "group": "scholars",
+      "title": "Was the first lamp lit by a crow or by a child? The legend has two versions and both insult somebody.",
+      "body": "In the oldest telling, a crow carried an ember from a burning hut to the dark cave and the first lamp was born. In the Mithila telling, a child who was afraid of the dark lit the lamp by striking two flints she was told not to touch. The crow version makes the gods look careless. The child version makes the elders look like fools. I have taught both for thirty years and still cannot say which one the elders wanted us to remember.",
+      "score": 203,
+      "rank": 2,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@dharma_debater",
+          "body": "The crow version is clearly older. A bird carrying fire is a myth of luck, and luck is what the poor believe in before they learn to strike flint.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "The child version is the true one because it accuses the grown-ups. Every truth that accuses the grown-ups survives, and every comfortable crow dies in the market.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Both are beautiful and both are lies. A crow is a better liar than a child, because nobody ever asks a crow for its wages.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "The child burned her fingers and the crow flew off with the fire. You both leave out the burn, which is the only part that ever happened to a real person.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "Dharma student, the burn is the lesson in both tales. Once you have it, the crow and the child stop fighting and start teaching the same thing.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "Neither one has a king in it. That is why the elders keep changing the ending and why this city will never have a proper founding legend.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "I tell the children both, and then I ask which one they would rather be. The answer is always the crow, and then they all want to fly off with somebody else's fire.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day010-003",
+      "slug": "do-not-count-the-cows-at-dusk-the-herders-say-the-count-brings-a-stranger-to-the-pen",
+      "community": "r/WeirdAryavarta",
+      "user": "@herd_keeper",
+      "role": "",
+      "group": "common",
+      "title": "Do not count the cows at dusk. The herders say the count brings a stranger to the pen. I counted anyway.",
+      "body": "Every herder knows the rule: at dusk you bring them in, you do not count them. Count them at dawn if you must, never at dusk. A cow counted in the dark gets an extra shadow, and the extra shadow belongs to a stranger who will walk into the pen and not leave. Last night I counted my thirteen cows at dusk to see if the rule was real. I counted fourteen. I have not told my wife.",
+      "score": 311,
+      "rank": 3,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@cattle_trader",
+          "body": "Your count was off by one because your cows do not stand still. The fourteenth was the calf who hid behind the wall and then came out, which is what calves do.",
+          "replies": []
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "I count cows at dusk every night for twenty years and I have only ever had the usual number, plus or minus the one that is always lost near the reeds.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "The stranger is not a stranger if you fed the cow that came in. I fed a limping heifer last winter who came to the pen by herself, and I still call her the lost one.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A dusk count is worse than a dawn count because the light is bad. You are describing bad light, herder, and calling it a stranger.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "Skeptic, the light was fine. The extra cow had a white ear and I have only one white-eared cow, and she is in the stable with the bull.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "The count is not the risk. The risk is the pen gate that you forgot to shut. A stranger walks in because a gate was open, and that is the only sign you should read.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Shut the gate, count at dawn, and sleep. The stranger will be a calf on the morning count, and the calf will be grateful for the milk.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day010-004",
+      "slug": "the-honey-tree-on-the-ridge-remembers-names-if-you-whisper-them-into-the-bark",
+      "community": "r/ForestLife",
+      "user": "@forest_honey",
+      "role": "",
+      "group": "forest",
+      "title": "The honey tree on the ridge remembers names if you whisper them into the bark. It remembered mine.",
+      "body": "My grandmother told me that the old honey tree keeps every name whispered into its bark, and that a name left there comes back as a swarm when the tree is ready. Last spring I whispered my son's name because he was sick. This autumn a swarm came from the tree and settled on his cot for one night, and he got better. Do not tell the healer. She will say it was the rain.",
+      "score": 254,
+      "rank": 4,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@herbalist",
+          "body": "The bees went to the cot because the boy smelled of the honey you had been feeding him. That is a remedy, forest honey, not a name.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "My uncle carved his name in the tree and the swarm chose the wrong man. The tree does not care who you are, it only cares what you keep in your mouth.",
+          "replies": []
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "I whispered the name of a man who owed me grain, and the bees went to his house instead of mine. He has not paid since. The tree is the best debt collector in the valley.",
+          "replies": []
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "If the tree remembers names, then the hermits should be frightened of it. Every name spoken into a tree is a name that the tree now owns.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "Hermit, nobody owns a name. A tree can hold one the way a jar holds honey, and a jar is only as good as the hand that opens it.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "I would like to see the tree, honey woman, if only to be sure the bees are the cure and not the fever. Show me the bark and I will show you the rain.",
+          "replies": []
+        },
+        {
+          "user": "@forest_honey",
+          "body": "Healer, you will see the bark when you bring me a name you are not afraid of.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day010-005",
+      "slug": "ama-i-am-the-storyteller-who-tells-the-legend-of-the-first-peacock-ask-me-anything-and-bring-a-lamp",
+      "community": "r/AMA",
+      "user": "@wandering_rishi",
+      "role": "",
+      "group": "scholars",
+      "title": "AMA: I am the storyteller who tells the first-peacock legend. Ask anything. Bring a lamp.",
+      "body": "Every winter I tell the tale of the first peacock, who was a prince who asked the sky for a shorter night and was given eyes instead. I have told it in nine villages and I still cannot agree with myself about the ending. Ask me about the tale, the variations, the peacock that sat on the council steps last week, or why the old tellers always stop before the dawn. The lamp is for your face, not for mine.",
+      "score": 223,
+      "rank": 5,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@young_poet",
+          "body": "Did the prince really ask for a shorter night, or did he ask for the day to be longer? Every teller I have heard cannot agree on which one he wanted.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The peacock on the steps is a complaint against the council, storyteller. Do you think the prince's eyes were a bribe, or a fine?",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "A prince who gets eyes instead of a shorter night is just a man who was given a worse deal and told it was a blessing. That is the whole tale in one sentence.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "Storyteller, is the prince the peacock, or is the peacock the eyes that the prince was left with? The tale is careless and you pretend it is not.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Why do you always stop before the dawn? Every other teller finishes with the sun, and I have been waiting nine winters for the sun.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "Grain seller, the dawn is the part I keep for the listeners who are still awake. The rest of you can go home and count your cows, which I am told is dangerous at dusk.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The horse came to the last tale and stood beside the lamp. I have written it down as a vote for the dawn.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day010-006",
+      "slug": "we-need-an-origin-legend-for-the-city-the-council-wants-a-founding-myth-and-the-argument-has-started-already",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "",
+      "group": "royalty",
+      "title": "The city needs an official founding legend. The council wants one. The argument has started already.",
+      "body": "The council voted this morning to commission a founding legend for Hastinapura, something the children can recite and the envoys can quote. Three versions have already been proposed: a hero who cleared the river, a king who was granted the land by a sage, and a horse that chose the site. Each version flatters a different family. I have asked the scribes to produce all three so the council can see how much each one costs in dignity.",
+      "score": 341,
+      "rank": 6,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@curious_kshatriya",
+          "body": "The river-clearing hero is the only version that makes sense. A horse choosing a site is a joke, and a sage granting land is what every court says when it has no cavalry.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_kuru",
+          "body": "The horse version is the only honest one in this council. It chooses the place with the best grass and nobody argues with its judgment.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "No version should name a king at all. A founding legend that names a king becomes a deed, and a deed becomes a dispute about who inherits the river.",
+          "replies": []
+        },
+        {
+          "user": "@lowborn_archer",
+          "body": "The hero who cleared the river was a boatman. Nobody in the council wants to say it, but the first version came from the ferry families and it has been stolen.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "The scribes will produce all three, but the council must choose one to be taught. Whichever is chosen will be recited wrong by the second generation.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "Make the legend about the wells instead. The wells were here before the palace and they will be here after it, which is exactly the kind of humility the council lacks.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Healer, the council needs a legend that will be quoted by the envoys, not one that a healer can cure with a cup of water. Bring the wells back when the envoys are gone.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day010-007",
+      "slug": "the-peacock-on-the-council-steps-is-an-omen-the-village-says-and-the-skeptics-say-it-is-just-a-peacock",
+      "community": "r/WeirdAryavarta",
+      "user": "@village_elder",
+      "role": "",
+      "group": "common",
+      "title": "The peacock on the council steps is an omen. The village says so. The skeptics say it is a peacock.",
+      "body": "The bird is still on the third step. The village has decided it is a sign that the council will fall, or that the harvest will be good, or that a widow will remarry. Children have started leaving grain on the steps. The sweepers have stopped sweeping the step. I want the village to decide what the omen means before the council does, so at least the bird is interpreted by people who live near it.",
+      "score": 292,
+      "rank": 7,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@dice_skeptic",
+          "body": "It is a peacock on a step. The omen is the grain on the step, which the sweepers will eat by evening.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "The bird on the step is an omen for widows only if the widow feeds it. I have fed it for two days and I am not remarrying anyone.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "Weigh the bird and then tell me whether it is an omen. I have a scale and a peacock is a very light omen.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The council will fall because of the bird, and the bird will be blamed for the falling. Nobody ever blames the grain for the fall.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The bird has been relieved of its post by no one. I will sit beside it tonight and keep the omen company, since the council will not do it.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Interpret it however you like, village elder. The bird will sit where it likes and eat what it likes, and the omen will be whatever the last person to talk about it says.",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "The bird is the only creature in this square who has not signed a petition. That, to me, is the real omen.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
