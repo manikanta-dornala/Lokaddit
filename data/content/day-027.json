@@ -1,0 +1,205 @@
+{
+  "id": "day-027",
+  "date": "Day 027",
+  "description": "A river crossing closes after a flood; a sage's boon is blamed for a failed harvest; a royal archive opens a narrow door; and a potter discovers a kiln flaw.",
+  "headlines": [
+    {
+      "section": "r/VillageLife",
+      "title": "The crossing is closed until the flood debris is cleared. People are angry at the ferry, but the landing is gone."
+    },
+    {
+      "section": "r/BoonsAndCurses",
+      "title": "Three villages say a sage once blessed their fields, and now they blame that blessing for a poor harvest."
+    },
+    {
+      "section": "r/WomenOfAryavarta",
+      "title": "The royal archive will allow women to copy public records during one morning each week. This is a beginning, not equal access."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "A whole kiln batch cracked after I tried a new clay mix suggested by a trader. I should have tested it first."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day027-001",
+      "slug": "river-crossing-closed-after-flood-debris",
+      "community": "r/VillageLife",
+      "user": "@ferry_keeper",
+      "role": "Ferry keeper · Yamuna crossing",
+      "group": "common",
+      "title": "The crossing is closed until the flood debris is cleared. People are angry at the ferry, but the landing is gone.",
+      "body": "The current has pushed branches and a broken cart against the lower post. I will not take passengers until the post is checked. The market says we are losing trade; the travellers say they have no other crossing. The river does not care about either complaint. We need hands, ropes and a safe place to unload the debris.",
+      "score": 481,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "I can bring a second boat from the lower bend if the post is stable.",
+          "replies": []
+        },
+        {
+          "user": "@cart_guard",
+          "body": "The broken cart belongs to a trader who abandoned it when the water rose.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "The council has sent workers. The ferry keeper is right to keep the crossing closed.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The detour adds two days. Can the road post send a messenger to warn caravans?",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The lower landing is open for foot passengers only. Carts must use the western ford.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "A ford is not a road. Put a marker where the mud begins.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day027-002",
+      "slug": "sage-boon-blamed-for-failed-harvest-in-three-villages",
+      "community": "r/BoonsAndCurses",
+      "user": "@forest_storyteller",
+      "role": "Storyteller · Nishada forest settlements",
+      "group": "forest",
+      "title": "Three villages say a sage once blessed their fields, and now they blame that blessing for a poor harvest.",
+      "body": "The story says the sage promised that the fields would never fail while the villagers shared water. The water channel was divided after a boundary dispute, and two villages stopped maintaining the upper sluice. Some now say the boon has ended. Others say the blessing was never a promise of endless grain. The story has become a way to avoid naming who neglected the channel.",
+      "score": 434,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@village_elder",
+          "body": "I remember the old agreement. The sage asked them to keep the water shared, not to expect rain without work.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "A promise can survive in memory after its conditions are forgotten.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "The upper sluice was blocked with silt. We cleared it too late for this crop.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A boon is not always a bargain with the weather. Sometimes it is a reminder of what must be maintained.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "The villages have agreed to clear the channel together before the next planting. They still tell the story differently.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Let them keep the story if it gets them to the sluice.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day027-003",
+      "slug": "archive-allows-women-to-copy-public-records",
+      "community": "r/WomenOfAryavarta",
+      "user": "@scribe_apprentice",
+      "role": "Scribe apprentice · Hastinapura",
+      "group": "scholars",
+      "title": "The royal archive will allow women to copy public records during one morning each week. This is a beginning, not equal access.",
+      "body": "The order came after repeated petitions from readers and household record keepers. Women may copy public proclamations and market rules, but not private court correspondence. The archive says the restriction protects confidential matters. I want to know who decides what counts as confidential and whether the morning will be supervised by someone who can read the records.",
+      "score": 387,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@mithila_reader",
+          "body": "A public record should be public without a special hour for women.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "Use the hour. Then document every refusal and every record withheld.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The rule is limited, but it creates a recorded process. The next petition should ask for a review date.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "I have kept accounts for twenty years. I will not be treated as a beginner because the door opened late.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "The first session is next seventh day. Three household record keepers have registered.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A narrow permission can become a precedent. Do not let the court describe it as a gift.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day027-004",
+      "slug": "kiln-batch-cracked-after-new-clay-mix",
+      "community": "r/VillageLife",
+      "user": "@potter_from_matsya",
+      "role": "Potter · Matsya",
+      "group": "common",
+      "title": "A whole kiln batch cracked after I tried a new clay mix suggested by a trader. I should have tested it first.",
+      "body": "The trader said the clay would hold heat better and reduce fuel. It did hold heat, but several vessels split as they cooled. I have lost the week's work and the fuel. The trader says my firing was careless. My apprentice says the new clay was too fine. I am posting this so the next potter asks for a sample before buying a cartload.",
+      "score": 340,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@potter_son",
+          "body": "The test cup cracked before the full firing. I told you, but you were already arguing about the price.",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "A material that behaves well in heat can still fail when it cools unevenly.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "The guild can ask the trader to provide a small sample for inspection before any new contract.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The trader has sold the same clay to two other workshops. Neither has reported a failure yet.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "I will test a smaller batch. The trader has offered to replace one cart, but not the lost fuel.",
+          "replies": []
+        },
+        {
+          "user": "@wood_carver",
+          "body": "At least the cracked pots can become kiln spacers. A bad batch should not waste every lesson.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
