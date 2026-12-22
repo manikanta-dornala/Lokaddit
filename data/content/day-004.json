@@ -1,0 +1,482 @@
+{
+  "id": "day-004",
+  "date": "Day 004",
+  "description": "The guild hearing opens with new representatives, the repaired market beam passes its test, and several household problems return with changed terms.",
+  "headlines": [
+    {
+      "section": "MATSYA",
+      "title": "Small pottery yards earn two places at the guild hearing"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Repaired weighing beam passes comparison test"
+    },
+    {
+      "section": "HASTINAPURA",
+      "title": "First outer-gate wage claims enter the payment queue"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "Community grain store settles its labour record"
+    },
+    {
+      "section": "ROYAL STABLES",
+      "title": "The palace bell keeper adds one more unanswered ring"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day004-001",
+      "slug": "guild-hearing-names-small-yards-as-speakers-but-keeps-one-cost-hidden",
+      "community": "r/VillageLife",
+      "user": "@potter_from_matsya",
+      "role": "Potter · Matsya",
+      "group": "common",
+      "title": "The guild hearing names two small yards as speakers. One fuel cost was left out.",
+      "body": "The hearing opened and the small workshops did get seats. The guild elders agreed to present our common fuel and cart figures, while I spoke for rented yards and @potter_neighbour spoke for owners. But the final statement excluded the fee charged for collecting broken kiln brick. That fee is small on paper and expensive when every batch is short.",
+      "score": 158,
+      "rank": 1,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@potter_neighbour",
+          "body": "The brick fee went into my notes, but the scribe did not put it in the common table. It should stay visible even if the officer calls it minor.",
+          "replies": [
+            {
+              "user": "@potter_guild_scribe",
+              "body": "It was omitted while I corrected the workshop count. I have copied it into the public statement and marked it for the second hearing.",
+              "replies": []
+            },
+            {
+              "user": "@wood_carver",
+              "body": "A small charge often matters more than a dramatic rise. It has to be paid by every load.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "Did the officer receive the separate yard accounts as well as the guild summary?",
+          "replies": [
+            {
+              "user": "@village_elder",
+              "body": "He received both, and he signed the receipt. I watched the clerk make the copies.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_son",
+          "body": "He did not answer about the rental yards. He only asked whether rent is included in the figures.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The hearing date is entered in the market register now. Any later change will have to be posted where the craft petition was displayed.",
+          "replies": []
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "Fuel sellers were not called. We supplied the smaller lots mentioned in the petition, and some of us need their own transport relief.",
+          "replies": [
+            {
+              "user": "@merchant_of_taxila",
+              "body": "Separate suppliers can speak without losing the makers' argument. The officer should hear the full chain rather than choose a side.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "One result is already useful: the household that owns the kiln is no longer the only name that can stand for the workers.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Do not let the next hearing move from costs to a contest about which workshop deserves help. A consistent rule for fuel prices would settle more.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "The rental yard report mentioned carts. A cart that waits too long for a small load is not a free cart.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "No list of officers or guild members was posted outside. People could not tell who was speaking for whom.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "We will post the complete delegation and the statements on the next morning. The public belongs in the hearing's record.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "The hearing achieved representation but not a decision. Keep the first result separate from the next request.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "My repair workers are watching this because our guild has the same two names that speak for every small shed.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "The next written statement will include the brick fee, cart waiting time and rented-yard fuel. The petition is becoming more exact, not larger.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day004-002",
+      "slug": "repaired-market-beam-passes-with-one-public-test-left-to-repeat",
+      "community": "r/TradeRoutes",
+      "user": "@weigh_scale",
+      "role": "Weighing clerk · Taxila market",
+      "group": "trade",
+      "title": "The repaired market beam passed. The public test is still a weekly habit to build.",
+      "body": "The new pin was installed and the beam was compared against the sealed standard at opening, noon and closing. It held within the permitted margin at all three checks. The three stall notices are being corrected, and the market fund will pay for the repair. I will keep the test sheet beside the scale.",
+      "score": 137,
+      "rank": 2,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@market_woman",
+          "body": "The corrected notice is what I wanted. My customers asked whether the stalls were dishonest before the repair was announced.",
+          "replies": [
+            {
+              "user": "@weigh_scale",
+              "body": "The notice now says the complaint concerned the beam. I also named the test weight used for comparison.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@salt_trader",
+          "body": "One test at opening is not enough for a market that weighs grain all day. Recheck after the noon crowd.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The steward has accepted a weekly public test. The three daily readings are temporary while people learn the procedure.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "I will bring my own comparison weight to the next weekly test. It is not sealed, but it is useful for spotting a beam that drifts.",
+          "replies": [
+            {
+              "user": "@weigh_scale",
+              "body": "Bring it only after the sealed test. Otherwise two standards can disagree and no one will know which one failed.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_miller",
+          "body": "The market fund should publish the repair cost. A public beam repaired with private money is a poor arrangement.",
+          "replies": []
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "I checked the three stalls again and the earlier notice has been removed. The correction should remain posted for the same number of days.",
+          "replies": []
+        },
+        {
+          "user": "@tax_collector",
+          "body": "A sealed standard avoids arguments, but it does not excuse a worker who never asks it to be checked.",
+          "replies": []
+        },
+        {
+          "user": "@traveller_from_kashi",
+          "body": "At our western market, every stall keeps a cloth over the scale during the test so dust does not drift under the pan.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "The river landing is adding a second check to the grain sacks after a ferry owner complained that the scale favoured one side.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "Can a buyer ask for a comparison without slowing the line? Most people will wait if the test is quick.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "I suggested witness initials on the test sheet. One clerk should not be the sole recorder for every market.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "We need the same treatment for heavy loads. A small beam can pass while a vehicle axle tells a different story.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The test sheet will be posted tomorrow. It will show the readings, the worker, and the two market witnesses.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day004-003",
+      "slug": "outer-gate-wage-review-starts-with-four-names-and-one-missing-roster",
+      "community": "r/KuruPolitics",
+      "user": "@hastinapura_guard",
+      "role": "Palace guard · Hastinapura",
+      "group": "common",
+      "title": "The outer-gate wage review starts with four names. One month's roster is still missing.",
+      "body": "The treasury register has moved four of us from 'under review' to 'verified arrears'. That is good, but the payment queue says the missing roster must be supplied before the rest can enter it. We stood night watch with names on a paper that has now disappeared.",
+      "score": 176,
+      "rank": 3,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The missing roster is not only a guard problem. The stores office should have sent a copy when the watches were authorised.",
+          "replies": [
+            {
+              "user": "@scribe_court",
+              "body": "It will be checked against the lantern log and the stores deliveries that night.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@young_guard",
+          "body": "I remember bringing guards fresh water because the roster named a different set of men. Our names were not on the later copy.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Any independent record that proves duty can support a claim. The absence of one list should not erase every other account.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The four verified names may receive partial pay while the rest wait. It would be useful to know whether partial payment is allowed.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "Old duty pay used to stop at the rank of the claimant. A private could prove a watch while a commander could approve it away.",
+          "replies": []
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "Our carts were verified with a gate seal. The treasury copied that seal into the register and the payment then moved.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Four families getting first pay is not a solution for the rest. Publish a weekly list of what moved and what did not.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "I can copy any lantern logs or delivery receipts into a separate claim sheet. The copying fee is one copper.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The district office copy is ready. We do not have to travel to the capital merely to check a name.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The stores office has found the old copy. It is dated in the wrong month, so I have not added it without an explanation.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "A wrong date should be reported as a discrepancy, not silently placed beside the correct claim.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "The first payment queue is a beginning. The families I know will believe it only after the silver reaches the household.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "We will bring the lantern record and the water carrier's receipt to the clerk on the fifth day.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The register can mark that evidence as pending. It should not leave the claimant's case under an unchanging generic review.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day004-004",
+      "slug": "grain-store-meeting-credits-six-labour-days-and-keeps-the-emergency-door",
+      "community": "r/VillageLife",
+      "user": "@grain_farmer",
+      "role": "Farmer · Kurujangala",
+      "group": "common",
+      "title": "The grain-store meeting counted labour. It also kept an emergency reserve.",
+      "body": "Our village store now records six days of timber labour, four of clay work and two of water carrying as contributions. It also keeps one tenth of the grain sealed for crop failure. The meeting did not resolve who may certify a failing household, but at least the store ledger is written down.",
+      "score": 119,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@village_elder",
+          "body": "The village council will certify hardship, but a claimant may ask the teacher and midwife to witness the household condition.",
+          "replies": [
+            {
+              "user": "@midwife_matsya",
+              "body": "A witness should describe the need, not decide whether a family deserves charity.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herd_woman",
+          "body": "The labour record is better, but we need a final value for each day's work. Otherwise the ledger favours the person who did it.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "We agreed the rate before the work. It was not a favour for the store.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "Please keep seed grain separate in the ledger. A meal in a bad month cannot be confused with a field to plant.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "The sealed reserve should be weighed each month. Damp grain must be recorded as loss, not silently added to the amount withdrawn.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "One household may need grain for an illness and another may need fodder. One emergency column is not enough.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "Do not charge road transport twice if grain is sent to the village and already paid a levy at the crossing.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Long-term travellers may be able to contribute labour. I can offer an account for the meals served at the store's raising.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "Post the monthly figures at the store. It will also let families challenge an addition before it becomes old memory.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "The rules are now written, but the appeal process is not. A household should know whom it can ask and how soon.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The reserve is an example of a village choosing the future over a full room today. It may still fail in a second bad season.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "We meet again after the next harvest. The store is useful only if the rules survive a year, not only the day it was raised.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "I can verify the load count when grain is added or withdrawn. The ledger should name the person who brought the cart.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day004-005",
+      "slug": "palace-bell-tally-reaches-three-while-the-royal-horse-continues-to-sleep",
+      "community": "r/WeirdAryavarta",
+      "user": "@bell_ringer",
+      "role": "Stable bell keeper · Hastinapura",
+      "group": "common",
+      "title": "Palace bell tally reaches three. The royal horse continues to sleep.",
+      "body": "The bell outside the royal stable has now rung at dawn for three different reasons. Yesterday it announced the stable inspector. This morning it announced only his note that the horse may not need announcing. I rang it, and the horse slept through the entire process.",
+      "score": 91,
+      "rank": 5,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@stable_boy",
+          "body": "The inspector left a note saying the horse should be rung out of the stable after breakfast. The horse refused to read it.",
+          "replies": [
+            {
+              "user": "@bell_ringer",
+              "body": "A horse may ignore a bell, but it should not ignore breakfast. That is the one rule it has been consistent about.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@horse_enthusiast",
+          "body": "Three rings is not a tally of refusal. The horse may simply be trained to distinguish the morning bell from a real alarm.",
+          "replies": []
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "It is a fine horse. It has heard enough bells to know that most of them promise more work.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "The horse learned in its second year that stable bells mean a change. It may be wiser than several riders I know.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The first two rings brought the horse to the yard. The third ring brought only me.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "Tally for the archive: two morning appearances and one complete refusal. The total is now four ears, if we count the stable cat.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "Do not count the cat. The stable cat has never been summoned and refuses all official categories.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_woman",
+          "body": "The river bell does not work either. The fish arrive when the net is ready.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "If the bell is meant to wake the horse, it has already failed. If it is meant to wake the stable staff, it is doing more than required.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "We also have a bell for breakfast. It has an excellent rate of attendance.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The horse took breakfast to the shaded part of the yard. That may count as following the bell at a delay.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "A single horse has become a better record keeper than some palace committees. Its refusal is consistent.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
