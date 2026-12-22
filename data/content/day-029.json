@@ -1,0 +1,205 @@
+{
+  "id": "day-029",
+  "date": "Day 029",
+  "description": "A public debate on royal duty draws an unexpected crowd; a charm maker admits a failed promise; a merchant's daughter negotiates her own contract; and the royal horse's apple allowance is audited.",
+  "headlines": [
+    {
+      "section": "r/Dharma",
+      "title": "At the public debate, the loudest question was not about war. It was whether a ruler owes anything to a household that never petitions."
+    },
+    {
+      "section": "r/BoonsAndCurses",
+      "title": "I sold a protection charm with too confident a promise. The household suffered a loss anyway, and I have returned the payment."
+    },
+    {
+      "section": "r/WomenOfAryavarta",
+      "title": "My daughter negotiated the cloth price and delivery terms with a caravan buyer. Her uncle says she should have let the men speak."
+    },
+    {
+      "section": "r/WeirdAryavarta",
+      "title": "The stable has created an apple allowance for the royal horse. I have been asked to certify the bell-related expense."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day029-001",
+      "slug": "public-debate-what-does-a-ruler-owe-the-quiet-household",
+      "community": "r/Dharma",
+      "user": "@dharma_debater",
+      "role": "Debate student · Mithila",
+      "group": "scholars",
+      "title": "At the public debate, the loudest question was not about war. It was whether a ruler owes anything to a household that never petitions.",
+      "body": "A farmer asked who speaks for people who cannot leave their work to travel to court. A court scholar answered that the law applies equally to all. The farmer asked how a law can be equal when only some people can reach the person who enforces it. The crowd did not agree, but the question stayed after the speakers left.",
+      "score": 447,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@vidura_speaks",
+          "body": "A ruler must make the path to redress shorter than the path to complaint. Otherwise the court hears only those who can afford the journey.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "I missed two days of planting to attend. The court has heard me, but the field has not waited.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Equality in wording is not equality in access. That distinction should be the beginning of the debate.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The chief clerk has proposed travelling hearings in three districts. No date has been set.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "The crowd has asked for the proposal in writing. We will return when there is a date.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A debate that ends with homework for the court.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day029-002",
+      "slug": "charm-maker-admits-one-protection-did-not-work",
+      "community": "r/BoonsAndCurses",
+      "user": "@amulet_seller",
+      "role": "Charm and trinket seller · Kashi market",
+      "group": "trade",
+      "title": "I sold a protection charm with too confident a promise. The household suffered a loss anyway, and I have returned the payment.",
+      "body": "I told them the charm would keep their stored grain safe from damp. The roof leaked during the storm and the grain spoiled. A charm cannot mend a roof, and I should not have spoken as if it could. I have offered to help repair the storehouse. Some customers will say I have admitted the charm is false. I have admitted my promise was careless.",
+      "score": 400,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@shrine_keeper",
+          "body": "A blessing may comfort a household. It should never replace a sound roof.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "Returning the payment is right. Helping with the repair is better.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "You have changed the story from a guarantee to a responsibility. That is worth more than defending your reputation.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Will you tell the other buyers the same thing, or only the household that complained?",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I have placed a notice at the stall. The charms are for comfort and custom, not protection from rain or theft.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A rare public correction. Keep it visible when the next customer asks.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day029-003",
+      "slug": "merchant-daughter-negotiates-her-own-caravan-contract",
+      "community": "r/WomenOfAryavarta",
+      "user": "@scribe_wife",
+      "role": "Record keeper · Mithila",
+      "group": "women",
+      "title": "My daughter negotiated the cloth price and delivery terms with a caravan buyer. Her uncle says she should have let the men speak.",
+      "body": "She keeps the household accounts and knows the cost of dye, thread and transport. The buyer accepted her terms because she could explain every measure. Her uncle says she has embarrassed the family by speaking first. I say he is embarrassed because she did the work better. The contract is signed, and the cloth leaves after the festival.",
+      "score": 353,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@weaver_by_the_river",
+          "body": "If she calculated the cost, she should speak to the buyer. The loom does not ask who is holding the account.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "I care whether the terms are clear and the cloth arrives. Her explanation was clear.",
+          "replies": []
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "A woman's competence is not a family insult.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "Her uncle has agreed to review the account with her rather than replace her at the next meeting.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I hope the uncle learns to negotiate before the next contract.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The signed copy is filed under her name. That is the important part.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day029-004",
+      "slug": "royal-horse-apple-allowance-audit",
+      "community": "r/WeirdAryavarta",
+      "user": "@bell_ringer",
+      "role": "Stable bell keeper · Hastinapura stables",
+      "group": "common",
+      "title": "The stable has created an apple allowance for the royal horse. I have been asked to certify the bell-related expense.",
+      "body": "The horse now rises when it hears the apple basket, not the bell. The stable keeper says this is a training expense. The quartermaster says apples are not listed under stable equipment. I have submitted the count: one basket, three bells, and a horse that has learned to negotiate better than most courtiers.",
+      "score": 306,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@stable_boy",
+          "body": "The horse has also learned to wait until the basket is visible. It is not fooled by an empty hand.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The expense is approved as feed, not as a bell repair. Please stop putting the bell in the account.",
+          "replies": []
+        },
+        {
+          "user": "@bhima_eats",
+          "body": "At last, a royal animal with a sensible food policy.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "The horse is not negotiating. It is refusing to work for a sound that has never fed it.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The apple allowance is approved. I have asked for a separate line for my own breakfast.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The treasury has discovered the cost of being ignored.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
