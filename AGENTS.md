@@ -143,14 +143,14 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 - Do not add dependencies for a task that can be handled with browser APIs or a small Node script.
 - If changing the content schema, update this file, the validator and the loader together.
 
-## Archive history
+## Current state
 
-- **Day 001–002 cleanup.** The first drafts reused about 23 stock comment lines hundreds of times. These were removed, and the validator now rejects any repeated comment body. Threads were then refilled with unique replies, many of which disagree with the post or with each other.
-- **Routing.** The page moved from a single modal to hash routes (`#/t/`, `#/r/`, `#/g/`, `#/list/`, `#/search`). Thread pages are full pages, so blank-space clicks no longer close them. Browser back works. Legacy `?thread=` links are redirected on load.
-- **Layout and themes.** A new header and three-column layout, a mobile chip nav, search on phones, collapsible replies, and cool slate/teal (light) and ink-blue/cyan (dark) palettes.
-- **Lore.** Two recurring inhabitants were added to `people.json`: the stable bell keeper (`@bell_ringer`) and the market scale keeper (`@scale_keeper`). They anchor running jokes that carry across editions: the royal horse ignoring the bell, tracked on a tally, and the market scale that Day 003 resolves.
+Describe what exists now. Git history records how it got here.
 
-Use this history to avoid reintroducing the old problems, not as a changelog to extend every time.
+- **Packs.** Days 001–003 are loaded in `data/manifest.json`. Every comment body is unique across the archive, and the validator enforces that.
+- **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
+- **Interface.** Three columns on desktop, a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
+- **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
 
 ## Expanding packs: checklist
 
