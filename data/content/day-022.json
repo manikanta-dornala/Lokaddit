@@ -1,0 +1,205 @@
+{
+  "id": "day-022",
+  "date": "Day 022",
+  "description": "The northern road toll changes without warning; a dream reader is challenged by a grieving household; a blacksmith's apprentice asks about craft pride; and the forest settlement debates a night sound.",
+  "headlines": [
+    {
+      "section": "r/TradeRoutes",
+      "title": "The toll at the northern road has increased, but only for carts that have already passed the first marker."
+    },
+    {
+      "section": "r/OmensAndDreams",
+      "title": "A woman dreamed of her dead sister standing across a river. I told her not to treat the dream as an instruction."
+    },
+    {
+      "section": "r/TradeRoutes",
+      "title": "My master wants his mark on a bronze hinge I made. He says apprentices do not sign work."
+    },
+    {
+      "section": "r/ForestLife",
+      "title": "For four nights we heard three knocks beyond the bamboo grove. Last night the knocks answered each other."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day022-001",
+      "slug": "northern-road-toll-changed-mid-journey",
+      "title": "The toll at the northern road has increased, but only for carts that have already passed the first marker.",
+      "community": "r/TradeRoutes",
+      "user": "@salt_trader",
+      "role": "Salt trader · Western road",
+      "group": "trade",
+      "body": "The collector says the new levy was proclaimed at the town gate. The drivers say the proclamation was made after their carts crossed the river. Salt does not become heavier because a clerk moves a marker. We need one rate for the whole journey, or merchants will start avoiding the road.",
+      "score": 638,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@tax_collector",
+          "body": "The order reached our post late. I did not write the rate, and I cannot collect the old amount after the seal arrives.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "Then the king's messenger can carry the extra salt back to the town.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "Do not make the driver your enemy. The merchant pays the levy, but the cost lands on the buyer.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The proclamation date is scratched onto the copy. It was issued after the carts departed.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "The district officer has agreed to honour the old rate for carts already on the road. Future journeys will pay the new one.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_guard",
+          "body": "That is the first useful thing a toll post has done this season.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day022-002",
+      "slug": "dream-of-dead-sister-and-the-river",
+      "title": "A woman dreamed of her dead sister standing across a river. I told her not to treat the dream as an instruction.",
+      "community": "r/OmensAndDreams",
+      "user": "@dream_reader",
+      "role": "Dream interpreter · Mithila",
+      "group": "scholars",
+      "body": "She has asked whether the dream means she should sell the house they shared. I cannot tell her what the dead intend. Dreams may bring memory, fear or something we do not understand. The sister's name was spoken in the house for the first time in months, and the woman wept. That is real, even if the meaning is not settled.",
+      "score": 585,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@mithila_reader",
+          "body": "A dream should not decide a property sale. Let her grieve before making a choice that cannot be undone.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I have heard the dead speak in dreams and I have heard the living speak through them. Neither is a deed of sale.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "You did well to refuse authority over her decision. A dream interpreter should not become a property adviser.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "She has not slept properly since the funeral. The household should give her rest, not another omen to fear.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "She has decided to keep the house until the next harvest. She said the dream reminded her to open the shutters.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Sometimes the river in a dream is only the distance between two rooms.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day022-003",
+      "slug": "apprentice-asked-to-sign-masterwork",
+      "title": "My master wants his mark on a bronze hinge I made. He says apprentices do not sign work.",
+      "community": "r/TradeRoutes",
+      "user": "@smith_apprentice",
+      "role": "Blacksmith apprentice · Hastinapura outskirts",
+      "group": "common",
+      "body": "I made the hinge from the first hammer strike to the final fitting. He corrected the angle twice and supplied the metal. I do not claim the whole work as mine, but the buyer asked who made it. My master answered before I could speak. Is a craft mark a record of labour or only a claim of ownership?",
+      "score": 532,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@copper_worker",
+          "body": "A master's mark tells the buyer who will answer if the hinge fails. That is not nothing.",
+          "replies": []
+        },
+        {
+          "user": "@wood_carver",
+          "body": "Then add the apprentice's mark beneath it. A maker can be responsible for the work without pretending to be the teacher.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "Our guild records the maker and the workshop. The apprentice's name is not erased.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_master",
+          "body": "The master supplied the metal and took the risk. The apprentice should not demand equal credit.",
+          "replies": []
+        },
+        {
+          "user": "@smith_apprentice",
+          "body": "I asked for both names. The buyer agreed, and my master says I may mark the next hinge after inspection.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A hinge has two leaves. It would be embarrassing if the argument about credit had only one.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day022-004",
+      "slug": "three-knocks-beyond-the-bamboo-grove",
+      "title": "For four nights we heard three knocks beyond the bamboo grove. Last night the knocks answered each other.",
+      "community": "r/ForestLife",
+      "user": "@forest_hunter",
+      "role": "Hunter · Nishada lands",
+      "group": "forest",
+      "body": "The younger hunters say it is a spirit marking a path. I think a fallen branch is striking a hollow trunk when the wind shifts. We went to look at dawn and found no footprints, but the ground was hard. A child says the sound stopped when she called her grandmother's name. I do not know what to make of that.",
+      "score": 479,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@forest_storyteller",
+          "body": "In my grandmother's tale, three knocks mean a guest has arrived who does not wish to be seen.",
+          "replies": []
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "The bamboo has been cut on the far side. The wind reaches the hollow trunk now.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "Do not send children into the grove to test a story. The path is unsafe after dark.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A spirit and a hollow trunk can both be frightening. Only one can be inspected with a stick.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "We found the trunk. The knocks were real, but the child still refuses to pass that path alone.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I have a small charm for courage. No promise of silence from the trees.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
