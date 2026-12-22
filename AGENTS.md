@@ -113,6 +113,13 @@ Every commenter must exist in `data/people.json`. Reuse a handle for the same pe
 
 Do not edit old slugs just to improve titles. Do not edit old posts merely to make the new edition fit; update the story through a new post or comment instead.
 
+## Visitor experience
+
+- Vasuddit is a read-only archive. Visitors can browse, search, filter, sort, open and share threads, but cannot create posts, vote, comment, reply, award or submit poll responses.
+- Keep the Sign In button as a playful temporal-access joke; do not implement authentication or account creation.
+- Never add visitor-generated content or browser-local social actions. New activity belongs in authored JSON content packs.
+- Keep controls honest: anything that looks like an action must work as navigation or browsing, otherwise render it as static text.
+
 ## Code changes
 
 - Keep content data separate from rendering logic.
