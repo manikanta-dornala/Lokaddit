@@ -1000,6 +1000,15 @@
       "group": "trade",
       "avatar": "⚖️",
       "bio": "Tests the market weights each season and refuses to certify a scale she has not seen with her own hands. Dislikes gossip about weights she has not checked."
+    },
+    {
+      "handle": "@matsya_barber",
+      "name": "Kesha",
+      "occupation": "Barber",
+      "location": "Matsya market",
+      "group": "trade",
+      "avatar": "✂️",
+      "bio": "Shaves the men of the Matsya market on Tuesdays and hears everything. Shares nothing, though a pointed remark will usually slip out with the lather."
     }
   ]
 }

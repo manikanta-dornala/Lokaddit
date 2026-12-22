@@ -1,0 +1,1663 @@
+{
+  "id": "day-007",
+  "date": "Day 007",
+  "description": "Friction across the archive: falling stones and fees, ash-readers and wells, a gurukul's fee war, a one-room school, a guard apprentice's AMA, and a palace diet.",
+  "headlines": [
+    {
+      "section": "KURU COURT",
+      "title": "Treasury payments read as a tactic to quiet the gate, guards say"
+    },
+    {
+      "section": "KURU COURT",
+      "title": "Physician orders cold water for the king and the palace kitchen objects"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Mithila debate on whether the self is a borrower spills into the schools"
+    },
+    {
+      "section": "ROYAL STABLES",
+      "title": "The bell tally now has a cook's heading and a dissenting horse"
+    },
+    {
+      "section": "MARKETS",
+      "title": "A council minute records the laughter as well as the onion price"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Western measure enters the Dwaraka book beside the Kashi figure"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "A fever in the south lane splits the village between boiled and cold water"
+    },
+    {
+      "section": "HILLS",
+      "title": "Hive fees and a new road split the forest settlement"
+    },
+    {
+      "section": "TRADE ROUTES",
+      "title": "Three border tariffs on one load prompt a minister to propose grading"
+    },
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "A comet, a bowl of water and an oil price that moved first"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day007-001",
+      "slug": "the-treasury-pays-guards-to-keep-the-noise-down-not-out-of-kindness",
+      "community": "r/KuruPolitics",
+      "user": "@anonymous_kuru",
+      "role": "",
+      "group": "royalty",
+      "title": "The treasury pays guards to keep the noise down, not out of kindness. Everyone at the council knows it.",
+      "body": "Look at the timing. The first outer-gate payment came the week after the crowd started shouting at the council steps. Two stages, a copy, a clerk's cover page. This is how you quiet a gate. It is not how you thank the men who held it. I am not saying the guards are liars. I am saying the treasury did not wake up generous.",
+      "score": 212,
+      "rank": 1,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@young_guard",
+          "body": "The shouting at the steps was us. Nobody paid us to shout. We were owed a month and the sergeant laughed at us.",
+          "replies": [
+            {
+              "user": "@anonymous_kuru",
+              "body": "Then you were loud for free, which is the only honest way to be loud in this city.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "A guard who needs wages to hold a gate is a clerk with a spear. A warrior holds the gate because it is his duty, and the payment is a courtesy.",
+          "replies": [
+            {
+              "user": "@hastinapura_guard",
+              "body": "Tell that to my feet. I stood at the gate for eleven nights, and a warrior's courtesy does not buy boots.",
+              "replies": []
+            },
+            {
+              "user": "@lowborn_archer",
+              "body": "Oh, a courtesy. The archers who did the real watching got nothing, and the man who wrote 'duty' on the wall got a horse.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Prove the timing. Give me the dates of the shouting and the dates of the payment, then we can talk about kindness.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "The register does not show a motive. It shows a payment and a date. You are writing a story and calling it a record.",
+          "replies": [
+            {
+              "user": "@anonymous_kuru",
+              "body": "All records are stories with a stamp on them. Yours has a stamp I did not like.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Stop calling it noise. A crowd at the steps is a question that the council has to answer. Whether the payment was kind or cheap, the question stands.",
+          "replies": [
+            {
+              "user": "@lowborn_archer",
+              "body": "The question stands on a man's back, so the question is cheap too.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The bell was louder than the crowd last week. The treasury did not pay the bell, so I suppose we are the only honest ringers here.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "You people argue about whether the king is kind while my cow is standing in the rain. Go and count your coins somewhere else.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "I served under a man who paid his men on the day, and he was not kind either. He was simply afraid of what they would do if he waited. Half of a treasury is fear and half is accounts.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-002",
+      "slug": "three-hundred-measures-of-oil-and-one-cow-that-nobody-saw-sold-three-times",
+      "community": "r/WeirdAryavarta",
+      "user": "@middleman_69",
+      "role": "",
+      "group": "common",
+      "title": "A cow was sold three times before noon and nobody has seen the cow. Explain it to me.",
+      "body": "I was at the cattle yard at dawn. A brown cow with a white ear was sold to a man from the river side. By nine it was sold again to a man from the palace kitchen. By noon the first man said it was his, because he had the rope. I want the name of the rope-holder and the cow's address. Please do not say 'the cow knows where it is.'",
+      "score": 98,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@cattle_trader",
+          "body": "Ask your mother how many hands she used before she gave you a name. The cow went through the hands it was supposed to go through.",
+          "replies": [
+            {
+              "user": "@middleman_69",
+              "body": "My mother did not sell me three times in a morning, so the comparison fails at the first step.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "A rope is not a title. Whoever holds the rope has held the rope, that is all the yard can say about it.",
+          "replies": []
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "The brown cow with the white ear is in my shed right now, eating my fodder, and nobody is paying me for her. So the cow has been sold four times and not once to me.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "You forgot to say what the buyers paid. Three sales of one cow, and the middle one was the only honest one. That is the market for you.",
+          "replies": [
+            {
+              "user": "@middleman_69",
+              "body": "The middle one paid the cow's grain bill. Nobody else thought about the grain.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "Did anyone weigh the cow before the sales? A cow with three sale prices should weigh three times as much, or the scale is lying to someone.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "The cow went across the ferry on the flood day. I saw her on the far bank with the first man and his rope. So the cow is in the river, which is not on your sale list.",
+          "replies": []
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "Horses are never sold this way. A horse has a name and a dam. A cow has a rope and a rumour. I have sold horses to honest men and to liars, and never to a rope.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "The cow has been sold four times and has not once been asked. I would like to meet her.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-003",
+      "slug": "if-the-lamp-is-lit-for-the-house-does-the-lazy-son-get-to-sit-in-the-dark",
+      "community": "r/Dharma",
+      "user": "@dharma_debater",
+      "role": "",
+      "group": "scholars",
+      "title": "If the lamp is lit for the whole house, does the lazy son get to sit in the dark and complain?",
+      "body": "A household lamp is paid for by everyone. The eldest son says he works the harder fields and the youngest sits by the fire all day and eats the oil. Dharma is the duty of the house. Is it dharma to give the youngest a place at the lamp when he has not earned one, or is it dharma to tell him the truth in front of the family? I am tired of hearing that the answer is always 'be kind'. Kindness is not an answer.",
+      "score": 176,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@seeker_of_truth",
+          "body": "Kindness is the only answer that does not require a ledger. You want a ledger because you have been burned by a brother before. Admit it.",
+          "replies": [
+            {
+              "user": "@dharma_debater",
+              "body": "I was burned by a brother who ate the oil and then blamed the wick. Do not make my wounds into your sermon.",
+              "replies": []
+            },
+            {
+              "user": "@gargi_discusses",
+              "body": "Both of you are arguing about the wick. The question is whether the youngest can be taught to carry oil, and you are not discussing that.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@village_teacher",
+          "body": "The youngest is not lazy until someone tells him he is. A boy who is shouted at for sitting by the fire stops looking for the field.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "My father said a lazy son is a son who was never given a bucket. Give him the bucket and stop talking about the lamp like a priest with a cold.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "The lamp has never been the question. The question is who keeps the oil jar, because whoever keeps the jar decides who is lazy.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "If the eldest works the harder fields, is the eldest's share of the lamp bigger? You have not said. Your argument depends on that, and you walked past it.",
+          "replies": [
+            {
+              "user": "@dharma_debater",
+              "body": "The eldest's share is not in question. The question is the youngest's place.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "The house is not one man's question. The women who fill the lamps every evening have an opinion about who sits where. Ask us before you decide the oil is a son's business.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "Dharma is a duty owed to the whole house, not a stage for the women of the house to lecture the men.",
+          "replies": [
+            {
+              "user": "@potter_from_matsya",
+              "body": "Then owe your duty to the jar, and stop shouting at the woman who fills it.",
+              "replies": []
+            },
+            {
+              "user": "@draupadi_discourse",
+              "body": "I have filled that jar since before you could name your father's oil, and I will speak at the lamp whenever I like.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "I will say one thing and then leave the rest to you. A duty that cannot be explained to the person who must carry it is not yet a duty. It is a rule with a stick behind it.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Put the youngest in the field for a week and see whether he still wants the lamp. Dharma is easy to argue at the fire.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-004",
+      "slug": "ama-i-sell-cattle-i-have-lied-about-a-cows-age-ask-anything-except-my-prices",
+      "community": "r/AMA",
+      "user": "@cattle_trader",
+      "role": "",
+      "group": "trade",
+      "title": "AMA: I sell cattle. I have lied about a cow's age twice this year. Ask anything except my prices.",
+      "body": "I am a cattle trader from the Kurujangala road. I have sold bulls to the palace, to two temples and to a man who said he was a priest and was not. I will answer honestly about how I buy, what I feed them, and how I deal with the yard. I will not say what I paid for the brown cow with the white ear. Go.",
+      "score": 133,
+      "rank": 4,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@herd_keeper",
+          "body": "Did you lie about the cow's age to the palace or to the priest? The priest is the one who pays by weight.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "How do you lie about a cow's age? Teeth are teeth. Or do you just ask the cow to stand still and hope for the best?",
+          "replies": [
+            {
+              "user": "@cattle_trader",
+              "body": "The cow does not lie. I do. I count the rings on the horn and then I give the buyer a bigger number because the buyer wants to feel rich.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "A horse trader and a cattle trader should never share a yard. You rip off the buyer and then complain that the buyer is ungrateful.",
+          "replies": []
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "Do you feed your bulls the good grain before a sale and the cheap straw after? I have seen the straw in your yard and it is not ours.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "Honest question. Do you sell the calves before the cow is weaned or after? The calves are the bit nobody asks about.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "Before. The calf goes with the cow to a different yard, and the buyer never sees the calf again. Next question, please, and be polite about the grain.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Does the palace know it has bought cows by the number of their rings? The teacher in me wants that noted in a book.",
+          "replies": []
+        },
+        {
+          "user": "@cart_guard",
+          "body": "The last bull you sold me was lame in the back leg by the second day. Why do you not answer that question yourself?",
+          "replies": [
+            {
+              "user": "@cattle_trader",
+              "body": "Because you were the one who walked him ten miles on the bad road. I was not in the cart with you, cart guard.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@salt_trader",
+          "body": "I buy salt from men who lie about its weight. Cattle must be the same. Ask him what the scale says before you buy the bull.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "Are the palace horses ever sold? I would like to know whether my horse is in the cattle yard too. He has been missing since the bell rang twice.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-005",
+      "slug": "the-city-came-with-a-tax-book-and-left-with-our-honey",
+      "community": "r/ForestLife",
+      "user": "@forest_hunter",
+      "role": "",
+      "group": "forest",
+      "title": "The city people came with a tax book and left with our honey. Do not talk to me about roads.",
+      "body": "Three months ago a road clerk walked into the hill settlement with a book and a boy to carry it. He wrote a fee for every hive. The honey went down to the market anyway, and the settlement got the fee and the blame for the price. The road in question is a road we never asked for, which runs past our beehives to the coast. Tell me again how this is progress.",
+      "score": 164,
+      "rank": 5,
+      "time": "Today · early afternoon",
+      "thread": [
+        {
+          "user": "@forest_honey",
+          "body": "Every hive has a number now. My sister's hive got the number of her neighbour's, and the book cannot tell the two apart. I have stopped sleeping well.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "The fee is the least of it. Once a road is cut, the next traveller comes whether you wanted him or not. I have seen it happen in three valleys.",
+          "replies": []
+        },
+        {
+          "user": "@vaishya_enterprise",
+          "body": "Forest people should pay the road like everyone else. A road that carries honey to the coast carries money back to the hills. Stop acting like a tax is a theft.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "A tax is a theft when the thief never comes to the hive. Come up here and count the hives yourself, then tell me about money going back to the hills.",
+          "replies": [
+            {
+              "user": "@vaishya_enterprise",
+              "body": "I have counted more hives than you have seen in your life, forest dweller. The numbers are not your enemy.",
+              "replies": []
+            },
+            {
+              "user": "@forest_hunter",
+              "body": "Your numbers are in the city, Vaishya. Ours are on the hill.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The coastal rate is published, and the honey is not on the list at all. Whoever wrote the book did not know that bees exist.",
+          "replies": []
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "The clerk who came up the hill had never been in the forest. He asked where the market was and we told him the market was the forest. He wrote that down, I saw him do it.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "Honey is medicine before it is money. If the fee takes the honey away from the sick, the book has made a sin of a cure.",
+          "replies": []
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "The forest does not charge fees. It charges what it takes. Whoever brought the book up the path forgot that.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "A road brings carts, and carts break. You will be paying for the road in wheels before you pay in coins. Mark my words, hunter.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-006",
+      "slug": "every-time-i-speak-at-the-market-council-someone-says-calm-down-sister",
+      "community": "r/WomenOfAryavarta",
+      "user": "@market_woman",
+      "role": "",
+      "group": "women",
+      "title": "Every time I speak at the market council a man tells me to calm down. Who taught them that word?",
+      "body": "I sell vegetables at the Matsya market for eleven years. Last week I raised the price of onions by a measure because the carters doubled their fee, and three men at the council said I was 'getting hysterical about onions'. I asked them to show me their own onion. None of them had one. The council minute records that I spoke. It does not record the laughter. I want the laughter written down too.",
+      "score": 287,
+      "rank": 6,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@potter_from_matsya",
+          "body": "Women get loud when someone touches their prices. You are not a market, you are a shrill bell with a cart.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "Shrill is what a man calls a woman who has the right numbers. Put your bell away, potter, and do your own sums.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "Some of you like being the victim of the council. Every complaint becomes a play, and the play always ends with someone else paying for the seats.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Seed seller, I did not ask you to be my audience. I asked the men to stop laughing at my onions.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The council is not for shouting. If you want to be heard, bring a written figure and leave the sisterhood at the door.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "A written figure is what I brought. The men laughed at it anyway. Your figure is not a shield against a man who has decided before you finish the sentence.",
+          "replies": []
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "Note the date and the speaker's name in the minute, every time. The laughter will look different on paper, and the paper is what the council reads when it is embarrassed.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_master",
+          "body": "I was sat beside a clerk who laughed at a woman's figure last year. He lost the argument the next week. Some men never learn that laughter is the last thing you should use in a room full of ledgers.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "I have never laughed at a market woman's onions, and I will not start for the sake of this thread. Count me out of the sneering.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Half the room is shouting at the other half. Is the onion price actually the question, or are we just reliving the old fight about who speaks first?",
+          "replies": [
+            {
+              "user": "@market_woman",
+              "body": "The onion price is the question. The fight is what you do when a woman answers it.",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day007-007",
+      "slug": "who-moved-the-goat-i-know-it-was-the-potters-son",
+      "community": "r/VillageLife",
+      "user": "@village_elder",
+      "role": "",
+      "group": "common",
+      "title": "Who moved the goat? I know it was the potter's son. Don't all lie to me at once.",
+      "body": "The goat was tied to the well post at dusk and was on the far side of the Matsya road by morning. There is one boy in the village who has tried to sell a goat before, and he has a smile like a stolen loaf. I am not accusing. I am observing that the goat has opinions about the road and the boy has a cart. Speak.",
+      "score": 58,
+      "rank": 7,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@potter_son",
+          "body": "I did not move the goat. I moved a pot. It was heavier.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "The goat walked. I saw it pass my door at the time the potter's son was making the cart noise. That is the only evidence I have and I am sorry for it.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "Goats do not need a boy. They need a reason to stop eating the thatch, and the thatch on the potter's roof is sweeter than the grass.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "It was not the potter's son. It was the potter. He wants the goat on his side of the road because the goat is cheaper than the road fee.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Potter, do not blame the potter, the goat and the fee are two separate cases. Bring the goat back and we will talk about the fee later.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_child",
+          "body": "I found the goat in the river reeds with a rope round its neck. It was not tied by a potter. It was tied by someone who cannot knot.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-008",
+      "slug": "rate-my-cart-it-is-a-shrine-with-wheels-and-the-wheels-are-my-problem",
+      "community": "r/WeirdAryavarta",
+      "user": "@cart_repairer",
+      "role": "",
+      "group": "common",
+      "title": "Rate my cart. It is a shrine on wheels and the wheels are my problem.",
+      "body": "A customer asked me to build a cart that carries grain on the bottom and a small shrine to the river goddess on top. I did it. The shrine is brass and the grain is wet. Every bump, the goddess bounces and the grain goes down the back. The customer says it is 'a blessing with ballast'. I have photographed it for you in the only way I can, which is by describing it at length.",
+      "score": 143,
+      "rank": 8,
+      "time": "Today · late morning",
+      "thread": [
+        {
+          "user": "@bullock_driver",
+          "body": "A goddess on a cart is bad luck. A goddess on a cart with wet grain is a lawsuit with incense.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "The axle is the real problem. Brass on top does not help the axle, and the axle is not a shrine. Re-hang the box before it sinks into the mud.",
+          "replies": []
+        },
+        {
+          "user": "@cart_guard",
+          "body": "Ten out of ten for the nerve. Zero out of ten for the sense. Four stars if the goddess gets off and walks.",
+          "replies": []
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "Put the grain in clay pots instead. The pots hold the damp and the goddess can stay dry on the wooden shelf above. Everybody wins except the carters.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "The pots break on the Taxila road. I know because I repaired the last cart that tried it. Keep the grain in sacks and the goddess in the temple.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "Honestly I would ride in it. A cart that prays while it rolls is better company than most men I have ridden with.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "Wet grain on a shrine is how you get mould on the goddess. Ask the priest before you ask the axle.",
+          "replies": []
+        },
+        {
+          "user": "@middleman_69",
+          "body": "10/10 would watch it fall off a bridge. The goddess will forgive you. The customer will not.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-009",
+      "slug": "which-river-king-had-the-worst-haircut-ranked-by-people-who-have-seen-the-statues",
+      "community": "r/WeirdAryavarta",
+      "user": "@curious_kshatriya",
+      "role": "",
+      "group": "royalty",
+      "title": "Which river king had the worst haircut? Ranked by people who have seen the statues. Go.",
+      "body": "I have seen three statues in Hastinapura and one in Mithila. The Mithila one is clearly a man who was told to stand still for six hours. I rank them: first place to the one with the braid that goes round the head twice; second to the one who has a bald patch in the shape of a leaf; third to the Matsya statue, which has no head at all. Argue with me.",
+      "score": 221,
+      "rank": 9,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@potter_from_matsya",
+          "body": "The Matsya statue has no head because we ran out of clay the week the head was due. Do not blame the statue for a shortage of clay.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The Mithila statue is not a joke. The braid is a sign of learning, and you would know that if you had read the inscription under the foot.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "Stone does not care about hair. The leaf-shaped bald patch was a mistake in the chisel, not a choice by the king. Stop giving the stone opinions.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Third place to the headless one is wrong. A king without a head cannot be judged on hair, so he is disqualified, not ranked.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "You have not defined 'worst'. Worst for the statue, worst for the sculptor, or worst for the king who has to walk past it every morning?",
+          "replies": [
+            {
+              "user": "@curious_kshatriya",
+              "body": "Worst for the king, obviously. The statue is the one suffering in public.",
+              "replies": []
+            },
+            {
+              "user": "@stone_mason",
+              "body": "The statue is also suffering in private. Nobody listens to the statue.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dancer",
+          "body": "The braid one is my favourite. It looks like a rope that has decided to be a crown, which is more than I can say for the council.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The Hastinapura one is the worst and nobody is ranking it because it is ours. Admit it. The nose alone is a criminal offence.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "I stood in front of that nose for a whole festival and it did not blink once. I will say that much for the sculptor.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The horse has looked at all four statues and given the worst haircut a loud snort. I am recording the snort as a vote.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-010",
+      "slug": "best-and-worst-bridges-in-aryavarta-my-village-has-the-worst-and-it-is-not-close",
+      "community": "r/VillageLife",
+      "user": "@river_farmer",
+      "role": "",
+      "group": "women",
+      "title": "Best and worst bridges in Aryavarta. My village bridge is the worst and it is not close.",
+      "body": "I cross the bridge on the Yamuna banks every market day with two baskets of eggs and a grudge. Three planks are missing, the rope is a different colour from the rest, and the middle is held up by a pile of stones someone put there in a hurry. I want to rank the bridges. Tell me the one you cross that is worse than mine, so I can stop feeling sorry for myself.",
+      "score": 109,
+      "rank": 10,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@ferry_customer",
+          "body": "The Yamuna bridge is worse than your village bridge, because at least yours has rope. The ferry crossing has nothing but a boatman who prays.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "The ghat steps are the worst bridge in Aryavarta. You slip, the washing goes in, and the washing is what pays for the steps.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Your stones are the reason the bridge is still standing. I would not move them, I would bless them and leave them alone.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "The cattle path over the Vrindavana creek is a bridge only in the sense that cows walk on it. They do not care about planks. Nobody asked the cows.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The council has a budget line for the bridge. It was voted last year and then the line was moved to a bell. Ask the stable why the bridge is still broken.",
+          "replies": []
+        },
+        {
+          "user": "@river_farmer",
+          "body": "The bell is not a bridge, clerk. Stop mixing up your ringing and your stones.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Put the bridges on a map with the names of the people who fell off them. The map would be honest for once, and the council would hate it.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-011",
+      "slug": "ama-i-am-a-barber-i-know-every-secret-in-the-matsya-market-and-i-will-not-tell-you-any",
+      "community": "r/AMA",
+      "user": "@matsya_barber",
+      "role": "",
+      "group": "trade",
+      "title": "AMA: I shave the men at the Matsya market. I know every secret. I will tell you none. Go.",
+      "body": "I have a chair, a razor I sharpen on Tuesdays, and a shop that is the first place every man goes after a bad night. Ask me about the council, the guard wages, the onion argument, or who owes the innkeeper money. I will answer everything except the one question about who my own wife is talking to. Ask carefully.",
+      "score": 176,
+      "rank": 11,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@small_lender",
+          "body": "How many men owe you a shave and how many owe you money? Because I know one of those lists is longer.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Do you tell the council what the men say while you shave them, or do you keep it for the next shave? Be honest, barber.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Did any man in your chair say a rude thing about onions? I want the names, and I want them in the minute.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "You cut my hair the day the bell rang twice. Do not pretend you did not hear the rumour about the horse. Everyone in the market is talking about it.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "Barbers hear everything and say nothing, which is exactly why no one trusts a barber. Tell us one thing that is not a secret, just to prove you have a mouth.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "The one thing I can say is that the guards come in smelling of oil on the third day after payment. Make of that what the council likes.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "That is not a secret, that is a smell. Try harder before you pretend to be a barber of truth.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "My husband's last shave cost him a tooth and a bad joke. Do you give refunds on the joke?",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-012",
+      "slug": "if-the-body-is-borrowed-who-is-the-one-who-borrows-it",
+      "community": "r/Dharma",
+      "user": "@seeker_of_truth",
+      "role": "",
+      "group": "scholars",
+      "title": "If the body is borrowed, who is the one who borrows it? Argue, do not quote.",
+      "body": "I have sat with the teachers in Mithila for three seasons. They say the self is not the body, not the breath, not the thinking. Then what is left? A borrower with no house. I think the answer is that the question makes the borrower up. Shout at me if you like, but do not tell me to go and meditate about it.",
+      "score": 164,
+      "rank": 12,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@gargi_discusses",
+          "body": "A borrower with no house is a guest who never leaves. You have described a ghost, Seeker, and then complained that the ghost is hard to find.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "Your argument is circular. You assume a borrower to explain the borrowing, then ask who the borrower is. Pick one, and stick to it.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The body is a lamp and the self is the light. A lamp can be moved from room to room, but the light is not a thing you pick up. You are both right and both annoying.",
+          "replies": [
+            {
+              "user": "@seeker_of_truth",
+              "body": "Poetry is not an argument, poet. If the light is not a thing, then it is nothing, and you have just agreed with me.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@vedic_student",
+          "body": "You speak as though the mind were a separate guest in the body. Try asking the mind to be quiet for one breath and see who objects.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Here is the uncomfortable point. If the borrower cannot be found in any part of the body, it is either outside the body or it does not exist. Which of those do you want to defend, because you cannot defend both.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "The question is older than the teachers. The teachers only stopped answering it so that the students would keep coming back to the fire.",
+          "replies": [
+            {
+              "user": "@gargi_discusses",
+              "body": "Every teacher stops answering somewhere. The good ones stop with an argument, not with a silence.",
+              "replies": []
+            },
+            {
+              "user": "@dharma_debater",
+              "body": "Silence is the cheapest answer in Mithila and the most expensive lesson.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herbalist",
+          "body": "I have seen a man who lost his legs and kept his opinions. Whatever the borrower is, it stayed in the head. So maybe the head is only the house's front room.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Sorry, but I am only thinking about the wheel. If the borrower would fix the wheel I might believe in him.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "Herbalist, that is the best thing said here. And cart repairer, your wheel is the first honest argument in this thread.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-013",
+      "slug": "how-far-is-the-moon-from-the-matsya-well-and-why-does-the-well-disagree",
+      "community": "r/WeirdAryavarta",
+      "user": "@narada_muni",
+      "role": "",
+      "group": "scholars",
+      "title": "How far is the moon from the Matsya well? The well says one thing, the moon says another.",
+      "body": "I dropped a stone into the old Matsya well at full moon and counted the breaths until the splash. Then I drew a line from the well's mouth to the moon and measured the angle with a reed. The two numbers do not match the stargazers in Mithila. I am not saying they are wrong. I am saying the moon has been rude about it.",
+      "score": 149,
+      "rank": 13,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@village_teacher",
+          "body": "A breath is not a measure. Count the breaths of a man who is running and you get a different distance than the man who is sitting, and the moon does not care either way.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The Mithila tables use the length of a shadow at noon on the solstice. Your reed and your breath are not the same instrument, and the difference is not the moon's fault.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "Stone drops at the same speed whether the well is deep or shallow, as long as you drop the same stone. Your well is simply not deep enough for a good argument.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "I weigh things for a living and I can tell you that a stone in a well is much heavier than a stone in the sky. The moon weighs nothing against my scale, so do not ask me.",
+          "replies": [
+            {
+              "user": "@narada_muni",
+              "body": "The moon weighs nothing against any scale in Aryavarta, market watch. That is why it is so popular with lovers and so unpopular with clerks.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "I have seen cows stand under the moon for an hour and not one of them has complained about the distance. Maybe measuring it is the problem.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "The moon is not a fact to be measured, it is a teacher to be consulted. You are treating it like a debtor.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The moon sets the tide, which sets the water, which sets my fare. So the moon has already measured me, and it was not gentle about it.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Narada, if your numbers disagree with the Mithila tables, the question is which table is wrong, not which moon. Publish the reed and the breath, and let others check the arithmetic.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-014",
+      "slug": "a-fever-came-to-the-village-the-healer-says-water-and-the-midwife-says-boil-the-water-first",
+      "community": "r/VillageLife",
+      "user": "@midwife_matsya",
+      "role": "",
+      "group": "women",
+      "title": "A fever came to the village. The healer says cold water, I say boil it first. Who is right?",
+      "body": "Three children in the south lane have burned for four days. The healer gave them cold river water and a bitter root. I boiled the water for the one child I was called to, and she sleeps now. The healer says boiling makes the water sick. I say the river is sick and the boiling is the only medicine I trust. Explain to me, plainly, how a pot can make water worse.",
+      "score": 212,
+      "rank": 14,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@village_healer",
+          "body": "Boiling takes the cool out of the water and the cool is part of the cure. I have seen fever broken with cold cloth and river water for thirty years.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "The root is for the liver, not for fever. Whoever gave the bitter root to children should be asked what they were thinking, and the answer is not 'the river'.",
+          "replies": []
+        },
+        {
+          "user": "@dye_maker",
+          "body": "My dye vats boil and the water comes out grey. If you can cook the sickness out of a bowl, you can cook the colour out of a shirt. I am not convinced either way.",
+          "replies": []
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "Your cool water did not stop the burning in the south lane, healer. Three days of cold cloth and the children are still burning.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "Three days is a short time for a fever that came in with the flood. You want a boiled cure so the blame has a pot in it.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "Stop shouting about pots and count the children. Which of you has been to the south lane and touched the foreheads?",
+          "replies": [
+            {
+              "user": "@village_healer",
+              "body": "I have touched more foreheads than you have counted.",
+              "replies": []
+            },
+            {
+              "user": "@midwife_matsya",
+              "body": "Then you have also been in every house with the same river water, and you did not think to boil it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_son",
+          "body": "Our well was dug above the flood line and nobody in the south lane has drunk from it. Is that the difference, or is the well just lucky?",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "My goats drink from the river and nothing happens to them. Maybe the children are not goats, but I am not the expert.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "The washers boil the lye water every morning and nobody has got the fever from the lye. Make of that what you want.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Write the names of the three children and the water source of each, and send the list to the Matsya council. The fever is a question for the list, not for the arguments.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-015",
+      "slug": "the-new-well-lifting-wheel-works-on-paper-and-fails-at-the-lip-of-the-well",
+      "community": "r/VillageLife",
+      "user": "@cart_repairer",
+      "role": "",
+      "group": "common",
+      "title": "The new well-lifting wheel works on paper. At the lip of the well it falls apart.",
+      "body": "The council paid for a wheel and rope system that is supposed to lift twice the water with half the oxen. I helped fit it at the Kurujangala well. The rope slips at the lip, the wheel grinds the axle, and the oxen walk in a circle that the drawing did not show. I have made four pieces of paper that explain why. None of them lift water.",
+      "score": 118,
+      "rank": 15,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@wood_carver",
+          "body": "Your axle is oak and oak swells in the wet. Use ash or put a copper bush in the hole, and stop blaming the rope for the wood.",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "A copper bush costs a month of wages. The council will say no, and the wood will be swollen again by the next monsoon.",
+          "replies": []
+        },
+        {
+          "user": "@smith_apprentice",
+          "body": "The rope slips because the groove is too wide. Cut a narrower one and it will grip like a leech on a calf.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "The lip of the well is wrong too. If the wheel sits on loose stone, every turn will drag the stones down the shaft. Fix the stone before you blame the wood.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "Two oxen walking in a circle is just the oxen being bored. Give them a shorter track and they will lift the bucket without a sermon.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "Your drawing is a better liar than the boatmen at the ferry. I have seen the same drawing on the river and it sank on the first trip.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "I did not ask for mockery, boatman. I asked for a groove that holds. If the wood and the stone will not agree, then the council must pay for the bush.",
+          "replies": [
+            {
+              "user": "@wood_carver",
+              "body": "Pay for the bush, then. The groove is a day's work, the bush is a season's, and only one of them is a waste.",
+              "replies": []
+            },
+            {
+              "user": "@river_boatman",
+              "body": "I will say nothing more except that the bush will also swell, cart repairer.",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day007-016",
+      "slug": "should-the-small-kingdoms-pay-the-same-tariff-as-the-large-ones-said-one-minister-in-a-bad-mood",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "",
+      "group": "royalty",
+      "title": "Should the small kingdoms pay the same tariff as the large ones? A minister in a bad mood says yes.",
+      "body": "The border tariffs were set by the large kingdoms and the small ones were told it was fair. Now the caravans cross three borders for one load, and each border takes its cut. I propose a graded rate by the size of the realm. The large realms will grumble, and the small ones will call it charity. Both reactions will prove the proposal is sound.",
+      "score": 201,
+      "rank": 16,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@taxila_merchant",
+          "body": "A graded tariff is just a fancy word for telling the small kingdoms to be grateful. Taxila does not need charity, it needs the same roads the big realms get.",
+          "replies": []
+        },
+        {
+          "user": "@traveller_from_kashi",
+          "body": "Kashi pays the same as Hastinapura on the river road and gets a fraction of the repairs. The grading would simply move the money from our pockets to theirs.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "I have listened to this argument in three councils. A small realm pays less and the large realm pays more, and the difference is the price of being large. Be honest about that and stop calling it a grace.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Whatever the rate, the clerk at the border will collect it, and the clerk will keep the difference. Grade the clerks first, minister.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "Sea trade does not pass the border gates at all, so none of your grades apply to us. Stop taxing the river and start taxing the ships, and the council will get a surprise.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "The large realms built the roads, and the small realms want to ride on them for free. The minister is proposing theft with a ceremonial hat.",
+          "replies": []
+        },
+        {
+          "user": "@lowborn_archer",
+          "body": "If we raise the big realm's tariff, the big realm raises the price of its grain, and the poor pay in both places. Charity is always a fork with two prongs.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Traveller, Taxila, the proposal has to be written before anyone can call it theft. Argue with the page, not with my temper.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Minister, what is the current cost per load on each border? Without those numbers we are arguing about a sack we have not opened.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-017",
+      "slug": "the-temple-charges-for-the-yajna-rite-and-the-pilgrim-wants-the-receipt",
+      "community": "r/Dharma",
+      "user": "@pilgrim",
+      "role": "",
+      "group": "common",
+      "title": "The temple charges for the yajna and gives no receipt. I want to know what I paid for.",
+      "body": "I walked nine days to the Kashi temple and paid for a fire rite. The priest took the fee, the fire was smoky, and the verse was said so quickly I could not follow. Nobody wrote a receipt. If the gods are generous, they do not need my coins. If the temple is generous, it should not mind writing my name on a slip.",
+      "score": 172,
+      "rank": 17,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@vedic_student",
+          "body": "The rite is not sold, it is offered. The fee is for the firewood and the milk, not for the verse. Read the rite if you want to understand it.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "Pilgrims always ask for receipts and never ask whether the fire was lit properly. The smoke is the proof of the offering, pilgrim, and you were standing in it.",
+          "replies": []
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "A hermit does not take a fee. He eats what is given and writes nothing. Your complaint is about the city's temples, not the gods.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "Everything in the temple has a price, including the milk. I have sold milk to priests and I know what they pay. Your receipt would be a lie in both directions.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "Receipts are a merchant's habit. You want the gods to be an account book. The rite cannot be audited, and that is its point.",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "Then the rite should not cost anything, and the firewood should come from the priests' own store. Otherwise I am paying a debt I did not borrow.",
+          "replies": []
+        },
+        {
+          "user": "@traveller_from_kashi",
+          "body": "The priests of Kashi take a fee for the firewood in writing, and they hand out the slip at the gate. You were not at the gate, pilgrim, you were at the fire.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Your question is fair, but your tone is the reason the priest rushed the verse. Ask a plain question and you will get a plain answer.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-018",
+      "slug": "the-sea-traders-from-the-west-have-a-measure-for-everything-except-our-grain",
+      "community": "r/TradeRoutes",
+      "user": "@dwaraka_shipping",
+      "role": "",
+      "group": "trade",
+      "title": "The western sea traders use a measure that is not ours. Our grain is paying for their arithmetic.",
+      "body": "A ship from the western ports came into Dwaraka last month with a measure for dry goods that is neither ours nor the Kashi standard. The buyers used it for three weeks before anyone noticed the difference. Every sack of grain we sold lost a little in the conversion. I want a common standard written in the market book, and I want the western merchants to sign it, or stop unloading here.",
+      "score": 146,
+      "rank": 18,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@salt_trader",
+          "body": "Salt does not care which measure you use, Dwaraka, but the buyers do. Write the conversion next to every price and let the buyers do their own sums.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "I lost six sacks to that measure and I am still angry about it. A common standard is the only fair answer, and the sea people can sign it at their own table.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "Western traders will not sign anything they did not write. They will bring their own clerk, their own scale and their own ideas about what our grain is worth.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "A measure that is not ours is not wrong. It is just untested in our market. The scale keeper will test it, and then we can argue about the difference.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "I will test the western measure with my own hands, not with a clerk's promise, and I will publish the figures in the market book beside ours.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "Tulsi, your test is the only thing I trust in this market. Please do it before the next ship docks, not after.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "Let the sea people keep their measure. If they want our grain, they can learn our arithmetic, and if they cannot count, they can go back where they came from.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "The ships stop at the river mouth whether we like them or not. Standing at the table with a bad temper will not make the grain heavier.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-019",
+      "slug": "the-old-star-keepers-say-the-comet-is-coming-back-and-the-market-has-already-raised-the-price-of-oil",
+      "community": "r/WeirdAryavarta",
+      "user": "@market_watch",
+      "role": "",
+      "group": "common",
+      "title": "The star-keepers say the comet is coming back and the oil price has already gone up. Who is betting?",
+      "body": "A star-keeper at the Hastinapura observatory announced that the long-tailed star will return in the next dry season. Before he finished speaking, the oil press raised its price by a measure. Either the oil men know something about comets, or the star-keeper has a cousin in the press. I am not saying which. I am saying the price moved first.",
+      "score": 233,
+      "rank": 19,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@oil_press_house",
+          "body": "Oil is priced by the harvest, not by the sky. The price rose because the seed was short, and the star-keeper is a convenient excuse for a bad year.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The comet tables are kept in Mithila and checked every season. Your oil price has no table, market watch, so it cannot be used to prove the star-keeper wrong.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I have seen the long-tailed star twice. It does not bring oil or famine. It brings people to the temple gate with bad questions, which is worse.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "We cannot price oil by a star. Write the harvest figure beside the oil price and show the council which one moved first.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "I teach the children to measure the star's path with a string. The answer is always the same: the star comes back when the tables say it will, and the price comes back when someone stops hoarding.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "Hoarding is the story, comets are the excuse. Put a half measure of oil in every house before the dry season and the comet will be the least of our worries.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "Dice skeptic, your half measure is exactly the argument I was trying to avoid. You have turned a comet into a hoard, and I will not write that in the book.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "Write it however you like. The oil is still short, and the star is still coming. Neither of those is my fault.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-020",
+      "slug": "the-court-physician-has-moved-the-royal-diet-to-cold-water-and-the-cook-has-declared-war",
+      "community": "r/KuruPolitics",
+      "user": "@temple_cook",
+      "role": "",
+      "group": "women",
+      "title": "The court physician has moved the royal diet to cold water and the cook has declared war.",
+      "body": "The physician says the king's digestion is poor because the kitchen uses too much ghee and too many hot spices. He has ordered cold water, barley and a fasting day each week. The cook, who has fed the palace for twenty years, says the physician has never eaten a meal in his life, only prescribed them. The king has said nothing. Silence is being interpreted in three different ways.",
+      "score": 259,
+      "rank": 20,
+      "time": "Today · late evening",
+      "thread": [
+        {
+          "user": "@herbalist",
+          "body": "The physician is half right. Too much ghee does sit badly in the stomach. But a fasting day for a king who must sit through council is cruelty with a receipt.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The cook's kitchen fed my watch for a year and nobody in the palace ever got sick from it. I will eat the barley if the king does, and not one grain before.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Silence from the throne is not a prescription. The physician and the cook must bring a written diet to the council, and the king will read it when he is ready.",
+          "replies": []
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "Cold water on a fevered body is the same mistake we argued about in the south lane. The physician should look at the body before he pours anything over it.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "Barley is a good food and a poor master. Half a week of it and the king will turn on the physician with a sword, which might be the only cure he needs.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "A king who eats only what is ordered has forgotten what hunger is for. Ask him what he would like before you decide what he is allowed to want.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "Draupadi, I have not cooked for thirty years in order to hear the king's taste from a woman at a market stall. Keep your sermon for the market.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "Cook, I sold onions to the palace kitchen before you were a cook. Do not call my sermon a stall.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "I weighed the barley and the ghee for the palace last month. The physician asked for a figure and I gave him two. He did not like either of them.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-021",
+      "slug": "a-star-that-moves-in-a-circle-the-mathematicians-say-it-is-a-wheel-the-cart-men-say-it-is-a-wheel-with-a-complaint",
+      "community": "r/WeirdAryavarta",
+      "user": "@copper_worker",
+      "role": "",
+      "group": "common",
+      "title": "A star that moves in a circle. The mathematicians say it is a wheel. The cart men say it is a wheel with a complaint.",
+      "body": "I have watched the same star circle the northern pole for six nights with a bronze bowl of water for a level. The mathematicians say it is a wheel drawn by the sky. The cart men say it is a wheel that has lost a spoke. I am a coppersmith. I say I cannot tell the difference, and nobody is paying me to try.",
+      "score": 127,
+      "rank": 21,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@cart_repairer",
+          "body": "A wheel with a lost spoke wobbles. The star does not wobble. So it is not my wheel, it is somebody else's.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The circle is a count of the years. The star returns to the same point after many turns of the seasons, and the mathematicians have drawn the count into a table.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Count the nights with a string and a stone, and you will see the circle in your own yard. Children learn it faster than the tables.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "A wheel in the sky suggests the sky is a machine, and a machine suggests a maker. Are the mathematicians willing to say who the maker is?",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The mathematicians have a number for the circle. The coppersmith has a bowl. Which of those two can be checked by a third person? Only one of them, and I am not sure it is the number.",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "Skeptic, you are right, and that is why I put the bowl on the table where the next man can see it. The bowl does not lie.",
+          "replies": []
+        },
+        {
+          "user": "@river_farmer",
+          "body": "Put the bowl in the river and you will see what the sky does to water. Maybe the bowl is the wheel, and the star is the one who is confused.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-022",
+      "slug": "a-stone-and-a-leaf-fall-differently-the-gurukul-teacher-says-that-is-the-whole-lesson",
+      "community": "r/WeirdAryavarta",
+      "user": "@dharma_student",
+      "role": "",
+      "group": "scholars",
+      "title": "A stone and a leaf fall differently. The gurukul teacher says that is the whole lesson. I say it is only half.",
+      "body": "I dropped a stone and a dry leaf from the roof of the lecture hall this morning. The stone hit first. The teacher said the stone is heavier and wants the ground more. I said the leaf catches the air and the stone does not. In the empty hall, with the windows shut, the leaf fell almost as fast. So is weight the cause, or is the air? I want a demonstration that does not require a roof.",
+      "score": 188,
+      "rank": 22,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@gurukul_teacher",
+          "body": "Your roof is the wrong height. Drop both from the same place and watch them land together in a vessel of still water, then argue.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The leaf fell slowly in the open because of the air. In a shut hall it dropped fast because the air was still. You have shown the air, not the weight.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "You are a clever boy with a wrong idea. The stone wants the earth because it is earth. The leaf is half air and so it lingers. That is a teaching, not a measurement.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Everything wants to return to where it came from. The leaf is homesick, the stone is at home. I think the sky has the last word on who is bored.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Dharma student, your test in the shut hall proves nothing unless you repeat it. Did you drop them twice? One fall is a rumour.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "I dropped them four times. The stone won every time, but the leaf came close on the last two. Nobody else in the school believed me, so I am asking you.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Put two stones of different weight together and see whether the heavier lands first. If they land together in the empty hall, the air is the lesson, and the weight is only a habit.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Write the drop heights and the times beside each attempt. A teacher will believe a number before she believes a boy with a leaf in his hand.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-023",
+      "slug": "the-old-woman-reads-ash-and-says-the-well-is-cursed-she-wants-a-fee-and-a-witness",
+      "community": "r/WeirdAryavarta",
+      "user": "@herbalist",
+      "role": "",
+      "group": "common",
+      "title": "The old woman who reads the ash says the Matsya well is cursed. She wants a fee and a witness. I want the evidence.",
+      "body": "Last night the ash-reader set out a bowl of ash, sprinkled water on it, and announced that the well has a sickness in its mouth. She charged a copper for the reading and two for the witness. The well has been used for forty years. The only thing wrong with it this week is the price of the ash. I am writing this to get the thing said plainly: what would count as evidence for a curse?",
+      "score": 174,
+      "rank": 23,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@midwife_matsya",
+          "body": "The well is the one place in the village where the fever did not start. So the curse has to be checked by a boil, not by a bowl of ash, herbalist.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "There is no curse in the well. There is a dead rat in the well, I pulled it out myself last spring. The ash-reader only knows the rats that she is paid to find.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "My cousin paid the ash-reader to find the curse in his cow, and the cow died anyway. So the ash is not the cure, the cow was the evidence.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Name the test in advance. If the ash-reader says cursed, what would prove her wrong? If the answer is nothing, she is not reading ash, she is selling a verdict.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The ash-reader came to my crossing and told me the river was angry. I asked her to name the boatman who angered it. She took a fee and left before she answered.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "A curse is a story with a fee attached. You can tell the story to a child for free. Once you ask for two coppers and a witness, it becomes a debt.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "The ash has a place in the rites, that is true. But the reader should not sell it as the well's illness, and the village should not buy it as the well's cure.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "Herbalist, your test is the right one. Ask for a dry run: the ash-reader tells us what she sees, and we drop a stone in the well at dawn and check. If she is wrong, she pays the copper back.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-024",
+      "slug": "the-gurukul-raised-its-fee-and-the-teacher-says-the-students-are-lazy-the-students-say-the-fee-is-the-lesson",
+      "community": "r/Dharma",
+      "user": "@gurukul_teacher",
+      "role": "",
+      "group": "scholars",
+      "title": "The gurukul raised its fee. The students say the fee is the lesson, and they are right to be angry.",
+      "body": "The fee for the second year rose by a third. The council says the teaching hall needs a new roof and the teachers need grain. The students say they are being taught to pay before they learn to think. Some of them have stopped coming to the morning recitation. I have not decided whether to be angry at them or at the council, and I am afraid the answer is both.",
+      "score": 221,
+      "rank": 24,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@vedic_student",
+          "body": "A fee is a fee. If the roof is leaking then the roof must be mended. Stop pretending the students are the only ones who suffer from the rain.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "You are teaching the students to measure the roof and not the stars. A boy who counts his coins before he counts the verses will end as a clerk with a sad poem.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "We are not clerks. We are the students who will argue with the council when we are older, and the council knows it. That is why the fee went up in the second year and not the first.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "Students who argue with the council end up at the gate with me. Believe me, a fee is cheaper than the watch.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The gurukul teacher should publish the figures for the roof and the grain, line by line, so the students can see what the fee buys. Secrecy is the surest way to get shouted at.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "Janaka, the figures are in the council book and the students never read it. Who will read my ledger if the students will not even come to recitation?",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A teacher who blames the students for not coming has forgotten that the teacher is the reason they came in the first place. Start there.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Hold a morning session on the roof and the grain, with the figures on a wall, and invite the students to argue. Anger is easier to carry when someone lets you see the bill.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-025",
+      "slug": "the-village-school-has-one-room-and-six-students-who-are-sure-they-run-the-place",
+      "community": "r/VillageLife",
+      "user": "@village_teacher",
+      "role": "",
+      "group": "scholars",
+      "title": "The village school has one room and six students who are sure they run the place. Help me make them quiet.",
+      "body": "I teach the children of the Matsya lane in one room with a wall that leaks. The older ones have decided they know more than I do, and the youngest one has started a rumour that the goat is in charge of the register. The fisher child tells me the river teaches better. The potter's son says the market teaches faster. I say the room teaches patience, and that is the one lesson nobody wants to hear.",
+      "score": 142,
+      "rank": 25,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@fisher_child",
+          "body": "The river does teach better. It teaches you when to stop talking, because it will drown you if you do not.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "The market teaches faster because it pays. You can learn to count coins in a day and nobody gives you a register for it.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Let them keep the register, teacher. The goat cannot write, and the boys who write the rumours will become the scribes who write the council minute.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "You want them quiet? Give them a task that is harder than shouting. Make them carry the wood for the wall, and they will stop being in charge by lunchtime.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Young guard, that is a bully's answer and I will not use it. Quiet is earned by a lesson they want to finish, not by a wooden stick across the table.",
+          "replies": []
+        },
+        {
+          "user": "@archer_student",
+          "body": "Give the older ones a target at the end of the lane. If they can hit the post with a stone, they can answer a question about the stone.",
+          "replies": []
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "The youngest is not lying about the goat. The goat has been sleeping in the classroom every afternoon since the wall fell. Talk to the goat's owner first.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day007-026",
+      "slug": "ama-im-a-guard-apprentice-ask-me-why-nobody-takes-me-seriously-and-i-will-be-rude-back",
+      "community": "r/AMA",
+      "user": "@young_guard",
+      "role": "",
+      "group": "common",
+      "title": "AMA: I am a guard apprentice. Nobody takes me seriously. Ask me anything and I will be rude back.",
+      "body": "I stand at the outer gate on the night watch and carry the sergeant's lantern when he is too tired to hold it himself. I have been told to be quiet, to be patient, and to wait my turn for the wages that I earned on the same nights as the senior men. Ask me about the watch, the lantern, the wages, the council, the girls who pass the gate, or the bell. I will answer. I might insult you. That is part of the answer.",
+      "score": 231,
+      "rank": 26,
+      "time": "Today · late night",
+      "thread": [
+        {
+          "user": "@hastinapura_guard",
+          "body": "Did you really carry the lantern alone on the night of the storm? The sergeant tells a different story at the mess and I want to know who is lying.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "Is it true the bell rang at the gate on the night the lantern went out? I heard the horse went looking for it.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "A boy with a lantern is still a boy with a lantern. What makes you think the council will take you seriously before your beard grows?",
+          "replies": []
+        },
+        {
+          "user": "@lowborn_archer",
+          "body": "Ignore him, young guard. The beard will not help you if the sergeant gets to write your name in the wrong column, so ask the clerk for your own copy of the watch.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Your name is in the watch book, apprentice, though it was written in pencil and a clerk smudged it. Come to the office and I will show you the page.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Tell us one thing the guards never say aloud. We are all tired of the same speeches about duty, and a lantern is a more honest subject.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "Do you carry the lantern for the girls at the ghat as well? I have heard talk about the lamp at the ferry landing and I want the facts before the ferry keeper hears them first.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "River boatman, the lantern is for the gate, not the ghat. Next question, and try a better one than the one about the lamp.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
