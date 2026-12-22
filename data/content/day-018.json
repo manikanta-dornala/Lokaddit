@@ -1,0 +1,454 @@
+{
+  "id": "day-018",
+  "date": "Day 018",
+  "description": "A few familiar names enter the public conversation, while the rest of Aryavarta carries on arguing about work, fairness and daily life.",
+  "headlines": [
+    {
+      "section": "Court & counsel",
+      "title": "Vidura's question about the cost of silence reaches the royal household"
+    },
+    {
+      "section": "Public life",
+      "title": "Krishna answers a question about promises, power and responsibility"
+    },
+    {
+      "section": "Arms & training",
+      "title": "Arjuna's practice ground becomes a debate about access"
+    },
+    {
+      "section": "The Kuru court",
+      "title": "Duryodhana challenges the habit of calling every disagreement disloyalty"
+    },
+    {
+      "section": "Women of Aryavarta",
+      "title": "Draupadi refuses to let a public petition become a family rumour"
+    },
+    {
+      "section": "Village life",
+      "title": "A well-repair account arrives, and both hamlets dispute the arithmetic"
+    },
+    {
+      "section": "Odd corners",
+      "title": "A peacock has apparently learned the palace gate schedule"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day018-001",
+      "slug": "vidura-asks-who-pays-when-counsellors-keep-silent",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "Royal administrator · Hastinapura",
+      "group": "royalty",
+      "title": "A counsellor who sees a bad decision and says nothing has still taken part in it.",
+      "body": "A king is not served by agreement alone. If a proposal will burden the villages, empty the storehouses or set one branch of a family against another, the person who knows this should speak before the order is sealed. Silence may preserve a place at court. It does not preserve the kingdom.",
+      "score": 842,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@suyodhana_kuru",
+          "body": "This sounds noble until every adviser treats his own preference as the kingdom's welfare. A ruler cannot govern by collecting objections forever.",
+          "replies": [
+            {
+              "user": "@vidura_speaks",
+              "body": "An objection should be answered, not worshipped. But a ruler who forbids the question has already chosen ignorance.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@court_observer",
+          "body": "The prince's reply will be copied more widely than the original post. I suspect that was not accidental.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "When a levy is announced, the village hears the order. It rarely hears whether anyone at court argued against it.",
+          "replies": [
+            {
+              "user": "@tax_collector",
+              "body": "The clerk who reads the order did not write it. Still, I agree that the reasoning should travel with the demand.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "What if the counsellor speaks plainly and the king ignores him? Is the counsellor then free of responsibility?",
+          "replies": [
+            {
+              "user": "@gargi_discusses",
+              "body": "Free of all responsibility? No. But the distinction between warning, refusing and enabling matters. Do not collapse them into one convenient answer.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A palace has many doors. The difficult one is the door through which unwelcome truth must enter.",
+          "replies": []
+        },
+        {
+          "user": "@suyodhana_kuru",
+          "body": "And a kingdom has many people who call themselves truth-tellers after losing an argument. Let the record show who proposed what, and let the result be judged.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "A public record of proposals and objections would require more scribes. I am available, though I would like the wages stated first.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day018-002",
+      "slug": "krishna-on-promises-that-cost-someone-else",
+      "community": "r/Dharma",
+      "user": "@vasudeva_krishna",
+      "role": "Yadava prince · Dwaraka",
+      "group": "royalty",
+      "title": "A question from a traveller: is keeping a promise always the right thing?",
+      "body": "A traveller asked whether a promise must be kept even after the circumstances that gave it meaning have changed. I asked who bears the cost of keeping it. He said, 'Usually someone who did not make it.' That is a better beginning for the discussion than a quick answer.",
+      "score": 1107,
+      "rank": 2,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@dharma_student",
+          "body": "A promise is not a market bargain to be revised whenever it becomes inconvenient.",
+          "replies": [
+            {
+              "user": "@vasudeva_krishna",
+              "body": "Nor is it a stone dropped on another person's foot. The person who bears the cost deserves a voice.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "We should distinguish a promise made freely from one extracted under fear, and a promise whose fulfilment harms an innocent third party.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I have carried promises across three kingdoms. They grow heavier in the messenger's bag, though the messenger made none of them.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "A guest once promised to pay after harvest. His harvest failed. I kept the promise he made to return, but I still had to feed my household.",
+          "replies": [
+            {
+              "user": "@small_lender",
+              "body": "This is why a promise needs a plan, not merely a witness. Your household should not become the hidden lender.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@suyodhana_kuru",
+          "body": "Convenient words. A ruler who changes a promise whenever someone complains will soon have no allies.",
+          "replies": [
+            {
+              "user": "@vasudeva_krishna",
+              "body": "A ruler who never listens will have allies who are afraid to speak. That is not the same as trust.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The question is not answered. Who decides when circumstances have changed enough?",
+          "replies": [
+            {
+              "user": "@gargi_discusses",
+              "body": "Those affected must be heard, and the reasons must be examined. There may be no painless decision; that does not excuse a careless one.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@young_poet",
+          "body": "I came for a proverb and found an argument that will take the whole afternoon.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day018-003",
+      "slug": "arjuna-practice-ground-should-not-be-closed-to-observers",
+      "community": "r/WarRoom",
+      "user": "@partha_arjuna",
+      "role": "Pandava prince · Indraprastha",
+      "group": "royalty",
+      "title": "I asked the practice ground to allow observers. The instructors say it will distract the students.",
+      "body": "A young archer asked to watch a training session and was turned away because he was not attached to a household that sponsors the ground. I asked whether observation itself weakens a lesson. The instructors say the ground is crowded and the weapons are not toys. Both points deserve an answer. I would like to hear from people who train, teach and maintain these grounds.",
+      "score": 934,
+      "rank": 3,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@ekalavya",
+          "body": "Watching is not the same as being permitted to learn. Do not congratulate yourselves for opening a gate if the lesson remains reserved for a few.",
+          "replies": [
+            {
+              "user": "@partha_arjuna",
+              "body": "That is a fair distinction. I asked about observers, but the harder question is who is allowed to become a student.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@archer_student",
+          "body": "The ground near Anga lets us watch from beyond the rope. We learn the order of drills even when nobody will teach us the finer points.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "An instructor is responsible for safety. A crowd around moving bows and chariots is not harmless. Set a viewing boundary and appoint someone to supervise it.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "A prince can ask for a gate to open and still leave the structure untouched. Who chooses the students? Who pays for instruction? Who is told to wait outside?",
+          "replies": [
+            {
+              "user": "@partha_arjuna",
+              "body": "Those questions should be put to the patrons as well as the instructors. I will ask for the ground's rules to be written and made public.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "Also make room for the people who repair the targets. We are expected to stand close enough to mend them and far enough away to be forgotten.",
+          "replies": []
+        },
+        {
+          "user": "@suyodhana_kuru",
+          "body": "A public spectacle is easy to announce. A training ground has limited space, and skill cannot be distributed by proclamation.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "No one said skill could be distributed. The question is whether the chance to practise is being withheld before skill can even be shown.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day018-004",
+      "slug": "duryodhana-says-disagreement-is-not-disloyalty",
+      "community": "r/KuruPolitics",
+      "user": "@suyodhana_kuru",
+      "role": "Kuru prince · Hastinapura",
+      "group": "royalty",
+      "title": "Not every disagreement with a prince is courage, and not every disagreement from a prince is arrogance.",
+      "body": "There is a habit in this court of praising one side for speaking firmly and calling the other side dangerous for doing the same. If I object to a proposal, answer the objection. Do not turn it into a tale about my character before the matter has even been heard. I will do the same for others, though I expect few to believe that.",
+      "score": 766,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@court_observer",
+          "body": "You have asked people to judge the proposal rather than the speaker. Will you accept the same standard when the proposal comes from the sons of Pandu?",
+          "replies": [
+            {
+              "user": "@suyodhana_kuru",
+              "body": "Yes. I will oppose what I believe harms the kingdom, whoever proposes it. I do not ask for a softer measure.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Then begin by allowing the proposal to be stated fully before interrupting its author. The court has seen too many hearings become contests of endurance.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "From the corridor, it sounds as though the loudest voice wins. We are the ones who have to clear the hall after.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A man may demand fairness and still be surprised when it arrives carrying a question for him.",
+          "replies": []
+        },
+        {
+          "user": "@suyodhana_kuru",
+          "body": "I am not surprised by questions. I am tired of conclusions being announced before I enter the room.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "Then perhaps the court should publish the arguments before the decision. Let the people see whether the answer addressed the question.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "Publishing every argument would require agreement on what counts as the final wording. That alone could occupy the scribes until next monsoon.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day018-005",
+      "slug": "draupadi-will-not-let-a-petition-become-palace-gossip",
+      "community": "r/WomenOfAryavarta",
+      "user": "@draupadi_discourse",
+      "role": "Queen · Panchala",
+      "group": "women",
+      "title": "A petition about market safety is not an invitation to speculate about the women who signed it.",
+      "body": "Several women who sell goods near the western gate have asked for better lighting and a guard who does not demand payment before helping them. The petition has reached the palace. Since then, people have been asking which household each woman belongs to, who accompanied her and why she was out after dusk. None of those questions repairs a lamp or makes a road safer. Address the complaint.",
+      "score": 1280,
+      "rank": 5,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@market_woman",
+          "body": "One of the sellers is my cousin. She signed because a customer threatened her after the stall closed. She does not want her household discussed in the market.",
+          "replies": [
+            {
+              "user": "@draupadi_discourse",
+              "body": "Her name should not be used as the price of being heard. The petition can be examined without turning the petitioners into a spectacle.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "A lamp at that gate has been broken for weeks. The replacement was requested twice. I cannot explain why the request was not answered.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "The petition asks for two lamps, a rotating guard and a written rule against collecting private fees. Those are clear requests. The household questions are not in the document.",
+          "replies": []
+        },
+        {
+          "user": "@suyodhana_kuru",
+          "body": "If a guard demanded a private payment, name the guard and bring the complaint. Do not assume the whole watch is corrupt.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "The petition names the place and the conduct. The women have asked that their identities remain private until they can give statements safely. That request is reasonable.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Notice how quickly the discussion moved from a broken lamp to the character of the people who walk beneath it. That is a familiar way to avoid the cost of repair.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "If the guard is paid to keep the gate safe, why is a woman asked to pay him again? I would like that answered before another lamp is ordered.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day018-006",
+      "slug": "shared-well-repair-account-arrives-with-two-different-totals",
+      "community": "r/VillageLife",
+      "user": "@water_carrier",
+      "role": "Water carrier · Hastinapura",
+      "group": "common",
+      "title": "The two hamlets finally sent a repair account for the shared well. They disagree on the total before the work has begun.",
+      "body": "After the argument last week, both hamlets sent representatives to inspect the well. One account includes the stone lining and a new rope; the other includes only the rope and the labour. Both say the other side is trying to make them pay for old neglect. The mason has refused to begin until someone agrees on what is actually broken.",
+      "score": 598,
+      "rank": 6,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@stone_mason",
+          "body": "The lining has shifted. If you replace only the rope, the bucket will still scrape the wall and the stones will keep moving. I will not take payment for work I know is incomplete.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "One hamlet says the other used the well more often. Nobody counted buckets when the water was plentiful. Now both have become excellent accountants.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Split the cost of the shared structure and let each household pay for its own rope. That is the only part that can be measured separately.",
+          "replies": [
+            {
+              "user": "@water_carrier",
+              "body": "The rope is shared too. People from both hamlets draw from it. The argument is about who wore it down, not whose name is on it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Ask the mason to list the work in separate parts and price each one. A single total gives everyone room to accuse the other side.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The older well stones were laid by both settlements' grandparents. I remember the work song, though I cannot remember who brought the first cart.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "If they spend another month arguing, the repair will cost more. At some point the water itself becomes the judge.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "I have written the three tasks on a board outside the well. Both representatives have agreed to inspect them tomorrow. That is not payment, but it is a beginning.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day018-007",
+      "slug": "peacock-at-palace-gate-has-learned-the-watch-change",
+      "community": "r/WeirdAryavarta",
+      "user": "@stable_boy",
+      "role": "Stable hand · Hastinapura",
+      "group": "common",
+      "title": "The palace peacock now arrives at the gate exactly when the watch changes. Nobody knows who trained it.",
+      "body": "It appears before the morning guard leaves and again when the evening watch takes over. It walks between the two groups, waits until someone drops grain, and then leaves. Yesterday it refused to move until the captain bowed to it. The captain says this is a security concern.",
+      "score": 477,
+      "rank": 7,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@bell_ringer",
+          "body": "It has been doing this for six days. The stable bell is not involved. I want that clearly recorded before someone blames the bell again.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The captain did bow. He says he was checking whether the bird had a wound. Nobody believes him.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "At last, a creature in the palace that understands the value of arriving when one shift ends and another begins.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "Peacocks follow grain and people who feed them. The mystery is not the bird. It is the guard who keeps bringing grain and denying it.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The grain is from the captain's own pouch. I saw him refill it. He says he is conducting an observation.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A bird has found a way to make two groups of armed men stand quietly together. Perhaps the court should appoint it to settle disputes.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
