@@ -33,38 +33,46 @@
       "score": 38,
       "rank": 1,
       "thread": [
-        [
-          "@weaver_by_the_river",
-          "Same here. Cotton prices up, finished cloth price expected to stay flat. Somehow the middlemen are doing wonderfully."
-        ],
-        [
-          "@village_headman",
-          "We should take a joint petition to the district officer. One craftsperson complaining is easy to ignore."
-        ],
-        [
-          "@taxila_merchant",
-          "Transport tolls have increased twice this season. The issue is bigger than the palace contract."
-        ],
-        [
-          "@potter_from_matsya",
-          "The palace contract was agreed before the price of fuel rose. I am not asking for a gift. I am asking them to honour the cost of the work."
-        ],
-        [
-          "@grain_seller_09",
-          "Bulk orders should reduce transport cost. They should not mean the maker carries every loss."
-        ],
-        [
-          "@caravan_accountant",
-          "Keep the receipts for clay, fuel and cart hire. A petition with figures is harder to dismiss than a general complaint."
-        ],
-        [
-          "@village_teacher",
-          "Could the guild publish a common cost sheet? The smaller workshops may be paying more for the same fuel."
-        ],
-        [
-          "@merchant_of_taxila",
-          "Do not forget the palace may have fixed its own budget. Renegotiation is fair; demanding immediate payment from the treasury may not be simple."
-        ],
+        {
+          "user": "@weaver_by_the_river",
+          "body": "Same here. Cotton prices up, finished cloth price expected to stay flat. Somehow the middlemen are doing wonderfully.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "We should take a joint petition to the district officer. One craftsperson complaining is easy to ignore.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "Transport tolls have increased twice this season. The issue is bigger than the palace contract.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "The palace contract was agreed before the price of fuel rose. I am not asking for a gift. I am asking them to honour the cost of the work.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Bulk orders should reduce transport cost. They should not mean the maker carries every loss.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "Keep the receipts for clay, fuel and cart hire. A petition with figures is harder to dismiss than a general complaint.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Could the guild publish a common cost sheet? The smaller workshops may be paying more for the same fuel.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "Do not forget the palace may have fixed its own budget. Renegotiation is fair; demanding immediate payment from the treasury may not be simple.",
+          "replies": []
+        },
         {
           "user": "@reed_cutter",
           "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
@@ -80,7 +88,8 @@
               "replies": [
                 {
                   "user": "@wood_carver",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -101,7 +110,8 @@
               "replies": [
                 {
                   "user": "@bull_trainer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -127,7 +137,8 @@
               "replies": [
                 {
                   "user": "@oil_press_house",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -158,7 +169,8 @@
               "replies": [
                 {
                   "user": "@archer_student",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -179,7 +191,8 @@
               "replies": [
                 {
                   "user": "@forest_hunter",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -205,7 +218,8 @@
               "replies": [
                 {
                   "user": "@weigh_scale",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -236,38 +250,46 @@
       "score": 94,
       "rank": 2,
       "thread": [
-        [
-          "@gurukul_teacher",
-          "A teacher has obligations to a tradition, but traditions also need interpretation. This question deserves more than a reflexive answer."
-        ],
-        [
-          "@ekalavya",
-          "Some of us learned outside the gates. The knowledge was not less real because no institution gave us permission."
-        ],
-        [
-          "@vedic_student",
-          "Access and pedagogy are separate questions. We should debate both honestly."
-        ],
-        [
-          "@gargi_discusses",
-          "Ability cannot be measured if a student is never allowed to study. That is the circularity at the heart of this question."
-        ],
-        [
-          "@village_teacher",
-          "In my village, a child may learn letters from a parent but cannot enter the formal lessons. We lose capable students before they begin."
-        ],
-        [
-          "@skeptic_arya",
-          "Would you open every teaching to everyone, including knowledge that requires years of preparation?"
-        ],
-        [
-          "@ekalavya",
-          "Preparation is a reason to teach carefully, not a reason to refuse someone before they start."
-        ],
-        [
-          "@janaka_reader",
-          "The gathering in Mithila should hear this debate in person. Written arguments are useful, but so is cross-examination."
-        ],
+        {
+          "user": "@gurukul_teacher",
+          "body": "A teacher has obligations to a tradition, but traditions also need interpretation. This question deserves more than a reflexive answer.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "Some of us learned outside the gates. The knowledge was not less real because no institution gave us permission.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "Access and pedagogy are separate questions. We should debate both honestly.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Ability cannot be measured if a student is never allowed to study. That is the circularity at the heart of this question.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "In my village, a child may learn letters from a parent but cannot enter the formal lessons. We lose capable students before they begin.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Would you open every teaching to everyone, including knowledge that requires years of preparation?",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "Preparation is a reason to teach carefully, not a reason to refuse someone before they start.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "The gathering in Mithila should hear this debate in person. Written arguments are useful, but so is cross-examination.",
+          "replies": []
+        },
         {
           "user": "@copper_worker",
           "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
@@ -283,7 +305,8 @@
               "replies": [
                 {
                   "user": "@dye_maker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -304,7 +327,8 @@
               "replies": [
                 {
                   "user": "@ferry_customer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -330,7 +354,8 @@
               "replies": [
                 {
                   "user": "@fisher_woman",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -361,7 +386,8 @@
               "replies": [
                 {
                   "user": "@grain_farmer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -382,7 +408,8 @@
               "replies": [
                 {
                   "user": "@smith_apprentice",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -408,7 +435,8 @@
               "replies": [
                 {
                   "user": "@dancer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -439,7 +467,8 @@
               "replies": [
                 {
                   "user": "@temple_cook",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -460,38 +489,46 @@
       "score": 482,
       "rank": 0,
       "thread": [
-        [
-          "@vidura_speaks",
-          "A kingdom cannot depend entirely on the judgement of one individual, however wise."
-        ],
-        [
-          "@ganga_putra_fan",
-          "He sacrificed everything for this family. This is a poor way to repay that."
-        ],
-        [
-          "@grain_seller_09",
-          "Can the royal family resolve its internal disputes without disrupting grain prices for the rest of us?"
-        ],
-        [
-          "@court_observer",
-          "The question is not whether Bhishma is wise. It is whether any adviser should remain beyond ordinary scrutiny."
-        ],
-        [
-          "@vidura_speaks",
-          "A vow may explain a man's choices. It cannot replace institutions that outlast him."
-        ],
-        [
-          "@ganga_putra_fan",
-          "You speak as though he sought power. He gave up the throne and has spent his life protecting the house."
-        ],
-        [
-          "@skeptic_arya",
-          "Giving up a crown does not mean giving up influence. Those are different things."
-        ],
-        [
-          "@grain_seller_09",
-          "Whatever the court decides, please keep the grain stores and tax offices functioning. We cannot eat succession arguments."
-        ],
+        {
+          "user": "@vidura_speaks",
+          "body": "A kingdom cannot depend entirely on the judgement of one individual, however wise.",
+          "replies": []
+        },
+        {
+          "user": "@ganga_putra_fan",
+          "body": "He sacrificed everything for this family. This is a poor way to repay that.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Can the royal family resolve its internal disputes without disrupting grain prices for the rest of us?",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The question is not whether Bhishma is wise. It is whether any adviser should remain beyond ordinary scrutiny.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "A vow may explain a man's choices. It cannot replace institutions that outlast him.",
+          "replies": []
+        },
+        {
+          "user": "@ganga_putra_fan",
+          "body": "You speak as though he sought power. He gave up the throne and has spent his life protecting the house.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Giving up a crown does not mean giving up influence. Those are different things.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Whatever the court decides, please keep the grain stores and tax offices functioning. We cannot eat succession arguments.",
+          "replies": []
+        },
         {
           "user": "@widow_weaver",
           "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
@@ -507,7 +544,8 @@
               "replies": [
                 {
                   "user": "@young_guard",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -528,7 +566,8 @@
               "replies": [
                 {
                   "user": "@stone_mason",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -554,7 +593,8 @@
               "replies": [
                 {
                   "user": "@copper_worker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -585,7 +625,8 @@
               "replies": [
                 {
                   "user": "@caravan_guard",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -606,7 +647,8 @@
               "replies": [
                 {
                   "user": "@potter_neighbour",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -632,7 +674,8 @@
               "replies": [
                 {
                   "user": "@weaver_master",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -663,7 +706,8 @@
               "replies": [
                 {
                   "user": "@grain_carrier",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -684,7 +728,8 @@
               "replies": [
                 {
                   "user": "@dye_maker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -710,38 +755,46 @@
       "score": 310,
       "rank": 3,
       "thread": [
-        [
-          "@dwaraka_shipping",
-          "Sea routes are an option for some goods. Not all, but some."
-        ],
-        [
-          "@weaver_by_the_river",
-          "We need predictable prices more than another merchant warning us to stock up."
-        ],
-        [
-          "@middleman_69",
-          "My pass permit is completely legitimate."
-        ],
-        [
-          "@caravan_accountant",
-          "The report should separate tolls, animal feed, guide fees and losses from damaged goods. Traders often combine them into one frightening number."
-        ],
-        [
-          "@merchant_of_taxila",
-          "Fair point. I will publish the breakdown when the caravan returns."
-        ],
-        [
-          "@weaver_by_the_river",
-          "A price rise reaches the loom weeks later. By then the buyer thinks the weaver is taking advantage."
-        ],
-        [
-          "@dwaraka_shipping",
-          "The coastal route has its own risks: weather, harbour dues and delays at the river mouths."
-        ],
-        [
-          "@skeptic_arya",
-          "And who verifies the pass permits? A merchant's seal is not proof that the king issued it."
-        ],
+        {
+          "user": "@dwaraka_shipping",
+          "body": "Sea routes are an option for some goods. Not all, but some.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "We need predictable prices more than another merchant warning us to stock up.",
+          "replies": []
+        },
+        {
+          "user": "@middleman_69",
+          "body": "My pass permit is completely legitimate.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "The report should separate tolls, animal feed, guide fees and losses from damaged goods. Traders often combine them into one frightening number.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "Fair point. I will publish the breakdown when the caravan returns.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "A price rise reaches the loom weeks later. By then the buyer thinks the weaver is taking advantage.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The coastal route has its own risks: weather, harbour dues and delays at the river mouths.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "And who verifies the pass permits? A merchant's seal is not proof that the king issued it.",
+          "replies": []
+        },
         {
           "user": "@ferry_keeper",
           "body": "Could someone explain how an ordinary household is meant to appeal? The council hall is far from our village.",
@@ -757,7 +810,8 @@
               "replies": [
                 {
                   "user": "@village_elder",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -778,7 +832,8 @@
               "replies": [
                 {
                   "user": "@traveller_from_kashi",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -804,7 +859,8 @@
               "replies": [
                 {
                   "user": "@midwife_matsya",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -835,7 +891,8 @@
               "replies": [
                 {
                   "user": "@dharma_student",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -856,7 +913,8 @@
               "replies": [
                 {
                   "user": "@young_poet",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -882,7 +940,8 @@
               "replies": [
                 {
                   "user": "@hermit_attendant",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -913,7 +972,8 @@
               "replies": [
                 {
                   "user": "@travelling_musician",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -934,7 +994,8 @@
               "replies": [
                 {
                   "user": "@young_guard",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -960,7 +1021,8 @@
               "replies": [
                 {
                   "user": "@stone_mason",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -991,38 +1053,46 @@
       "score": 278,
       "rank": 4,
       "thread": [
-        [
-          "@wandering_rishi",
-          "Material concerns are temporary."
-        ],
-        [
-          "@forest_dweller",
-          "So is your tenancy."
-        ],
-        [
-          "@narada_muni",
-          "I know this sage. He is difficult to reach, even for me."
-        ],
-        [
-          "@forest_dweller",
-          "He has not paid in grain, labour or coin. He does, however, accept every meal offered by my aunt."
-        ],
-        [
-          "@ekalavya",
-          "Some ascetics contribute by teaching or helping settle disputes. Does this one do either?"
-        ],
-        [
-          "@narada_muni",
-          "He gives long sermons about renunciation. I have not heard him renounce the comfort of that hut."
-        ],
-        [
-          "@village_headman",
-          "Before this becomes a quarrel, agree on what the household is asking for: rent, repairs, or that he leave."
-        ],
-        [
-          "@skeptic_arya",
-          "I vote for a written lease. Make the sage explain the terms to the village council."
-        ],
+        {
+          "user": "@wandering_rishi",
+          "body": "Material concerns are temporary.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "So is your tenancy.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I know this sage. He is difficult to reach, even for me.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "He has not paid in grain, labour or coin. He does, however, accept every meal offered by my aunt.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "Some ascetics contribute by teaching or helping settle disputes. Does this one do either?",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "He gives long sermons about renunciation. I have not heard him renounce the comfort of that hut.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "Before this becomes a quarrel, agree on what the household is asking for: rent, repairs, or that he leave.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "I vote for a written lease. Make the sage explain the terms to the village council.",
+          "replies": []
+        },
         {
           "user": "@pottery_buyer",
           "body": "I agree with the concern, but I think the people who carry the goods are missing from this discussion. Their wages are part of the price.",
@@ -1038,7 +1108,8 @@
               "replies": [
                 {
                   "user": "@scribe_taxila",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1059,7 +1130,8 @@
               "replies": [
                 {
                   "user": "@river_farmer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1085,7 +1157,8 @@
               "replies": [
                 {
                   "user": "@potter_son",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1116,7 +1189,8 @@
               "replies": [
                 {
                   "user": "@market_woman",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1137,7 +1211,8 @@
               "replies": [
                 {
                   "user": "@market_watch",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1163,7 +1238,8 @@
               "replies": [
                 {
                   "user": "@washer_at_ghat",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1194,38 +1270,46 @@
       "score": 198,
       "rank": 5,
       "thread": [
-        [
-          "@lowborn_archer",
-          "What would you tell someone talented who cannot get access to a famous teacher?"
-        ],
-        [
-          "@karna_of_anga",
-          "Find every opportunity to practise. Seek teachers who judge your work honestly. And do not let rejection convince you that your ability is imaginary."
-        ],
-        [
-          "@curious_kshatriya",
-          "Would you open a public training ground in Anga?"
-        ],
-        [
-          "@ekalavya",
-          "A public ground would matter more than another speech about perseverance. Some students need a place and an instructor, not encouragement."
-        ],
-        [
-          "@karna_of_anga",
-          "That is a fair criticism. I will ask whether the treasury can support a ground open to applicants."
-        ],
-        [
-          "@gargi_discusses",
-          "If admission depends on family, the ground will reproduce the same barriers under a new name."
-        ],
-        [
-          "@hastinapura_guard",
-          "Please include children of ordinary soldiers. Their families cannot pay private instructors."
-        ],
-        [
-          "@skeptic_arya",
-          "And publish who gets admitted. A noble promise without a public list will invite favouritism."
-        ],
+        {
+          "user": "@lowborn_archer",
+          "body": "What would you tell someone talented who cannot get access to a famous teacher?",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "Find every opportunity to practise. Seek teachers who judge your work honestly. And do not let rejection convince you that your ability is imaginary.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "Would you open a public training ground in Anga?",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "A public ground would matter more than another speech about perseverance. Some students need a place and an instructor, not encouragement.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "That is a fair criticism. I will ask whether the treasury can support a ground open to applicants.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "If admission depends on family, the ground will reproduce the same barriers under a new name.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "Please include children of ordinary soldiers. Their families cannot pay private instructors.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "And publish who gets admitted. A noble promise without a public list will invite favouritism.",
+          "replies": []
+        },
         {
           "user": "@cattle_trader",
           "body": "Has anyone actually seen the written order? I have heard three versions from three different officials.",
@@ -1241,7 +1325,8 @@
               "replies": [
                 {
                   "user": "@water_carrier",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1262,7 +1347,8 @@
               "replies": [
                 {
                   "user": "@scribe_court",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1288,7 +1374,8 @@
               "replies": [
                 {
                   "user": "@bullock_driver",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1319,7 +1406,8 @@
               "replies": [
                 {
                   "user": "@cattle_trader",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1340,7 +1428,8 @@
               "replies": [
                 {
                   "user": "@small_lender",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1366,7 +1455,8 @@
               "replies": [
                 {
                   "user": "@herd_keeper",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1397,7 +1487,8 @@
               "replies": [
                 {
                   "user": "@seed_seller",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1418,38 +1509,46 @@
       "score": 391,
       "rank": 6,
       "thread": [
-        [
-          "@madhava_disciple",
-          "Detachment from the fruits of action is not detachment from compassion."
-        ],
-        [
-          "@village_teacher",
-          "A farmer waters the field without controlling the rain. Is that indifference?"
-        ],
-        [
-          "@skeptic_arya",
-          "I came for a simple answer and found a philosophy seminar."
-        ],
-        [
-          "@gargi_discusses",
-          "The teaching concerns the motive and steadiness of the actor. It does not ask us to become indifferent to suffering."
-        ],
-        [
-          "@skeptic_arya",
-          "Then why do so many people use it to tell others to accept injustice?"
-        ],
-        [
-          "@vidura_speaks",
-          "Because a difficult teaching can be made convenient by those who benefit from misunderstanding it."
-        ],
-        [
-          "@village_teacher",
-          "A farmer still removes weeds, repairs the channel and protects the seed. Equanimity does not mean neglecting the field."
-        ],
-        [
-          "@madhava_disciple",
-          "Nor does it mean that success is guaranteed. One must act well even when the result is uncertain."
-        ],
+        {
+          "user": "@madhava_disciple",
+          "body": "Detachment from the fruits of action is not detachment from compassion.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "A farmer waters the field without controlling the rain. Is that indifference?",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "I came for a simple answer and found a philosophy seminar.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "The teaching concerns the motive and steadiness of the actor. It does not ask us to become indifferent to suffering.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Then why do so many people use it to tell others to accept injustice?",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Because a difficult teaching can be made convenient by those who benefit from misunderstanding it.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "A farmer still removes weeds, repairs the channel and protects the seed. Equanimity does not mean neglecting the field.",
+          "replies": []
+        },
+        {
+          "user": "@madhava_disciple",
+          "body": "Nor does it mean that success is guaranteed. One must act well even when the result is uncertain.",
+          "replies": []
+        },
         {
           "user": "@smith_apprentice",
           "body": "Not to derail this, but the same problem exists at the southern market. The clerk there says it is a local custom.",
@@ -1465,7 +1564,8 @@
               "replies": [
                 {
                   "user": "@forest_gatherer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1486,7 +1586,8 @@
               "replies": [
                 {
                   "user": "@reed_cutter",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1512,7 +1613,8 @@
               "replies": [
                 {
                   "user": "@village_healer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1543,7 +1645,8 @@
               "replies": [
                 {
                   "user": "@potter_guild_scribe",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1564,7 +1667,8 @@
               "replies": [
                 {
                   "user": "@archer_mother",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1590,7 +1694,8 @@
               "replies": [
                 {
                   "user": "@brick_maker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1621,7 +1726,8 @@
               "replies": [
                 {
                   "user": "@horse_breeder",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1642,7 +1748,8 @@
               "replies": [
                 {
                   "user": "@water_carrier",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1668,38 +1775,46 @@
       "score": 205,
       "rank": 7,
       "thread": [
-        [
-          "@market_clerk",
-          "Ask for the rule in writing and the name of the authority that issued it."
-        ],
-        [
-          "@merchant_of_taxila",
-          "Our guild has women members. This sounds like a local restriction, not a universal practice."
-        ],
-        [
-          "@vidura_speaks",
-          "An unwritten rule is difficult to challenge. A written one can at least be examined."
-        ],
-        [
-          "@anonymous_dairywoman",
-          "I have paid the same market fee as the men beside me. The inspector has not explained why my name is different."
-        ],
-        [
-          "@market_clerk",
-          "There should be a register of licence holders and the authority under which a transfer is refused. Ask for both."
-        ],
-        [
-          "@mithila_reader",
-          "A custom repeated by an official is still open to examination. Ask who benefits from keeping it unwritten."
-        ],
-        [
-          "@potter_from_matsya",
-          "Our guild will support a request for a written ruling. If they can refuse one stall, they can refuse any of us."
-        ],
-        [
-          "@draupadi_discourse",
-          "Do not let the discussion become whether you are worthy. The authority must explain the rule it claims to enforce."
-        ],
+        {
+          "user": "@market_clerk",
+          "body": "Ask for the rule in writing and the name of the authority that issued it.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "Our guild has women members. This sounds like a local restriction, not a universal practice.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "An unwritten rule is difficult to challenge. A written one can at least be examined.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "I have paid the same market fee as the men beside me. The inspector has not explained why my name is different.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "There should be a register of licence holders and the authority under which a transfer is refused. Ask for both.",
+          "replies": []
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "A custom repeated by an official is still open to examination. Ask who benefits from keeping it unwritten.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Our guild will support a request for a written ruling. If they can refuse one stall, they can refuse any of us.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "Do not let the discussion become whether you are worthy. The authority must explain the rule it claims to enforce.",
+          "replies": []
+        },
         {
           "user": "@forest_gatherer",
           "body": "My sister keeps the accounts for our household. She says the figures never match the public notice.",
@@ -1715,7 +1830,8 @@
               "replies": [
                 {
                   "user": "@dharma_debater",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1736,7 +1852,8 @@
               "replies": [
                 {
                   "user": "@cart_repairer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1762,7 +1879,8 @@
               "replies": [
                 {
                   "user": "@tax_collector",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1793,7 +1911,8 @@
               "replies": [
                 {
                   "user": "@weaver_buyer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1814,7 +1933,8 @@
               "replies": [
                 {
                   "user": "@grain_miller",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1840,7 +1960,8 @@
               "replies": [
                 {
                   "user": "@scribe_apprentice",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1871,7 +1992,8 @@
               "replies": [
                 {
                   "user": "@forest_honey",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -1892,7 +2014,8 @@
               "replies": [
                 {
                   "user": "@forest_gatherer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1918,7 +2041,8 @@
               "replies": [
                 {
                   "user": "@reed_cutter",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -1949,38 +2073,46 @@
       "score": 251,
       "rank": 8,
       "thread": [
-        [
-          "@retired_charioteer",
-          "The same happens to chariot crews."
-        ],
-        [
-          "@quartermaster_kuru",
-          "Payment schedules are set by treasury allocations. I agree the delays are unacceptable."
-        ],
-        [
-          "@grain_seller_09",
-          "A soldier with no money still has to buy food from us. The whole village feels it."
-        ],
-        [
-          "@hastinapura_guard",
-          "Some of us have borrowed from shopkeepers. Now we owe interest on wages the treasury has not paid."
-        ],
-        [
-          "@quartermaster_kuru",
-          "I have asked for the arrears to be separated by unit. The muster rolls are incomplete in some places, but not all."
-        ],
-        [
-          "@retired_charioteer",
-          "A soldier can be praised in public and forgotten in the accounts. Keep copies of every service record."
-        ],
-        [
-          "@vidura_speaks",
-          "Payment for service is an obligation, not a favour bestowed when the treasury feels generous."
-        ],
-        [
-          "@court_observer",
-          "I will ask the palace whether there is a date for the next review. A statement that merely repeats the problem is not enough."
-        ],
+        {
+          "user": "@retired_charioteer",
+          "body": "The same happens to chariot crews.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "Payment schedules are set by treasury allocations. I agree the delays are unacceptable.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "A soldier with no money still has to buy food from us. The whole village feels it.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "Some of us have borrowed from shopkeepers. Now we owe interest on wages the treasury has not paid.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "I have asked for the arrears to be separated by unit. The muster rolls are incomplete in some places, but not all.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "A soldier can be praised in public and forgotten in the accounts. Keep copies of every service record.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Payment for service is an obligation, not a favour bestowed when the treasury feels generous.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "I will ask the palace whether there is a date for the next review. A statement that merely repeats the problem is not enough.",
+          "replies": []
+        },
         {
           "user": "@stone_mason",
           "body": "People are blaming the messenger again. The rule was made by the council, not by the person collecting the fee.",
@@ -1996,7 +2128,8 @@
               "replies": [
                 {
                   "user": "@herd_woman",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2017,7 +2150,8 @@
               "replies": [
                 {
                   "user": "@salt_trader",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2043,7 +2177,8 @@
               "replies": [
                 {
                   "user": "@loom_worker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2074,7 +2209,8 @@
               "replies": [
                 {
                   "user": "@pilgrim",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2095,7 +2231,8 @@
               "replies": [
                 {
                   "user": "@cart_guard",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2121,7 +2258,8 @@
               "replies": [
                 {
                   "user": "@widow_weaver",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2152,38 +2290,46 @@
       "score": 165,
       "rank": 9,
       "thread": [
-        [
-          "@stable_boy",
-          "All horses are like this. They have the confidence of kings."
-        ],
-        [
-          "@krishna_irl",
-          "Perhaps he simply has good taste."
-        ],
-        [
-          "@bhima_eats",
-          "Try a carrot. Works on me too."
-        ],
-        [
-          "@stable_boy",
-          "He has also learned to turn his head away when I call him by his proper name."
-        ],
-        [
-          "@retired_charioteer",
-          "Try changing the order. Bell, then feed, then exercise. You have accidentally taught him the reverse."
-        ],
-        [
-          "@karna_of_anga",
-          "A horse that knows its own value is not necessarily a difficult horse."
-        ],
-        [
-          "@narada_muni",
-          "I have heard of kings with less reliable responses to a summons."
-        ],
-        [
-          "@hastinapura_guard",
-          "Please do not let him learn the sound of the treasury chest. We already have enough trouble getting a response."
-        ],
+        {
+          "user": "@stable_boy",
+          "body": "All horses are like this. They have the confidence of kings.",
+          "replies": []
+        },
+        {
+          "user": "@krishna_irl",
+          "body": "Perhaps he simply has good taste.",
+          "replies": []
+        },
+        {
+          "user": "@bhima_eats",
+          "body": "Try a carrot. Works on me too.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "He has also learned to turn his head away when I call him by his proper name.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "Try changing the order. Bell, then feed, then exercise. You have accidentally taught him the reverse.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "A horse that knows its own value is not necessarily a difficult horse.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I have heard of kings with less reliable responses to a summons.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "Please do not let him learn the sound of the treasury chest. We already have enough trouble getting a response.",
+          "replies": []
+        },
         {
           "user": "@cart_guard",
           "body": "Could the original poster return with an update after the next market day? These threads often end just before anything is decided.",
@@ -2199,7 +2345,8 @@
               "replies": [
                 {
                   "user": "@weigh_scale",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2220,7 +2367,8 @@
               "replies": [
                 {
                   "user": "@herbalist",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2246,7 +2394,8 @@
               "replies": [
                 {
                   "user": "@pottery_buyer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2277,7 +2426,8 @@
               "replies": [
                 {
                   "user": "@village_carpenter",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2298,7 +2448,8 @@
               "replies": [
                 {
                   "user": "@fisher_child",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2324,7 +2475,8 @@
               "replies": [
                 {
                   "user": "@innkeeper",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2355,7 +2507,8 @@
               "replies": [
                 {
                   "user": "@scribe_wife",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2376,42 +2529,51 @@
       "score": 224,
       "rank": 10,
       "thread": [
-        [
-          "@weaver_by_the_river",
-          "Do queens have any say in how taxes affect ordinary households?"
-        ],
-        [
-          "@draupadi_discourse",
-          "A title does not automatically create a voice. One must insist that responsibility comes with the authority to act."
-        ],
-        [
-          "@anonymous_kuru",
-          "How do you handle being the subject of endless gossip?"
-        ],
-        [
-          "@draupadi_discourse",
-          "I have learned to distinguish public accountability from public entitlement."
-        ],
-        [
-          "@draupadi_discourse",
-          "A queen may hear a petition, but the people who live with the rule must be able to challenge it themselves."
-        ],
-        [
-          "@mithila_reader",
-          "The market women should be invited to speak before the council, not merely represented by palace voices."
-        ],
-        [
-          "@anonymous_dairywoman",
-          "I would gladly speak. I want the rule shown, not a favour granted."
-        ],
-        [
-          "@vidura_speaks",
-          "That distinction matters. A lawful correction should apply to every stallholder in the same position."
-        ],
-        [
-          "@skeptic_arya",
-          "And if the rule is written and discriminatory? Then the question moves from the clerk to the authority that made it."
-        ],
+        {
+          "user": "@weaver_by_the_river",
+          "body": "Do queens have any say in how taxes affect ordinary households?",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "A title does not automatically create a voice. One must insist that responsibility comes with the authority to act.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_kuru",
+          "body": "How do you handle being the subject of endless gossip?",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "I have learned to distinguish public accountability from public entitlement.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "A queen may hear a petition, but the people who live with the rule must be able to challenge it themselves.",
+          "replies": []
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "The market women should be invited to speak before the council, not merely represented by palace voices.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "I would gladly speak. I want the rule shown, not a favour granted.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "That distinction matters. A lawful correction should apply to every stallholder in the same position.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "And if the rule is written and discriminatory? Then the question moves from the clerk to the authority that made it.",
+          "replies": []
+        },
         {
           "user": "@washer_at_ghat",
           "body": "One practical point: if you travel to the district office, ask for a stamped copy. A verbal assurance is difficult to challenge later.",
@@ -2427,7 +2589,8 @@
               "replies": [
                 {
                   "user": "@dancer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2448,7 +2611,8 @@
               "replies": [
                 {
                   "user": "@temple_cook",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2474,7 +2638,8 @@
               "replies": [
                 {
                   "user": "@wood_carver",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2505,7 +2670,8 @@
               "replies": [
                 {
                   "user": "@bull_trainer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2526,7 +2692,8 @@
               "replies": [
                 {
                   "user": "@oil_press_house",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2552,7 +2719,8 @@
               "replies": [
                 {
                   "user": "@archer_student",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2583,7 +2751,8 @@
               "replies": [
                 {
                   "user": "@forest_hunter",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2604,7 +2773,8 @@
               "replies": [
                 {
                   "user": "@weigh_scale",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2630,38 +2800,46 @@
       "score": 174,
       "rank": 11,
       "thread": [
-        [
-          "@vaishya_enterprise",
-          "Storage and credit costs are significant, but market concentration can distort prices."
-        ],
-        [
-          "@village_headman",
-          "We need a village granary cooperative."
-        ],
-        [
-          "@dwaraka_shipping",
-          "Transport bottlenecks are real. The route matters."
-        ],
-        [
-          "@caravan_accountant",
-          "The farmer's debt often comes due before the grain can be stored. Credit terms deserve as much attention as market prices."
-        ],
-        [
-          "@grain_seller_09",
-          "Exactly. A farmer who must repay today cannot wait for a better price next month."
-        ],
-        [
-          "@village_headman",
-          "We have land for a shared granary, but no agreement on who bears spoilage and guarding costs."
-        ],
-        [
-          "@potter_from_matsya",
-          "Make the accounts public and rotate the keepers. A granary should not become another private storehouse."
-        ],
-        [
-          "@dwaraka_shipping",
-          "Storage near the river could help, but only if transport to the town market is dependable."
-        ],
+        {
+          "user": "@vaishya_enterprise",
+          "body": "Storage and credit costs are significant, but market concentration can distort prices.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "We need a village granary cooperative.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "Transport bottlenecks are real. The route matters.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "The farmer's debt often comes due before the grain can be stored. Credit terms deserve as much attention as market prices.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Exactly. A farmer who must repay today cannot wait for a better price next month.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "We have land for a shared granary, but no agreement on who bears spoilage and guarding costs.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Make the accounts public and rotate the keepers. A granary should not become another private storehouse.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "Storage near the river could help, but only if transport to the town market is dependable.",
+          "replies": []
+        },
         {
           "user": "@herbalist",
           "body": "I have no stake in this dispute, but the same rule will affect our village next season if nobody asks questions now.",
@@ -2677,7 +2855,8 @@
               "replies": [
                 {
                   "user": "@weaver_master",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2698,7 +2877,8 @@
               "replies": [
                 {
                   "user": "@grain_carrier",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2724,7 +2904,8 @@
               "replies": [
                 {
                   "user": "@dye_maker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2755,7 +2936,8 @@
               "replies": [
                 {
                   "user": "@ferry_customer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2776,7 +2958,8 @@
               "replies": [
                 {
                   "user": "@fisher_woman",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2802,7 +2985,8 @@
               "replies": [
                 {
                   "user": "@grain_farmer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2833,7 +3017,8 @@
               "replies": [
                 {
                   "user": "@smith_apprentice",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2854,7 +3039,8 @@
               "replies": [
                 {
                   "user": "@dancer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2880,7 +3066,8 @@
               "replies": [
                 {
                   "user": "@temple_cook",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -2911,38 +3098,46 @@
       "score": 351,
       "rank": 12,
       "thread": [
-        [
-          "@karna_of_anga",
-          "And a ruler must still protect the people when negotiation fails."
-        ],
-        [
-          "@potter_from_matsya",
-          "Could the treasury start by paying its suppliers on time?"
-        ],
-        [
-          "@court_observer",
-          "This is going to be quoted in the next court session."
-        ],
-        [
-          "@vidura_speaks",
-          "A treasury exists to meet obligations of the kingdom. It should not be treated as a store of personal favour."
-        ],
-        [
-          "@karna_of_anga",
-          "Agreed, though a ruler must also act when danger cannot wait for a council to finish its debate."
-        ],
-        [
-          "@quartermaster_kuru",
-          "Emergency spending still needs a record. Otherwise every expense can be called an emergency."
-        ],
-        [
-          "@potter_from_matsya",
-          "Our contract is not an emergency, but it is still an obligation. We have supplied the palace as agreed."
-        ],
-        [
-          "@court_observer",
-          "Several advisers have asked for the payment ledger to be reviewed before the next council."
-        ],
+        {
+          "user": "@karna_of_anga",
+          "body": "And a ruler must still protect the people when negotiation fails.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Could the treasury start by paying its suppliers on time?",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "This is going to be quoted in the next court session.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "A treasury exists to meet obligations of the kingdom. It should not be treated as a store of personal favour.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "Agreed, though a ruler must also act when danger cannot wait for a council to finish its debate.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "Emergency spending still needs a record. Otherwise every expense can be called an emergency.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Our contract is not an emergency, but it is still an obligation. We have supplied the palace as agreed.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "Several advisers have asked for the payment ledger to be reviewed before the next council.",
+          "replies": []
+        },
         {
           "user": "@bullock_driver",
           "body": "On a separate matter, does anyone know whether the market scale is checked at the start of each season? The weights in our lane seem to have changed.",
@@ -2958,7 +3153,8 @@
               "replies": [
                 {
                   "user": "@hermit_attendant",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -2979,7 +3175,8 @@
               "replies": [
                 {
                   "user": "@travelling_musician",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3005,7 +3202,8 @@
               "replies": [
                 {
                   "user": "@young_guard",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3036,7 +3234,8 @@
               "replies": [
                 {
                   "user": "@stone_mason",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3057,7 +3256,8 @@
               "replies": [
                 {
                   "user": "@copper_worker",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3083,7 +3283,8 @@
               "replies": [
                 {
                   "user": "@caravan_guard",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3114,38 +3315,46 @@
       "score": 143,
       "rank": 13,
       "thread": [
-        [
-          "@gargi_discusses",
-          "The debate should be about the argument, not the speaker."
-        ],
-        [
-          "@village_teacher",
-          "The village girls ask questions no less difficult than the boys. Give them books."
-        ],
-        [
-          "@janaka_reader",
-          "Mithila has a long tradition of public philosophical exchange. We should widen it."
-        ],
-        [
-          "@mithila_reader",
-          "When a woman speaks, the hall debates her presence. When a man speaks, it debates his argument. That is the imbalance."
-        ],
-        [
-          "@gargi_discusses",
-          "Then let the next gathering publish the question beforehand and judge every speaker by the same standard."
-        ],
-        [
-          "@village_teacher",
-          "My students want to attend. Their families ask whether the hall will admit girls from outside the court."
-        ],
-        [
-          "@janaka_reader",
-          "I will ask the organisers to reserve seats for students and announce the admission rules."
-        ],
-        [
-          "@skeptic_arya",
-          "I support open debate, but I also want the same standards of preparation for every speaker."
-        ],
+        {
+          "user": "@gargi_discusses",
+          "body": "The debate should be about the argument, not the speaker.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "The village girls ask questions no less difficult than the boys. Give them books.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "Mithila has a long tradition of public philosophical exchange. We should widen it.",
+          "replies": []
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "When a woman speaks, the hall debates her presence. When a man speaks, it debates his argument. That is the imbalance.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Then let the next gathering publish the question beforehand and judge every speaker by the same standard.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "My students want to attend. Their families ask whether the hall will admit girls from outside the court.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "I will ask the organisers to reserve seats for students and announce the admission rules.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "I support open debate, but I also want the same standards of preparation for every speaker.",
+          "replies": []
+        },
         {
           "user": "@grain_farmer",
           "body": "Small workshops are facing the same difficulty. Our supplier now asks for payment before the goods leave the cart.",
@@ -3161,7 +3370,8 @@
               "replies": [
                 {
                   "user": "@washer_at_ghat",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3182,7 +3392,8 @@
               "replies": [
                 {
                   "user": "@ferry_keeper",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3208,7 +3419,8 @@
               "replies": [
                 {
                   "user": "@village_elder",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3239,7 +3451,8 @@
               "replies": [
                 {
                   "user": "@traveller_from_kashi",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3260,7 +3473,8 @@
               "replies": [
                 {
                   "user": "@midwife_matsya",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3286,7 +3500,8 @@
               "replies": [
                 {
                   "user": "@dharma_student",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3317,7 +3532,8 @@
               "replies": [
                 {
                   "user": "@young_poet",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3338,38 +3554,46 @@
       "score": 119,
       "rank": 14,
       "thread": [
-        [
-          "@vidura_speaks",
-          "Do not wager what you cannot afford to lose."
-        ],
-        [
-          "@caravan_accountant",
-          "Use a large sample and record every throw."
-        ],
-        [
-          "@anonymous_kuru",
-          "Why does this sound familiar?"
-        ],
-        [
-          "@caravan_accountant",
-          "Use several sets of dice and record a long sequence. One lucky evening proves very little."
-        ],
-        [
-          "@vidura_speaks",
-          "Better still, do not play for stakes that can ruin a household."
-        ],
-        [
-          "@anonymous_kuru",
-          "He insists the dice are sacred whenever he wins and ordinary whenever someone asks to inspect them."
-        ],
-        [
-          "@skeptic_arya",
-          "Invite a neutral witness to examine them before the next game. If he refuses, you have learned something."
-        ],
-        [
-          "@grain_seller_09",
-          "Please settle this before he starts borrowing grain against the next harvest."
-        ],
+        {
+          "user": "@vidura_speaks",
+          "body": "Do not wager what you cannot afford to lose.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "Use a large sample and record every throw.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_kuru",
+          "body": "Why does this sound familiar?",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "Use several sets of dice and record a long sequence. One lucky evening proves very little.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Better still, do not play for stakes that can ruin a household.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_kuru",
+          "body": "He insists the dice are sacred whenever he wins and ordinary whenever someone asks to inspect them.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Invite a neutral witness to examine them before the next game. If he refuses, you have learned something.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Please settle this before he starts borrowing grain against the next harvest.",
+          "replies": []
+        },
         {
           "user": "@forest_honey",
           "body": "This reminds me of the ferry crossing. The new charge is collected even on days when the river is too high to cross safely.",
@@ -3385,7 +3609,8 @@
               "replies": [
                 {
                   "user": "@herd_keeper",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3406,7 +3631,8 @@
               "replies": [
                 {
                   "user": "@seed_seller",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3432,7 +3658,8 @@
               "replies": [
                 {
                   "user": "@scribe_taxila",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3463,7 +3690,8 @@
               "replies": [
                 {
                   "user": "@river_farmer",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3484,7 +3712,8 @@
               "replies": [
                 {
                   "user": "@potter_son",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3510,7 +3739,8 @@
               "replies": [
                 {
                   "user": "@market_woman",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
@@ -3541,7 +3771,8 @@
               "replies": [
                 {
                   "user": "@market_watch",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             }
@@ -3562,7 +3793,8 @@
               "replies": [
                 {
                   "user": "@washer_at_ghat",
-                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful."
+                  "body": "I came here to ask about the original issue, and somehow we are now discussing the district records. Still useful.",
+                  "replies": []
                 }
               ]
             },
