@@ -148,11 +148,11 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-The repository currently contains 30 ordered content packs. Keep this section current when adding future editions.
+The repository currently contains 31 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–030 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 30 ordered content packs, and stable thread slugs. Run the validator after every content change.
-- **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
-- **Interface.** Three columns on desktop, a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
+- **Packs.** Days 001–031 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 31 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Lore tracking.** `data/chronology.json` records the archive's provisional epic position and event states; `data/legends.json` tracks wider epic figures and story cycles. Consult both before introducing legendary characters or advancing major events. Update the ledgers when a published edition materially changes continuity.\n- **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
+- **Interface.** Three columns on desktop, a mobile Communities drawer with the complete subreddit list, plus a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
 - **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
 
 ## Expanding packs: checklist
@@ -199,3 +199,15 @@ Pacing: one pack per commit. Do not edit published packs to fit new ones.
 - **Stories can be as elaborate as the pack needs.** Legends, superstitions, quirks, events and long threads are all in scope.
 - **No real-world instructions.** Do not write recipes, procedures or formulas that could be used for real harm, including spell ingredients and steps. Present folk belief as argument, rumour and fee disputes, not as working procedure.
 - **Cover the whole life of the setting.** Each pack should include at least one festival or seasonal rite, one religious or ritual matter, one period tool or craft problem (plough, kiln, water clock, loom, bronze casting, lamp), and some casual, unguarded chatter between people who know each other.
+
+
+## Epic chronology and legendary continuity
+
+- Before adding epic figures, read `data/chronology.json` and `data/legends.json`.
+- Keep the archive's present period provisional unless a clear event sequence has been established by published content. Do not silently advance the timeline.
+- Track major events as legendary-past, established-in-archive, not-yet-established-in-archive, or another explicit status. These statuses describe this project’s continuity, not a universal claim about every Mahabharata tradition.
+- Introduce famous figures through ordinary social life: travelling bards, pilgrims, market debates, court notices, family memories, local disputes and direct encounters. Do not make every post a famous-character cameo.
+- Keep epic characters a minority of the cast. Most posts should concern fictional residents with distinct livelihoods, locations, social positions and opinions.
+- Distinguish epic-tradition material, regional/retelling variants, oral legends and Vasuddit-invented events. When accounts differ, let characters identify the source or disagree; do not present an invented detail as scripture.
+- Do not let characters know future events. A prophecy or rumour may be wrong, disputed or incomplete; never narrate a future event as already accomplished.
+- When a major canonical event is eventually introduced, update the chronology ledger and account for its consequences in subsequent packs. Do not retroactively alter old posts to force a fit.
