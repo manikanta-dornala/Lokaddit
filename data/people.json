@@ -1045,6 +1045,42 @@
       "group": "royalty",
       "avatar": "🛡",
       "bio": "An elder statesman whose public interventions carry the weight of long service, old vows and unresolved family obligations."
+    },
+    {
+      "handle": "@dream_reader",
+      "name": "Madhavi",
+      "occupation": "Dream interpreter",
+      "location": "Mithila",
+      "group": "scholars",
+      "avatar": "🌙",
+      "bio": "Listens to dreams and their tellers; careful to distinguish comfort, memory and prediction."
+    },
+    {
+      "handle": "@shrine_keeper",
+      "name": "Somasharman",
+      "occupation": "Shrine keeper",
+      "location": "Kurujangala",
+      "group": "scholars",
+      "avatar": "🪔",
+      "bio": "Maintains a roadside shrine and is often asked to explain local vows, offerings and rumours."
+    },
+    {
+      "handle": "@amulet_seller",
+      "name": "Karkasha",
+      "occupation": "Charm and trinket seller",
+      "location": "Kashi market",
+      "group": "trade",
+      "avatar": "🧿",
+      "bio": "Sells protective tokens and insists buyers understand the difference between faith and guarantee."
+    },
+    {
+      "handle": "@forest_storyteller",
+      "name": "Malli",
+      "occupation": "Storyteller",
+      "location": "Nishada forest settlements",
+      "group": "forest",
+      "avatar": "🌑",
+      "bio": "Collects village legends, night tales and competing explanations for strange events."
     }
   ]
 }
