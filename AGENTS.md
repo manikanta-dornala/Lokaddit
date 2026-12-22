@@ -142,3 +142,32 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 - Escape user/content text before inserting it into HTML. Treat JSON content as data, not executable markup.
 - Do not add dependencies for a task that can be handled with browser APIs or a small Node script.
 - If changing the content schema, update this file, the validator and the loader together.
+
+## Archive history
+
+- **Day 001–002 cleanup.** The first drafts reused about 23 stock comment lines hundreds of times. These were removed, and the validator now rejects any repeated comment body. Threads were then refilled with unique replies, many of which disagree with the post or with each other.
+- **Routing.** The page moved from a single modal to hash routes (`#/t/`, `#/r/`, `#/g/`, `#/list/`, `#/search`). Thread pages are full pages, so blank-space clicks no longer close them. Browser back works. Legacy `?thread=` links are redirected on load.
+- **Layout and themes.** A new header and three-column layout, a mobile chip nav, search on phones, collapsible replies, and cool slate/teal (light) and ink-blue/cyan (dark) palettes.
+- **Lore.** Two recurring inhabitants were added to `people.json`: the stable bell keeper (`@bell_ringer`) and the market scale keeper (`@scale_keeper`). They anchor running jokes that carry across editions: the royal horse ignoring the bell, tracked on a tally, and the market scale that Day 003 resolves.
+
+Use this history to avoid reintroducing the old problems, not as a changelog to extend every time.
+
+## Expanding packs: checklist
+
+Use this checklist for every new edition or any expansion of an existing one.
+
+1. **Read the recent threads first.** Read the last pack and skim the threads you may touch. Note the running jokes, open disputes and named people before writing anything.
+2. **Plan the edition's storylines.** Pick two or three ongoing threads to carry forward and several one-off daily-life posts. Most posts should be ordinary life: market prices, wages, a leaking roof, a lost goat.
+3. **Write threads, not lists.** Substantial posts should have roughly 12–20 comments, with several branches. Short or light posts can have fewer. A thread should contain:
+   - at least one clear disagreement,
+   - at least one tangent that a reader can follow, such as a side question about weights or a complaint about a clerk,
+   - at least one short reaction next to a long reply,
+   - a few replies that answer the specific comment above them, not the post itself.
+4. **Give every voice a different angle.** Match the occupation and location from `people.json` to what the person notices. A ferry keeper talks about the river. A scribe asks for the wording. A porter counts loads and wages. Don't have everyone agree with the poster.
+5. **Keep comment bodies unique.** The validator rejects any repeated line across the archive. Don't write "I agree" or "same here" as a standalone comment. Give each agreement its own reason.
+6. **Use running jokes deliberately.** A joke can recur across editions if it changes each time. The bell tally is a model: the count goes up, and a new person reacts. Don't repeat a joke with no change.
+7. **Reuse people, don't invent handles.** Use handles already in `people.json`. Register a new handle only for a character likely to recur, and give it an occupation, location, group, avatar and bio.
+8. **Continuity beats repetition.** When an earlier post promised a hearing, a count, or a payment, a later post should move it forward or stall it openly. Don't restate the earlier post.
+9. **Let some threads go nowhere.** Some should end with a practical next step, some should stall, and some should stay unresolved.
+10. **Validate, then check the page.** Run `node scripts/validate-content.mjs`. Open the site, go to the new pack's threads by direct `#/t/<slug>` link, and check the sort tabs and the thread's collapse buttons.
+11. **Commit the pack as one change.** Include the pack file, `manifest.json`, and any new people. Don't edit old slugs; if an old thread needs an update, add a reply or a new post instead.
