@@ -955,6 +955,33 @@
       "group": "common",
       "avatar": "•",
       "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+    },
+    {
+      "handle": "@seeker_of_truth",
+      "name": "Aniruddha",
+      "occupation": "Philosophy student",
+      "location": "Mithila",
+      "group": "scholars",
+      "avatar": "🪔",
+      "bio": "A persistent questioner who likes to separate a teaching from the way people use it."
+    },
+    {
+      "handle": "@horse_enthusiast",
+      "name": "Sahadeva",
+      "occupation": "Stable hand",
+      "location": "Matsya",
+      "group": "common",
+      "avatar": "🐎",
+      "bio": "Works around horses and has strong opinions about their temperaments."
+    },
+    {
+      "handle": "@dice_skeptic",
+      "name": "Vardhana",
+      "occupation": "Market accountant",
+      "location": "Hastinapura",
+      "group": "trade",
+      "avatar": "🎲",
+      "bio": "Distrusts games of chance and is unusually attentive to how wagers are recorded."
     }
   ]
 }
