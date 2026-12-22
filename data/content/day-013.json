@@ -1,0 +1,333 @@
+{
+  "id": "day-013",
+  "date": "Day 013",
+  "description": "Festival and season: colour day, a bull that refuses the river, bread lamps for the festival of lamps, a cancelled rain dance, a slow water clock, and the widows' salt argument before the new moon fast.",
+  "headlines": [
+    {
+      "section": "VILLAGES",
+      "title": "Spring colour powder ends up on the council chair and the minute book"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "Cattle-bathing day begins with a bull that will not enter the river"
+    },
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "Lamp festival looms and the potters are making lamps out of bread"
+    },
+    {
+      "section": "WOMEN OF ARYAVARTA",
+      "title": "Hill village rain dance cancelled after the rain arrives early"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Square water clock runs slow and the clerk blames the sun"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Widows of the lane argue over salt during the new moon fast"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day013-001",
+      "slug": "the-spring-colour-day-in-matsya-was-a-mess-of-red-powder-and-someone-threw-it-at-the-council-chair",
+      "community": "r/VillageLife",
+      "user": "@potter_son",
+      "role": "",
+      "group": "common",
+      "title": "The spring colour day in Matsya was a mess of red powder, and someone threw it at the council chair. Honest question: who?",
+      "body": "Every spring the village throws coloured powder on the day of the new moon and nobody stays clean. This year the red went everywhere, including the council chair, which was empty except for the minute book. The minute book is now the colour of an old wound. I was at the back with a bucket and I did not throw anything, I swear, I only carried the bucket.",
+      "score": 356,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@weaver_by_the_river",
+          "body": "The red came from the dye vat behind the lane, and everybody knows the dye maker has a sore arm from throwing it at the wrong people. Ask him whether he meant the chair or the clerk.",
+          "replies": []
+        },
+        {
+          "user": "@dye_maker",
+          "body": "I threw nothing at the chair. My vat was emptied by a boy with a cart, and he was not me, however much my arm aches.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The minute book is ruined and the council will want a new one with the old text copied out by hand. Whoever threw the powder pays for the ink.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "The powder is safe enough for the skin if you wash it off the same day. Do not rub it in your eyes, and do not let the children eat it, however sweet it smells.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "The colour made the chair look like a king at last. Nobody will ever sit on it now without wondering what kind of festival he has been through.",
+          "replies": []
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "The bucket was mine, potter's son, and you are not forgiven for carrying it past my door without pouring any of it on me.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Let the colour be the spring's apology for the flood. The council chair will be washed by the first rain, and so will the minute.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day013-002",
+      "slug": "the-cattle-bathing-day-is-tomorrow-and-the-bull-trainer-says-the-bull-will-not-get-in-the-river-unless-it-is-bribed",
+      "community": "r/VillageLife",
+      "user": "@bull_trainer",
+      "role": "",
+      "group": "common",
+      "title": "Cattle-bathing day is tomorrow. The bull will not go in the river unless it is bribed with jaggery. I need advice.",
+      "body": "On the cattle-bathing day we walk every animal down to the river and wash it while the priest says the verse for milk and strength. Our big bull has stood on the bank for an hour and refused to step in. The herd boys say he wants jaggery. The priest says the bull needs a blessing. I have tried both and the bull has eaten the jaggery and still stood on the bank.",
+      "score": 287,
+      "rank": 2,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@herd_woman",
+          "body": "Walk the bull in after the calves. Bulls are proud and will not follow a calf into the water, but they will follow a cow who is already wet.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "Sell the bull to someone with a better river. The bank is his problem, not yours, and a bull that will not bathe will not pull a cart either.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "The verse is not a bribe. Stand the bull in the water while it is spoken and he will remember the cool more than the sugar.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "My bull was afraid of the river until a crow sat on his back. Find a crow, bull trainer, it is a cheaper blessing than the priest.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The horse went in the river last year on the cattle-bathing day and came out covered in mud and pride. Try a horse, if the bull still will not go.",
+          "replies": []
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "Herd keeper, the crow is not cooperating. Herd woman, the calves are already in and the bull has taken offence at being the last one.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "Build a bank with a ramp, bull trainer. The bull is not refusing the river, he is refusing a steep step that a carpenter should have fixed years ago.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day013-003",
+      "slug": "the-festival-of-lamps-is-coming-and-the-potters-have-run-out-of-clay-so-the-lamps-are-now-made-of-bread",
+      "community": "r/WeirdAryavarta",
+      "user": "@potter_from_matsya",
+      "role": "",
+      "group": "common",
+      "title": "The festival of lamps is coming. The potters have run out of clay. The lamps are now being made of bread.",
+      "body": "Four potter families in the lane have run out of clay after the flood washed the pit away. The festival of lamps is in six days and every home expects a row of clay lamps on the step. We have begun making lamps out of dough, shaped by hand, baked in the bread oven, and oiled. They burn for an hour and smell wonderful. I do not think the gods were consulted.",
+      "score": 341,
+      "rank": 3,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@temple_cook",
+          "body": "Bread lamps are a disgrace to the festival, and they will be eaten by the mice before the first night. Do not put bread on the step where the gods are waiting.",
+          "replies": []
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "I have been baking for the lane for two years and nobody has ever complained about the bread. The lamps are a fine idea. Put them on the roof where the mice cannot reach.",
+          "replies": []
+        },
+        {
+          "user": "@midwife_matsya",
+          "body": "Bread that has been oiled will smoke if the wick is too big. Keep the flame small and watch the step, not the sky.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "The bread lamps need flour, and the flour is already sold to the market. Pay me in lamps and I will bake you enough to light the whole lane.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "My daughter wants the bread lamp because it smells of home. I will let her have one, and I will let the mice have the rest.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A lamp that is eaten is a lamp that was never lit. The festival is about the light, not the material, and I will argue that with any potter who likes.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Seeker, I have argued with you about the lamp for three seasons. This year the lamp is bread, and you can eat it while you argue.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day013-004",
+      "slug": "the-rain-dance-at-the-hill-village-was-cancelled-because-the-rain-came-early-and-the-dancers-are-furious",
+      "community": "r/WomenOfAryavarta",
+      "user": "@dancer",
+      "role": "",
+      "group": "women",
+      "title": "The rain dance at the hill village was cancelled because the rain came early. The dancers are furious at the rain.",
+      "body": "We had rehearsed the rain dance for a month. The village asked for a storm and the sky obliged on the morning of the performance, so the drums were put away and the dancers were sent home wet. The priest says the rain heard us and answered too quickly. The dancers say the rain has no manners and we would like an apology in the form of a second performance.",
+      "score": 264,
+      "rank": 4,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@midwife_matsya",
+          "body": "The rain came early because it was tired of waiting for the drums. You should have danced in the morning, not in the evening when everybody is at the well.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "A rain dance is not a contract. If the rain comes, you dance in it, and if the rain does not come, you dance in the mud, and either way the seeds are in the ground.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "The rain's early arrival was a question. The dancers were supposed to answer it with their feet, and instead they went home wet and sulking.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "We needed the rain for the millet and it came, which is what the dance is for. The dancers can complain to the priest, not to me.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "The drums were already wet when the dancers arrived. I have a cracked drum skin that will not forgive this rain.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Drum player, your skin is the least of the problems. Dancing in the rain is the performance, and we were robbed of the audience who never came out.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "I will say the second performance at the next new moon, and the rain may come or not. I will not promise the drums will be dry.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day013-005",
+      "slug": "the-water-clock-at-the-square-has-been-running-slow-since-the-flood-and-the-clerk-blames-the-sun",
+      "community": "r/WeirdAryavarta",
+      "user": "@market_watch",
+      "role": "",
+      "group": "common",
+      "title": "The water clock in the square has run slow since the flood. The clerk blames the sun. The sun has not commented.",
+      "body": "The square water clock has been losing an hour a day since the flood. The clerk says it is the sun that has grown lazy and runs behind the bowl. The bowl has been cleaned, the spout unblocked, and the float replaced with a new cork. The clock still runs slow, and the market is now arriving late to every bargain it has ever made.",
+      "score": 198,
+      "rank": 5,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@copper_worker",
+          "body": "The float is heavy on the north side. Shave a sliver off the cork and the bowl will drip in step. I have fixed two of these clocks for the Matsya guild.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "The bowl's base is cracked. Water leaks out in the night and the clock forgets how many hours it has counted. Put a new base in it and forget the sun.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "I have weighed the water in the bowl every morning for a week. It is lighter by the same measure each day. The clock is not lazy, it is thirsty.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The clerk will not sign a bargain made by a late clock. Tell the traders to come on the morning bell, not on the water.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "Clerk, nobody comes on the morning bell, they come when the bowl says. You have made the market a slave to a leaking pot.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Blame the sun if you like, but the shadow on the north wall says the clock is an hour fast in the evening. Somebody has been resetting it by hand.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "Then the clock is a liar with a hand on the spout. Check the hand, not the bowl.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day013-006",
+      "slug": "the-new-moon-fast-is-two-days-away-and-the-widows-of-the-lane-are-arguing-about-whether-the-fast-includes-salt",
+      "community": "r/Dharma",
+      "user": "@widow_weaver",
+      "role": "",
+      "group": "women",
+      "title": "The new moon fast is two days away. The widows of the lane are arguing about whether it includes salt. I am asking the scholars.",
+      "body": "Our lane has kept the new moon fast since before the flood, when the old women took only water and one bitter leaf. This year the young widows want to add salt to the broth, and the old widows say it is a sin. The priest is away at the hill shrine. I want the scholars to tell us what the verse says before we start shouting at each other across the wall.",
+      "score": 312,
+      "rank": 6,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@gurukul_teacher",
+          "body": "The verse names water and the single leaf. It does not name salt, so the salt is a custom added later, and custom is allowed to change if the widows agree.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Salt is a question of the body. A fast that breaks the body is not a fast, it is a fever. Eat a little salt and you will still honour the moon.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "We have eaten only water for the moon for fifty years. Let the young ones eat their salt if they are hungry, but do not call it the old way.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "The salt is not forbidden in the text, but the text was written by people who did not have to fast while nursing a child. Read it with the children in mind.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "Salt in small amounts keeps the blood moving. A widow who faints in the lane will not keep any moon at all, so add the pinch and stop arguing.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "Herbalist, I know your pinch. My neighbour says it is a sin and I say it is a remedy, and we have not spoken since the flood.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "The scholars cannot agree, so the widows must. Put the salt in a separate bowl and let each woman choose whether to touch it.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}

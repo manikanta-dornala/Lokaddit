@@ -193,3 +193,4 @@ Pacing: one pack per commit. Do not edit published packs to fit new ones.
 - **Any myth or legend is fine.** Borrow story arcs freely from mythology, folklore and epic, as long as the people in them are legendary, not alive today.
 - **Stories can be as elaborate as the pack needs.** Legends, superstitions, quirks, events and long threads are all in scope.
 - **No real-world instructions.** Do not write recipes, procedures or formulas that could be used for real harm, including spell ingredients and steps. Present folk belief as argument, rumour and fee disputes, not as working procedure.
+- **Cover the whole life of the setting.** Each pack should include at least one festival or seasonal rite, one religious or ritual matter, one period tool or craft problem (plough, kiln, water clock, loom, bronze casting, lamp), and some casual, unguarded chatter between people who know each other.
