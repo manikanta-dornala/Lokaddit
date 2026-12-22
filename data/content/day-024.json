@@ -1,0 +1,205 @@
+{
+  "id": "day-024",
+  "date": "Day 024",
+  "description": "A village school debates who may sit inside; a supposed spirit bargain is challenged by a woodcutter; a coastal shipment arrives damaged; and a washer's lost cloth becomes a neighbourhood mystery.",
+  "headlines": [
+    {
+      "section": "r/WomenOfAryavarta",
+      "title": "The village school has room for six more learners, but the elders say the new places must go to boys from landholding households."
+    },
+    {
+      "section": "r/MantraAndMaya",
+      "title": "A woodcutter says a yaksha demanded a bargain at the old grove. He returned with all his tools and no memory of the path."
+    },
+    {
+      "section": "r/TradeRoutes",
+      "title": "The coastal shipment arrived with salt water inside two sealed grain jars. The carrier says the jars were already cracked."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "A blue cloth vanished from the ghat, and four households have accused one another before asking whether the river carried it away."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day024-001",
+      "slug": "village-school-door-and-who-may-enter",
+      "community": "r/WomenOfAryavarta",
+      "user": "@village_teacher",
+      "role": "Teacher · Matsya villages",
+      "group": "scholars",
+      "title": "The village school has room for six more learners, but the elders say the new places must go to boys from landholding households.",
+      "body": "The school was built with grain contributions from many homes. A potter's daughter and a fisherman's son have both asked to attend. The elders say the teacher should not change the old arrangement without permission. I have asked them to explain why the old arrangement should govern a school that the whole village helped build.",
+      "score": 532,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@mithila_reader",
+          "body": "A contribution does not buy a child's right to learn, but it does make the exclusion harder to defend.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The elders worry that six places will become twenty and there is no room or teacher for that.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Then debate the number of places and the teacher's capacity. Do not disguise a restriction as a rule of nature.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "My daughter can count kiln loads better than the clerk who rejected her.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "Two places will open next month, one for each child. The elders have not agreed to more.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A narrow opening is still an opening. Keep asking who controls the door.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day024-002",
+      "slug": "woodcutter-says-yaksha-demanded-a-bargain",
+      "community": "r/MantraAndMaya",
+      "user": "@forest_gatherer",
+      "role": "Forest gatherer · Nishada lands",
+      "group": "forest",
+      "title": "A woodcutter says a yaksha demanded a bargain at the old grove. He returned with all his tools and no memory of the path.",
+      "body": "He says a voice asked him to leave the iron axe beneath a tree and take a different path home. He refused, then heard his own name from the stream. His companions found him at the edge of the grove after sunset. They say he was missing for less than an hour; he insists the moon had crossed the sky. I know the grove, and I will not call him a liar. I also will not lead a crowd there.",
+      "score": 485,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@forest_storyteller",
+          "body": "The old tale says a yaksha may test whether a traveller respects a place that is not his.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "The path bends behind the rocks. A person can walk in circles there without noticing.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A strange encounter deserves a careful account, not a parade of people hoping to repeat it.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I have heard similar stories from three travellers. Each one came to my stall afterward.",
+          "replies": []
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "The woodcutter has left the axe at home and will not return to the grove. That is enough for now.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "The story may be true, mistaken or incomplete. None of those possibilities grants anyone a right to exploit his fear.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day024-003",
+      "slug": "coastal-cargo-arrives-with-salt-water-damage",
+      "community": "r/TradeRoutes",
+      "user": "@dwaraka_shipping",
+      "role": "Ship-owner · Dwaraka",
+      "group": "trade",
+      "title": "The coastal shipment arrived with salt water inside two sealed grain jars. The carrier says the jars were already cracked.",
+      "body": "The outer seals were intact when the cargo left the harbour. At the inland stop, the jars were wet beneath the straw. The crew says rough water shifted the load; the buyers say the packing was careless. We will replace the spoiled grain, but I want the next contract to say who bears the loss when a jar breaks between ports.",
+      "score": 438,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "A sealed lid does not prove a sound vessel. The crack may have been hidden under the rim.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "If the carrier replaces every damaged jar, the price will rise for everyone.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Show me the fragments before blaming the firing. A hairline crack can be invisible when dry.",
+          "replies": []
+        },
+        {
+          "user": "@caravan_accountant",
+          "body": "The contract should record the condition at loading and unloading. Otherwise every loss becomes an argument.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The buyer and carrier will share this loss. Future cargo will be inspected by a potter at both ends.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "And please keep wet grain out of the sleeping room. The smell has reached the road.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day024-004",
+      "slug": "missing-blue-cloth-at-the-ghat",
+      "community": "r/VillageLife",
+      "user": "@washer_at_ghat",
+      "role": "Washer · Yamuna ghat",
+      "group": "common",
+      "title": "A blue cloth vanished from the ghat, and four households have accused one another before asking whether the river carried it away.",
+      "body": "The cloth was laid on a flat stone while I washed the rest. When I returned, it was gone. There was a strong current after midday. One neighbour says she saw a boy carrying it; the boy says he was carrying reeds. I am asking for the cloth back, not a confession invented to satisfy the lane.",
+      "score": 391,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@fisher_woman",
+          "body": "A piece of blue cloth was caught on the downstream reeds. I thought it was abandoned.",
+          "replies": []
+        },
+        {
+          "user": "@reed_cutter",
+          "body": "I pulled it free and left it on the upper bank. It may have blown away again.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "The boy was carrying reeds. I watched him sell them at the market.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "Found it on the upper bank, torn at one edge. Thank you for looking before accusing.",
+          "replies": []
+        },
+        {
+          "user": "@wood_carver",
+          "body": "I can mend the tear, but the colour may not match after washing.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The river has returned the cloth and kept the gossip.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
