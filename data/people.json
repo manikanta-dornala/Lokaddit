@@ -1009,6 +1009,42 @@
       "group": "trade",
       "avatar": "✂️",
       "bio": "Shaves the men of the Matsya market on Tuesdays and hears everything. Shares nothing, though a pointed remark will usually slip out with the lather."
+    },
+    {
+      "handle": "@vasudeva_krishna",
+      "name": "Krishna",
+      "occupation": "Yadava prince and envoy",
+      "location": "Dwaraka",
+      "group": "royalty",
+      "avatar": "🦚",
+      "bio": "A perceptive Yadava leader whose humour often conceals a serious question; moves between public counsel and private obligations."
+    },
+    {
+      "handle": "@partha_arjuna",
+      "name": "Arjuna",
+      "occupation": "Pandava prince and archer",
+      "location": "Indraprastha",
+      "group": "royalty",
+      "avatar": "🏹",
+      "bio": "An accomplished archer who is exacting about practice, equipment and the responsibilities that come with skill."
+    },
+    {
+      "handle": "@suyodhana_kuru",
+      "name": "Duryodhana",
+      "occupation": "Kuru prince",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "👑",
+      "bio": "A forceful Kuru prince who believes authority must be exercised openly and that his branch of the family is routinely judged unfairly."
+    },
+    {
+      "handle": "@gangeya_bhishma",
+      "name": "Bhishma",
+      "occupation": "Kuru elder and regent",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "🛡",
+      "bio": "An elder statesman whose public interventions carry the weight of long service, old vows and unresolved family obligations."
     }
   ]
 }
