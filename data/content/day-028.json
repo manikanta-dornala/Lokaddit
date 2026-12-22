@@ -1,0 +1,205 @@
+{
+  "id": "day-028",
+  "date": "Day 028",
+  "description": "A cattle disease rumour spreads faster than the facts; a temple bell rings without a rope; a dice game causes a household dispute; and a forest path is reopened after a frightening encounter.",
+  "headlines": [
+    {
+      "section": "r/VillageLife",
+      "title": "A rumour says cattle are falling ill near the western pasture. I have seen no sick animals there, but buyers have stopped coming."
+    },
+    {
+      "section": "r/WeirdAryavarta",
+      "title": "The temple bell rang once before dawn. The rope was hanging still and the shrine was locked."
+    },
+    {
+      "section": "r/Dharma",
+      "title": "My cousin lost the household grain in a dice game and says the wager was fair because he agreed to it."
+    },
+    {
+      "section": "r/ForestLife",
+      "title": "The bamboo path is open again. The hunters found the source of the voice that frightened the children."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day028-001",
+      "slug": "rumour-of-cattle-fever-spreads-through-market",
+      "community": "r/VillageLife",
+      "user": "@herd_keeper",
+      "role": "Cowherd · Vrindavana outskirts",
+      "group": "common",
+      "title": "A rumour says cattle are falling ill near the western pasture. I have seen no sick animals there, but buyers have stopped coming.",
+      "body": "One trader repeated a story from a settlement two days away. By noon, people were refusing milk from every herd in our district. The village healer has examined three animals and found no sign of the illness. We should warn people when there is a real danger, but a rumour can ruin a household before anyone checks the pasture.",
+      "score": 464,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@village_healer",
+          "body": "The three animals are healthy. I have asked the western herders to report any change immediately.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "I stopped buying because the story came from a driver I trust. I should have asked where he saw the animals.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "My milk was refused at the market today. Who will pay for that loss?",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "The market clerk can post the healer's examination so buyers have something better than whispers.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "The notice is up. The trader has resumed buying from the western pasture.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A healthy cow should not need a royal proclamation to sell her milk.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day028-002",
+      "slug": "temple-bell-rang-without-anyone-pulling-rope",
+      "community": "r/WeirdAryavarta",
+      "user": "@bell_ringer",
+      "role": "Stable bell keeper · Hastinapura stables",
+      "group": "common",
+      "title": "The temple bell rang once before dawn. The rope was hanging still and the shrine was locked.",
+      "body": "The keeper heard it from the courtyard. I was on the outer path and heard the same sound. The bell is large enough that a strong gust might move it, but there was no wind. A guard says he saw a shadow near the roof. I checked the rope and the beam; neither is damaged. I do not want another week of people asking whether the bell has chosen a new keeper.",
+      "score": 417,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@shrine_keeper",
+          "body": "I was inside the shrine. The bell sounded once, and the flame did not move.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "A bird could have landed on the beam. Some birds are heavier than they look.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "A bell can ring for many reasons. The interesting part is that three witnesses agree on the hour.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Did anyone inspect the roof before calling it a shadow? A loose tile can move at dawn.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The carpenter found a cracked support above the bell. It has been repaired. The sound remains unexplained.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The bell has returned to silence. Its replacement keeper may be disappointed.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day028-003",
+      "slug": "dice-game-winnings-and-household-grain",
+      "community": "r/Dharma",
+      "user": "@dice_skeptic",
+      "role": "Market accountant · Hastinapura",
+      "group": "scholars",
+      "title": "My cousin lost the household grain in a dice game and says the wager was fair because he agreed to it.",
+      "body": "The grain belonged to three households, not just his. The winner says the game was witnessed and the wager was spoken aloud. The elders are arguing over whether a spoken agreement can bind people who were never asked. I think the grain should be returned, and my cousin should answer for the risk he took with other people's food.",
+      "score": 370,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@gargi_discusses",
+          "body": "Consent cannot be borrowed from people who were absent.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "The winner may have followed the rules of the game and still have no rightful claim to another household's grain.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "If the cousin gambled shared grain, he owes the households, not the winner.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "A public hearing should establish ownership before discussing the wager. The grain is not his to pledge.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "The elders have ordered the grain returned. My cousin must work the harvest store until the loss is repaid.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "May he discover that counting sacks is less exciting than counting dice.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day028-004",
+      "slug": "path-reopened-after-night-voice-at-bamboo-grove",
+      "community": "r/ForestLife",
+      "user": "@forest_dweller",
+      "role": "Forest community householder · Nishada lands",
+      "group": "forest",
+      "title": "The bamboo path is open again. The hunters found the source of the voice that frightened the children.",
+      "body": "A hollow branch had split above the path and made a low sound whenever the wind crossed the ridge. The branch has been cut down. One child still says a voice called her by name, and I will not tell her she imagined it. The elders have agreed that children travel in pairs until they feel safe again.",
+      "score": 323,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@forest_hunter",
+          "body": "The branch was hollow all the way through. It made a sound like a person speaking from behind a wall.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "A frightening sound can become a spirit in a child's mind before anyone finds the tree.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "The children have started taking the longer path together. Their mothers are relieved.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "Do not make the child prove what she heard. The path is safe now; that is the useful result.",
+          "replies": []
+        },
+        {
+          "user": "@forest_dweller",
+          "body": "The branch is being kept beside the meeting place so people can hear the sound in daylight.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I would rather hear it in daylight too.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
