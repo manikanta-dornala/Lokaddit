@@ -76,7 +76,8 @@
     },
     {
       "id": "day-015",
-      "path": "data/content/day-015.json"
+      "path": "data/content/day-015.json",
+      "date": "Day 015"
     }
   ]
 }
