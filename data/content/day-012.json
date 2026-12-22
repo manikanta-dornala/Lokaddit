@@ -36,8 +36,8 @@
       "user": "@market_clerk",
       "role": "",
       "group": "trade",
-      "title": "The rain god was asked to pay for the flood damage. The clerk has sent the invoice to the sky.",
-      "body": "After the flood the council voted that the rain had caused the damage and the rain should cover it. The clerk drafted a demand, gave it a file number, and left it at the shrine. The shrine priest says the god does not read paper. The clerk says that is what the procedure is for: a demand that is not answered is still on the record.",
+      "title": "The rain god was asked to pay for the flood damage. The clerk has sent the palm-leaf demand to the sky.",
+      "body": "After the flood the council voted that the rain had caused the damage and the rain should cover it. The clerk drafted a demand, marked it in the council's palm-leaf record, and left it at the shrine. The shrine priest says the god does not read paper. The clerk says that is what the procedure is for: a demand that is not answered is still on the record.",
       "score": 301,
       "rank": 1,
       "time": "Today · morning",
@@ -54,12 +54,12 @@
         },
         {
           "user": "@village_carpenter",
-          "body": "The rain god owes the carpenters for three months of work. Add our wages to the invoice or do not send it at all.",
+          "body": "The rain god owes the carpenters for three months of work. Add our wages to the demand or do not send it at all.",
           "replies": []
         },
         {
           "user": "@skeptic_arya",
-          "body": "A demand against a force of nature is not a claim, it is a prayer with a file number. Either fix the procedure or stop calling it a procedure.",
+          "body": "A demand against a force of nature is not a claim, it is a prayer with a record mark. Either fix the procedure or stop calling it a procedure.",
           "replies": []
         },
         {
@@ -137,7 +137,7 @@
       "role": "",
       "group": "women",
       "title": "A fisherman caught a fish that speaks only to hungry people. He is selling tickets to hear it.",
-      "body": "The net came up with a silver fish the length of a forearm and a mouth that moved. The fisherman says it only speaks to people who have not eaten that day. He has put a bench by the ghat and sold forty tickets at a copper each. Those who have eaten hear nothing. Those who are hungry hear a long list of advice about their own debts.",
+      "body": "The net came up with a silver fish the length of a forearm and a mouth that moved. The fisherman says it only speaks to people who have not eaten that day. He has put a bench by the ghat and charged one copper for each of the forty listeners. Those who have eaten hear nothing. Those who are hungry hear a long list of advice about their own debts.",
       "score": 321,
       "rank": 3,
       "time": "Today · afternoon",
@@ -154,7 +154,7 @@
         },
         {
           "user": "@small_lender",
-          "body": "I bought a ticket and the fish told me to forgive a debt. I have not told the fisherman which debt, so I suppose the fish is a fine teacher.",
+          "body": "I paid a copper to listen and the fish told me to forgive a debt. I have not told the fisherman which debt, so I suppose the fish is a fine teacher.",
           "replies": []
         },
         {
