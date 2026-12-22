@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250">
+  <title>Yamuna Ferry Toll Noticeboard with Garland Blocking End Date</title>
+  <rect width="600" height="250" rx="12" fill="#18242e"/>
+  <!-- Wooden board -->
+  <rect x="44" y="28" width="512" height="194" rx="8" fill="#5e432d" stroke="#8a6544" stroke-width="6"/>
+  <rect x="60" y="42" width="480" height="166" rx="4" fill="#2c3734"/>
+
+  <text x="300" y="74" text-anchor="middle" fill="#f3ecd9" font-family="Georgia, serif" font-size="18" font-weight="bold">YAMUNA CROSSING · EXTRA CART LEVY</text>
+  <line x1="88" y1="86" x2="512" y2="86" stroke="#62756f" stroke-width="1.5"/>
+
+  <text x="96" y="118" fill="#cbd8d3" font-family="ui-monospace, monospace" font-size="14">EXTRA COLLECTED:</text>
+  <text x="504" y="118" text-anchor="end" fill="#8be0a4" font-family="ui-monospace, monospace" font-size="14" font-weight="bold">MORE THAN EXPECTED</text>
+
+  <text x="96" y="148" fill="#cbd8d3" font-family="ui-monospace, monospace" font-size="14">MASONS PRESENT:</text>
+  <text x="504" y="148" text-anchor="end" fill="#f4d483" font-family="ui-monospace, monospace" font-size="14" font-weight="bold">2 (MUD: 1, TIMBER CART: 0)</text>
+
+  <text x="96" y="182" fill="#cbd8d3" font-family="ui-monospace, monospace" font-size="14">LEVY ENDS ON:</text>
+  <rect x="292" y="164" width="212" height="26" rx="4" fill="#1e2724" stroke="#62756f" stroke-dasharray="4 3"/>
+  <text x="398" y="182" text-anchor="middle" fill="#7c8f88" font-family="ui-monospace, monospace" font-size="12">[BLANK SPACE]</text>
+
+  <!-- Swaying marigold garland covering the blank completion date -->
+  <g transform="translate(398, 160)">
+    <animateTransform attributeName="transform" type="rotate" values="-2 0 0; 2.5 0 0; -2 0 0" dur="3.4s" repeatCount="indefinite" additive="sum"/>
+    <path d="M-98,4 Q0,38 98,4" fill="none" stroke="#4f8048" stroke-width="3"/>
+    <circle cx="-80" cy="11" r="8" fill="#f28c28"/>
+    <circle cx="-60" cy="17" r="9" fill="#f6b93b"/>
+    <circle cx="-40" cy="21" r="8" fill="#e55039"/>
+    <circle cx="-20" cy="24" r="9" fill="#f28c28"/>
+    <circle cx="0" cy="25" r="9.5" fill="#f6b93b"/>
+    <circle cx="20" cy="24" r="9" fill="#e55039"/>
+    <circle cx="40" cy="21" r="8" fill="#f28c28"/>
+    <circle cx="60" cy="17" r="9" fill="#f6b93b"/>
+    <circle cx="80" cy="11" r="8" fill="#e55039"/>
+  </g>
+</svg>

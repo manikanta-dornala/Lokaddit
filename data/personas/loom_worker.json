@@ -1,0 +1,36 @@
+{
+  "handle": "@loom_worker",
+  "tier": "recurring",
+  "voice": "Sharp, organized, fed up with gatekeeping dressed up as tradition. Keeps receipts.",
+  "speech_habits": [
+    "turns vague guild promises into concrete inspection dates",
+    "short pointed rebuttals"
+  ],
+  "emoji_profile": {
+    "frequency": "rare",
+    "palette": [
+      "🧵",
+      "🔒"
+    ],
+    "note": "Occasionally uses the lock or thread emoji to mock guild secrecy."
+  },
+  "art_style": "palm-leaf-sketch",
+  "blind_spots": [
+    "occasionally assumes all senior weavers act in bad faith"
+  ],
+  "pet_peeves": [
+    "locked chests",
+    "unwritten rules",
+    "elders taking the pattern book home"
+  ],
+  "never_says": [
+    "we trust the master completely"
+  ],
+  "relationships": {
+    "@weaver_master": "Respects the craft, won't accept opaque rules.",
+    "@scribe_wife": "Grateful ally on written ownership registers."
+  },
+  "memory": [
+    "Three apprentices signed the pattern-book request on Day 032; joint inspection set for next market day."
+  ]
+}

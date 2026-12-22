@@ -148,13 +148,15 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-The repository currently contains 32 ordered content packs. Keep this section current when adding future editions.
+The repository currently contains 33 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–032 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 32 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Packs.** Days 001–033 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 33 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Personas & writer's room.** `data/personas/<handle>.json` holds agent-only voice/emoji/blind-spot/memory sheets for all 120 inhabitants (never fetched by the browser). See `data/personas/_schema.md`. Use `node scripts/build-dossier.mjs @handle` to compile a live dossier from recent history before spawning subagent writers.
+- **Media (ASCII & SVG motion art).** Posts and comments accept an optional `media` object (`type: "ascii" | "svg"`, `alt`, optional `caption`, `badge`, `style: "palm-leaf" | "slate" | "chalk" | "stamp"`). External SVGs live under `data/media/day-NNN/`, render via sandboxed `<img>` tags (safe SMIL animations allowed, zero `<script>`/`on*`/`foreignObject`/external URLs), and are cached cache-first by `sw.js`.
 - **Lore tracking.** `data/chronology.json` records the archive's provisional epic position and event states; `data/legends.json` tracks wider epic figures and story cycles. Consult both before introducing legendary characters or advancing major events. Update the ledgers when a published edition materially changes continuity.
 - **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/people` (optional `/<group>`), `#/u/<handle>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
-- **Interface.** Three columns on desktop, a mobile Communities drawer with the complete subreddit list, plus a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), edition-aware timestamps, headline links to their threads, and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
-- **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
+- **Interface.** Three columns on desktop, a mobile Communities drawer with the complete subreddit list, plus a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), edition-aware timestamps, headline links to their threads, framed ASCII/SVG media, and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
+- **Recurring people.** `@bell_ringer` (stable bell keeper, tally now at 23 straight refusals) and `@scale_keeper` (market scale keeper) are registered in `people.json`. `@gangeya_bhishma` debuted on Day 033.
 
 ## Expanding packs: checklist
 

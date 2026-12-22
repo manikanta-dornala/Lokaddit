@@ -25,6 +25,65 @@ let commentCount = 0;
 let maxDepth = 0;
 const bodySeen = new Map();
 
+const ALLOWED_ART_STYLES = new Set(["palm-leaf", "slate", "chalk", "stamp"]);
+let mediaCount = 0;
+
+function validateMedia(media, label) {
+  if (media === undefined || media === null) return;
+  if (typeof media !== "object" || Array.isArray(media)) {
+    fail(label + ": media must be an object");
+    return;
+  }
+  mediaCount++;
+  if (media.type !== "ascii" && media.type !== "svg") {
+    fail(label + ": media.type must be 'ascii' or 'svg'");
+    return;
+  }
+  if (typeof media.alt !== "string" || !media.alt.trim()) {
+    fail(label + ": media.alt must be a non-empty accessible description");
+  }
+  if (media.style !== undefined && !ALLOWED_ART_STYLES.has(media.style)) {
+    fail(label + ": invalid media.style '" + media.style + "'");
+  }
+  if (media.type === "ascii") {
+    if (typeof media.text !== "string" || !media.text.trim()) {
+      fail(label + ": ascii media requires non-empty text");
+      return;
+    }
+    const lines = media.text.split(/\r?\n/);
+    if (lines.length > 30) fail(label + ": ascii art exceeds 30 lines (" + lines.length + ")");
+    const widest = Math.max(...lines.map((l) => [...l].length));
+    if (widest > 64) fail(label + ": ascii art exceeds 64 characters wide (" + widest + ")");
+    return;
+  }
+  if (typeof media.src !== "string" || !media.src.startsWith("data/media/") || media.src.includes("..")) {
+    fail(label + ": svg media.src must be a safe path under data/media/");
+    return;
+  }
+  const fullPath = path.resolve(root, media.src);
+  const mediaRoot = path.resolve(root, "data/media");
+  if (!fullPath.startsWith(mediaRoot + path.sep) || !fs.existsSync(fullPath)) {
+    fail(label + ": svg file not found: " + media.src);
+    return;
+  }
+  const stat = fs.statSync(fullPath);
+  if (stat.size > 24576) fail(label + ": svg exceeds 24 KB limit (" + stat.size + " bytes): " + media.src);
+  const svg = fs.readFileSync(fullPath, "utf8");
+  if (!/<svg[\s>]/i.test(svg) || !/viewBox=/i.test(svg)) {
+    fail(label + ": svg must contain <svg> and viewBox: " + media.src);
+  }
+  if (/<script[\s>]/i.test(svg)) fail(label + ": svg contains forbidden <script>: " + media.src);
+  if (/<foreignObject[\s>]/i.test(svg)) fail(label + ": svg contains forbidden <foreignObject>: " + media.src);
+  if (/\son[a-z]+\s*=/i.test(svg)) fail(label + ": svg contains forbidden event handler attribute: " + media.src);
+  if (/javascript:/i.test(svg)) fail(label + ": svg contains forbidden javascript: URI: " + media.src);
+  const urls = svg.match(/https?:\/\/[^\s"'<>)]+/gi) || [];
+  for (const url of urls) {
+    if (!/^https?:\/\/www\.w3\.org\/(2000\/svg|1999\/xlink)\b/i.test(url)) {
+      fail(label + ": svg contains forbidden external URL (" + url + "): " + media.src);
+    }
+  }
+}
+
 function visitComments(comments, postId, depth = 1) {
   if (!Array.isArray(comments)) {
     fail(postId + ": thread/replies must be arrays");
@@ -47,6 +106,7 @@ function visitComments(comments, postId, depth = 1) {
     if (typeof item.body !== "string" || !item.body.trim()) fail(postId + ": empty comment body");
     else if (bodySeen.has(item.body)) fail(postId + ": comment body repeats " + bodySeen.get(item.body) + ": " + item.body.slice(0, 60));
     else bodySeen.set(item.body, postId);
+    if (item.media !== undefined) validateMedia(item.media, postId + " comment by " + item.user);
     if (item.replies !== undefined) visitComments(item.replies, postId, depth + 1);
   }
 }
@@ -77,6 +137,7 @@ for (const entry of packEntries) {
     if (!communities.has(post.community)) fail(label + ": unknown community " + post.community);
     if (!handles.has(post.user)) fail(label + ": unknown post author " + post.user);
     if (!post.title || !post.body) fail(label + ": missing title or body");
+    if (post.media !== undefined) validateMedia(post.media, label);
     visitComments(post.thread || [], label);
   }
 }
@@ -85,6 +146,7 @@ console.log("Vasuddit archive check");
 console.log("- " + packEntries.length + " packs");
 console.log("- " + postCount + " posts");
 console.log("- " + commentCount + " comments/replies");
+console.log("- " + mediaCount + " media items (SVG/ASCII)");
 console.log("- " + people.length + " registered inhabitants");
 console.log("- deepest reply chain: " + maxDepth);
 if (errors.length) {

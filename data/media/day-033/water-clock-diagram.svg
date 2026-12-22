@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290">
+  <title>Water Clock Diagnosis: Blaming the Sun vs a Blocked Spout</title>
+  <rect width="600" height="290" rx="12" fill="#f3ebd3"/>
+  <rect x="12" y="12" width="576" height="266" rx="8" fill="none" stroke="#b59d6d" stroke-width="2"/>
+
+  <text x="300" y="42" text-anchor="middle" fill="#3a2c1a" font-family="Georgia, serif" font-size="18" font-weight="bold">WHY YOUR WATER CLOCK IS "RUNNING SLOW"</text>
+  <line x1="298" y1="62" x2="298" y2="256" stroke="#c8b489" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- Left panel: The Sun -->
+  <g transform="translate(152, 146)">
+    <text x="0" y="-66" text-anchor="middle" fill="#7a5428" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="bold" letter-spacing="1">WHAT THE BUYER BLAMES</text>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
+      <line x1="0" y1="-50" x2="0" y2="-38" stroke="#c97b2b" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="0" y1="38" x2="0" y2="50" stroke="#c97b2b" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="-50" y1="0" x2="-38" y2="0" stroke="#c97b2b" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="38" y1="0" x2="50" y2="0" stroke="#c97b2b" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="-35" y1="-35" x2="-27" y2="-27" stroke="#c97b2b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="27" y1="27" x2="35" y2="35" stroke="#c97b2b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="35" y1="-35" x2="27" y2="-27" stroke="#c97b2b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="-27" y1="27" x2="-35" y2="35" stroke="#c97b2b" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <circle cx="0" cy="0" r="28" fill="#e6a13b" stroke="#9e5e18" stroke-width="2.5"/>
+    <circle cx="-9" cy="-4" r="2.5" fill="#4f3314"/>
+    <circle cx="9" cy="-4" r="2.5" fill="#4f3314"/>
+    <path d="M-8,8 Q0,14 8,8" fill="none" stroke="#4f3314" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="0" y="82" text-anchor="middle" fill="#4f3b22" font-family="Georgia, serif" font-size="14">"Noon is late again."</text>
+    <text x="0" y="101" text-anchor="middle" fill="#7c6343" font-family="ui-sans-serif, sans-serif" font-size="11.5">(The sun has never missed a shift.)</text>
+  </g>
+
+  <!-- Right panel: Copper vessel dripping slowly -->
+  <g transform="translate(446, 142)">
+    <text x="0" y="-62" text-anchor="middle" fill="#0b7285" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="bold" letter-spacing="1">THE ACTUAL PROBLEM</text>
+    <!-- Upper bronze bowl -->
+    <path d="M-46,-36 L46,-36 L34,6 Q0,18 -34,6 Z" fill="#b87333" stroke="#6b3e19" stroke-width="2.2"/>
+    <ellipse cx="0" cy="-36" rx="46" ry="9" fill="#5da9be" stroke="#6b3e19" stroke-width="2"/>
+    <!-- Tiny pebble blocking hole -->
+    <circle cx="2" cy="10" r="4" fill="#3b3630"/>
+    <path d="M18,12 L48,18" stroke="#8b2e24" stroke-width="1.5"/>
+    <text x="52" y="22" fill="#8b2e24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="bold">tiny pebble</text>
+    <!-- Animated water drop -->
+    <ellipse cx="0" cy="18" rx="3.2" ry="4.5" fill="#1e88a8">
+      <animate attributeName="cy" values="18;54" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="1.8s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- Lower catch bowl -->
+    <path d="M-50,44 L50,44 L38,72 L-38,72 Z" fill="#d9c6a3" stroke="#6b3e19" stroke-width="2"/>
+    <ellipse cx="0" cy="58" rx="36" ry="5" fill="#5da9be">
+      <animate attributeName="rx" values="34;37;34" dur="1.8s" repeatCount="indefinite"/>
+    </ellipse>
+    <text x="0" y="96" text-anchor="middle" fill="#3a2c1a" font-family="Georgia, serif" font-size="13.5">Plus someone parked it in shade.</text>
+    <text x="0" y="114" text-anchor="middle" fill="#7c6343" font-family="ui-monospace, monospace" font-size="11">— @copper_worker, Panchala</text>
+  </g>
+</svg>

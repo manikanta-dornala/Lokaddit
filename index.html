@@ -190,6 +190,27 @@ p{margin:0}
 .search-people a{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 11px 5px 7px;font-size:13px;box-shadow:var(--shadow)}
 .search-people a:hover{border-color:var(--accent)}
 
+/* media: ASCII sketches & sandboxed SVG/motion art */
+.art-frame{margin:10px 0 6px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#f5efe0;color:#272017}
+.art-frame.art-slate{background:#18242e;color:#e6eef4;border-color:#2b3d4c}
+.art-frame.art-chalk{background:#23302b;color:#f3f5ef;border-color:#354740}
+.art-frame.art-stamp{background:#f7ece4;color:#4a2318;border-color:#dfc3b4}
+.art-frame.art-palm-leaf{background:#f3ebd3;color:#2b2316;border-color:#d5c59c}
+:root[data-theme="dark"] .art-frame.art-palm-leaf{border-color:#6d6044}
+:root[data-theme="dark"] .art-frame.art-stamp{border-color:#6f4f42}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .art-frame.art-palm-leaf{border-color:#6d6044}
+  :root:not([data-theme="light"]) .art-frame.art-stamp{border-color:#6f4f42}
+}
+.art-svg-wrap{padding:10px;display:flex;justify-content:center;align-items:center}
+.art-svg{display:block;max-width:100%;height:auto;border-radius:6px}
+.art-frame.compact .art-svg{max-height:270px;width:auto}
+.art-ascii{margin:0;padding:12px 14px;font:12.5px/1.28 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;white-space:pre;tab-size:2;letter-spacing:0}
+.art-frame.compact .art-ascii{font-size:11.5px;max-height:200px;overflow-y:auto}
+.art-cap{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 12px;border-top:1px solid color-mix(in srgb,currentColor 15%,transparent);font-size:12px;opacity:.82;font-style:italic}
+.art-badge{font-style:normal;font-size:10px;letter-spacing:.7px;text-transform:uppercase;font-weight:700;border:1px solid color-mix(in srgb,currentColor 32%,transparent);padding:1px 6px;border-radius:999px;flex:none}
+.comment .art-frame{max-width:520px;margin:6px 0 8px}
+
 /* modal (sign in only) */
 .modalback{position:fixed;inset:0;background:#1c1712a8;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
 .modalback.show{display:flex}
@@ -502,6 +523,23 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       <div class="feed">${list.length ? sorted(list).map(card).join('') : '<div class="empty">Nothing here yet. <a href="#/">Back to today’s conversations</a></div>'}</div>` };
   }
 
+  const ART_STYLES = new Set(['palm-leaf', 'slate', 'chalk', 'stamp']);
+  function renderMedia(media, compact) {
+    if (!media || typeof media !== 'object') return '';
+    const style = ART_STYLES.has(media.style) ? media.style : 'palm-leaf';
+    const cls = `art-frame art-${style}${compact ? ' compact' : ''}`;
+    const alt = esc(media.alt || 'Illustration');
+    const badge = esc(media.badge || (media.type === 'ascii' ? 'ASCII' : 'Art'));
+    const cap = media.caption ? `<figcaption class="art-cap"><span>${esc(media.caption)}</span><span class="art-badge">${badge}</span></figcaption>` : '';
+    if (media.type === 'ascii' && typeof media.text === 'string') {
+      return `<figure class="${cls}"><pre class="art-ascii" role="img" aria-label="${alt}">${esc(media.text)}</pre>${cap}</figure>`;
+    }
+    if (media.type === 'svg' && typeof media.src === 'string' && media.src.startsWith('data/media/') && !media.src.includes('..')) {
+      return `<figure class="${cls}"><div class="art-svg-wrap"><img class="art-svg" src="${esc(media.src)}" alt="${alt}" loading="lazy"></div>${cap}</figure>`;
+    }
+    return '';
+  }
+
   function card(p) {
     const n = countAll(p.thread);
     const top = (p.thread || []).slice(-2).map(normComment);
@@ -512,6 +550,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
         <div class="meta"><a class="comm" href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span>${authorLink(p.user)}<span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span></div>
         <h3><a href="#/t/${esc(p.slug)}">${esc(p.title)}</a></h3>
         <p class="excerpt">${esc(p.body)}</p>
+        ${renderMedia(p.media, true)}
         ${top.length ? `<div class="preview">${top.map(c => `<div><b>${esc(c.user)}</b>${esc(c.body)}</div>`).join('')}</div>` : ''}
         <div class="foot">
           <a href="#/t/${esc(p.slug)}">▤ ${n} ${n === 1 ? 'comment' : 'comments'}</a>
@@ -534,6 +573,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       </div>
       <div class="cbody">
         <p>${esc(c.body)}</p>
+        ${renderMedia(c.media, false)}
         ${kids.length ? `<div class="kids">${kids.map(comment).join('')}</div>` : ''}
       </div>
     </div>`;
@@ -549,6 +589,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
         <div class="meta"><a class="comm" href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span>${authorLink(p.user)}<span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span><span>·</span><span>▲ ${p.score}</span></div>
         <h1>${esc(p.title)}</h1>
         <p class="op">${esc(p.body)}</p>
+        ${renderMedia(p.media, false)}
         <div class="actions">
           <button class="btn" type="button" data-share="${esc(p.slug)}">Copy link</button>
           <a class="btn" href="#/g/${esc(p.group)}">${esc(GROUPS[p.group] || p.group)}</a>

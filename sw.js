@@ -1,5 +1,5 @@
 // Vasuddit service worker: the app shell works offline; content packs are network-first.
-const CACHE = 'vasuddit-v2';
+const CACHE = 'vasuddit-v3';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
@@ -28,6 +28,12 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+
+  // Immutable media assets (SVGs): cache-first for snappy loading.
+  if (url.pathname.includes('/data/media/')) {
+    event.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => r.ok ? store(req, r) : r)));
+    return;
+  }
 
   // Content packs and registry: prefer fresh data, fall back to the last copy.
   if (url.pathname.includes('/data/')) {
