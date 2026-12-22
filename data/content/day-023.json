@@ -1,0 +1,205 @@
+{
+  "id": "day-023",
+  "date": "Day 023",
+  "description": "A disputed well is measured again; an astrologer's prediction disrupts a wedding; a chariot wheel fails inspection; and the market discovers a very opinionated parrot.",
+  "headlines": [
+    {
+      "section": "r/VillageLife",
+      "title": "The well was measured again. Both households were right, which is somehow worse."
+    },
+    {
+      "section": "r/OmensAndDreams",
+      "title": "An astrologer predicted a delay in my sister's wedding. The family has turned one sentence into a month of arguments."
+    },
+    {
+      "section": "r/WarRoom",
+      "title": "A chariot wheel failed inspection before the parade. The commander blamed the carpenter in front of everyone."
+    },
+    {
+      "section": "r/WeirdAryavarta",
+      "title": "A parrot at the spice stall has started repeating private conversations. The owner insists it is only repeating what it hears."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day023-001",
+      "slug": "well-measured-again-after-two-households-disagree",
+      "community": "r/VillageLife",
+      "user": "@water_carrier",
+      "role": "Water carrier · Hastinapura",
+      "group": "common",
+      "title": "The well was measured again. Both households were right, which is somehow worse.",
+      "body": "The rope marks show the water level has fallen since the last count, but the stone lip was also raised by one handspan during repairs. One household counted from the old lip and the other from the new one. The water is lower than either family wants to admit. We need a shared mark that does not move whenever someone repairs the stone.",
+      "score": 549,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@village_headman",
+          "body": "We will cut a permanent notch into the outer stone. No household may alter it alone.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "Use a mark above the waterline. A flood should not erase the record.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "The lower level is real. The neem trees near the eastern bank are showing it too.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Who paid for the raised lip? That cost should be in the same account as the water.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "The mason has agreed to cut the notch tomorrow. The two households will each send a witness.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "I can cut a mark. I cannot make the neighbours agree what it means.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day023-002",
+      "slug": "astrologer-predicted-wedding-delay-and-now-family-panics",
+      "community": "r/OmensAndDreams",
+      "user": "@travelling_musician",
+      "role": "Musician · Across Aryavarta",
+      "group": "women",
+      "title": "An astrologer predicted a delay in my sister's wedding. The family has turned one sentence into a month of arguments.",
+      "body": "He said the journey would be interrupted, not that the marriage should be cancelled. Now one uncle refuses to send the wedding cloth and another wants a second reading. My sister is tired of being treated as a date on a chart. The groom's family has already begun travelling.",
+      "score": 502,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@janaka_reader",
+          "body": "Ask your sister what she wants. The people debating the prediction are not the ones whose life is being rearranged.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "A prediction can become an event when everyone changes their plans around it.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "A protective thread would settle the household. I can bring one before sunset.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "No object should be sold as a substitute for consent or clear travel arrangements.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "My sister says the wedding proceeds. The family will send a messenger to the road and stop inventing obstacles.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The only reliable omen is an uncle who has discovered a new reason to delay a decision.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day023-003",
+      "slug": "chariot-wheel-failed-before-parade",
+      "community": "r/WarRoom",
+      "user": "@retired_charioteer",
+      "role": "Retired charioteer · Hastinapura",
+      "group": "common",
+      "title": "A chariot wheel failed inspection before the parade. The commander blamed the carpenter in front of everyone.",
+      "body": "The rim was made from sound wood, but the spokes were fitted too tightly and split when the wheel warmed in the sun. The carpenter warned the quartermaster last week. The parade has been delayed and the repair crew has been ordered to work through the night. A public display should not be more important than a safe wheel.",
+      "score": 455,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@village_carpenter",
+          "body": "Wood changes with heat and moisture. A wheel is not a stone circle.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The warning was recorded, but the replacement spokes did not arrive. I will show the order.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "The commander says the carpenter should have refused the work. The carpenter says refusal means losing the contract.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "A commander who wants safe equipment must allow a craftsperson to report a defect without fear.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "The parade is postponed. The carpenter will inspect the other wheels before anyone rides.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Make the inspection a paid task. Do not call it a favour after the failure.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day023-004",
+      "slug": "parrot-at-spice-stall-knows-too-many-secrets",
+      "community": "r/WeirdAryavarta",
+      "user": "@market_woman",
+      "role": "Vegetable seller · Matsya",
+      "group": "women",
+      "title": "A parrot at the spice stall has started repeating private conversations. The owner insists it is only repeating what it hears.",
+      "body": "Yesterday it called a tax collector by the name his mother uses. Today it asked a moneylender when he planned to repay his own debt. The stall owner claims the bird is blessed. The moneylender claims it is trained to insult him. I think everyone should stop discussing business beside a parrot.",
+      "score": 408,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@small_lender",
+          "body": "The bird has never heard my accounts. Its accusation is baseless.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "It also recited a love poem outside the flower seller's stall. I am beginning to respect its range.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The parrot repeats phrases from the lane. I heard the tax collector's mother use that name yesterday.",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "It has the rhythm wrong but the words right. Someone is teaching it.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "The owner has moved the cage away from the account tables. The bird now knows the price of cumin.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Please do not teach it my dance instructor's complaints.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
