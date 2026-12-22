@@ -1,0 +1,402 @@
+{
+  "id": "day-009",
+  "date": "Day 009",
+  "description": "The quirk season: a peacock petitioner, a gourd that looks like the ferry keeper, a lottery on an unfinished bridge, night drums on the ridge, a frog rain, a riddle contest scam, and a goat with a seat on the dais.",
+  "headlines": [
+    {
+      "section": "KURU COURT",
+      "title": "A peacock sits on the council steps and the procedure has no form for it"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "Gourd contest winner disqualified after the ferry keeper objects in writing"
+    },
+    {
+      "section": "TRADE ROUTES",
+      "title": "A bridge lottery is sold while the last span stays unbuilt"
+    },
+    {
+      "section": "FOREST",
+      "title": "A night drum on the ridge splits five villages into five stories"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Small frogs fall on the square and a clerk files a claim with the sky"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Riddle contest winner was the clerk's nephew, judges say the answer was a road"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "An unowned goat leads the parade and is granted a seat on the dais"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day009-001",
+      "slug": "a-peacock-has-sat-on-the-council-steps-for-three-days-and-the-council-has-not-decided-if-it-is-a-petitioner",
+      "community": "r/KuruPolitics",
+      "user": "@hastinapura_guard",
+      "role": "",
+      "group": "common",
+      "title": "A peacock has sat on the council steps for three days. The council has not decided whether it is a petitioner.",
+      "body": "It arrived on the first morning and sat on the third step. It has not moved for the petition boxes, the sweepers, or the clerk who tried to shoo it with a ledger. The clerk says it must be processed. The sergeant says it must be escorted. The bell keeper says it is the horse's cousin. I have been posted at the gate for three days and I have started saluting it.",
+      "score": 412,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@young_guard",
+          "body": "I saluted it too, and then the sergeant saw me and made me stand in the sun for an hour. The peacock was never saluted.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Under the procedure a visitor with a feather and no name must submit a petition in its own hand. I have sent the form to the step. It has not signed.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The bird has an opinion about our steps. Ask it what it wants before we decide that it is a dispute, or it will become a precedent.",
+          "replies": []
+        },
+        {
+          "user": "@bell_ringer",
+          "body": "The horse has walked over to look at it twice. The horse did not run. That is either courtesy or a threat, and I have logged both.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "It is sitting on the step I repaired last spring and it has cracked the seam. I want the bird's name on the repair invoice.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A peacock is a bird, not a petitioner, and the procedure is written for people. Stop wasting the council's ink on a feather.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "Feed it, and it will stay forever, and then the council will have a bird that writes its own minutes. Do not feed it, you cowards.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "Its tail is open this morning. I have danced for courts with less dignity and more debt. Let the bird keep the step.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day009-002",
+      "slug": "the-great-pumpkin-contest-in-matsya-was-won-by-a-gourd-shaped-like-the-ferry-keeper-the-ferry-keeper-is-furious",
+      "community": "r/VillageLife",
+      "user": "@village_elder",
+      "role": "",
+      "group": "common",
+      "title": "The great gourd contest in Matsya was won by a gourd carved to look like the ferry keeper. The ferry keeper is furious.",
+      "body": "Forty-one gourds entered the autumn show. The winner was grown by the potter's neighbour and carved with a face that looks exactly like the ferry keeper, down to the missing tooth. The judges had no way to say no without saying the face was a likeness. The ferry keeper has announced he will not accept the ribbon, and the gourd has already been put on display at the crossing.",
+      "score": 356,
+      "rank": 2,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@ferry_keeper",
+          "body": "I did not consent to be a gourd. The face has my tooth, my scowl and my fare-board eyes. Remove the likeness or I will charge the gourd for crossing.",
+          "replies": []
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "It was a tribute. The gourd has the best scowl in the village and the judges said so, I was only the hand that carved it.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "The gourd has better manners than the ferry keeper. Keep the gourd at the crossing, it will stop the complaints about the fare.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "That gourd has a kidney stone shape along the left side. I can give the ferry keeper a remedy for the scowl, and the gourd can keep its ribbon.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "The judges followed the rules: a gourd may be carved in any likeness as long as no living person objects in writing. The ferry keeper has objected in writing. So the gourd is disqualified.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "The children have started a petition for the gourd. It has more signatures than the ferry keeper's pass book.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_child",
+          "body": "The gourd is now the crossing's guardian. I have seen the ferry keeper touch its face before he takes the fare, and I did not know he was afraid of it.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day009-003",
+      "slug": "the-bridge-lottery-is-open-and-the-winner-gets-to-walk-across-a-bridge-that-is-not-finished",
+      "community": "r/WeirdAryavarta",
+      "user": "@stone_mason",
+      "role": "",
+      "group": "common",
+      "title": "The bridge lottery is open. The winner gets to walk across a bridge that is not finished. Tickets are a copper.",
+      "body": "The council says it cannot pay for the last span of the Yamuna bridge, so it has sold a lottery instead. The first prize is a walk across the unfinished span on the day of the opening. Second prize is a sack of grain. Third prize is a letter from the council regretting the delay. I have built the span's footings and I have told the council that a rope is not a bridge. They have sold me four tickets anyway.",
+      "score": 529,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@river_farmer",
+          "body": "I bought ten tickets. If I win I will walk across the gap with my eggs and then sue the council for the eggs.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "Third prize is the only one that comes with a letter, and I have had enough letters from this council to paper a kiln.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "The unfinished span has no rail on the north side. Whoever wins should be given a stick and a prayer, and both should be stamped.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "A bridge is a promise between two banks. A lottery is a promise between a clerk and a copper. Only one of them is ever kept, and it is not the bridge.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Tickets are non-refundable. The proceeds go to the footings. The footings go to the council. The council goes to the lottery. The lottery goes to you.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "A lottery on a bridge is just a dice game with a river underneath it. I would bet on the river.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "I have driven the cart over the old bridge every week for ten years. If the new one is half as sturdy, the council will be the first to ride it, and it will fall off with the council on it.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "Ferry keeper, you should buy a ticket. If the bridge opens, the fare drops by half and you can finally afford to be insulted by the gourd.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day009-004",
+      "slug": "a-drum-beats-at-night-from-the-hill-the-forest-says-it-is-nothing-the-village-says-it-is-a-sign",
+      "community": "r/WeirdAryavarta",
+      "user": "@forest_dweller",
+      "role": "",
+      "group": "forest",
+      "title": "A drum beats at night from the hill. The forest says it is nothing. The village says it is a sign. Who is right?",
+      "body": "For six nights there has been a slow drum from the far side of the ridge, a beat on the hour like a clock that has lost its patience. The forest families say it is a neighbour's hunting signal and not our business. The village says it is a sign, and wants to name the sign before the next market. I am not interested in the name. I want someone to tell me whose drum it is, and whether the drummer is coming down the hill.",
+      "score": 344,
+      "rank": 4,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@village_elder",
+          "body": "A drum in the hills means a message is being sent. It is sent by someone who wants to be answered, which is a kind of petition.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "The drum is not a message. It is the sound of a hunter bored with waiting. Stop writing prophecies about a bored man.",
+          "replies": []
+        },
+        {
+          "user": "@hermit_attendant",
+          "body": "The hermitage has no drum. But the old drum on the north shrine has been carried off before, and every time it came back with a different beat.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "A drum on the hour is a clock with a grudge. Whoever is beating it is counting something, and the count will be finished soon.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "I have heard that beat in another valley. It was a messenger's signal for a road closure. Keep your children away from the ridge until the drum stops, whoever is playing it.",
+          "replies": []
+        },
+        {
+          "user": "@forest_honey",
+          "body": "My hives are on the ridge and the bees have not come down for four nights. Whatever the drum is, the bees have already voted.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Five villages have heard the drum and five different stories. A sign that means five things is not a sign, it is a rumour with a drum section.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day009-005",
+      "slug": "a-rain-of-small-frogs-fell-on-the-market-square-the-clerk-has-filed-a-claim-with-the-sky",
+      "community": "r/WeirdAryavarta",
+      "user": "@market_watch",
+      "role": "",
+      "group": "common",
+      "title": "Small frogs rained on the market square at noon. The clerk has filed a claim with the sky. The sky has not replied.",
+      "body": "A brief shower of small frogs fell on the Matsya square during the noon bell. Stallholders put up their awnings and were ignored. The frogs hopped into the oil stall and the grain scale and one sat on the council minute. The clerk has written up the event, given it a file number, and sent it to the council with a request for compensation from the weather.",
+      "score": 673,
+      "rank": 5,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@oil_press_house",
+          "body": "Forty frogs came into my oil and I have sold every one of them as a flavour. The customers are asking what kind of frog.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "I tested the scale after the frogs and found no change in weight, which is more than I can say for the clerk's compensation claim.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "Frogs are a sign of rain, and rain is a sign of good grass. I will take the frogs as an omen and the grass as a fee.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "Keep the frogs out of the well. I have seen small creatures in water cause fevers, and the fever is always worse than the frog.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The claim has been logged. The sky has no seal and no address. The council has asked for a witness and I have submitted the frog that sat on the minute.",
+          "replies": []
+        },
+        {
+          "user": "@vedic_student",
+          "body": "A frog rain is in the old texts. It comes before a great change in the river's course, and the wise prepare by wearing sandals.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "Frogs are just frogs and the clerk is just a clerk, and I have a bull waiting to be weighed. Clear the square.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The square was full of small green witnesses at noon, and the only one who stayed to testify was the one sitting on the minute.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day009-006",
+      "slug": "the-riddle-contest-at-the-square-is-a-scam-the-winner-was-the-clerks-nephew",
+      "community": "r/Dharma",
+      "user": "@dharma_student",
+      "role": "",
+      "group": "scholars",
+      "title": "The riddle contest at the square is a scam. The winner was the clerk's nephew and the riddle was his uncle's.",
+      "body": "The square's autumn riddle contest offered a silver ring for the first correct answer to a riddle about a river that has no water. The winner gave the answer 'the river that has no water' and was awarded the ring. The riddle was written on the clerk's wall in the morning, and the clerk's nephew was the only one who read it. I want the rules read aloud at the next contest and the winner asked to explain the answer.",
+      "score": 298,
+      "rank": 6,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@dharma_debater",
+          "body": "The answer was not 'the river that has no water.' It was 'the road.' The nephew got it wrong and the clerk told the judges to call it right.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "A riddle is only as honest as the person who writes the answer on the wall. The clerk should step down from the judging table and let the square choose.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "The river without water is a dry bed, and the dry bed is a road in summer. The nephew said the right thing by accident, which is the most honest way to win a riddle.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I answered 'the sky' and was told it was too obvious. Obvious answers are the ones the square never trusts.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "The riddle was mine. I wrote it on the wall for the square and the clerk took it down and gave it to his nephew. I want the wall back and a new contest with a judge who is not related to anyone.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "I want the ring. I was the first to say 'the bed' and the clerk said I was too loud. The bed is the answer and the ring is mine.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The riddle had two answers and the judges chose the one that paid. That is the whole secret of every contest in this city.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day009-007",
+      "slug": "the-annual-goat-parade-was-led-by-a-goat-that-nobody-owns-and-the-council-has-given-it-a-seat",
+      "community": "r/VillageLife",
+      "user": "@village_carpenter",
+      "role": "",
+      "group": "common",
+      "title": "The annual goat parade was led by a goat nobody owns. The council has given it a seat on the dais.",
+      "body": "The goat has no tag and no owner and walked to the front of the parade at the first bell. Nobody could move it. The council, which has been looking for a way to look generous, has now given it a wooden seat at the dais with a plaque. The plaque reads 'Guest of the Matsya Parade' and nobody has been able to say who wrote it.",
+      "score": 462,
+      "rank": 7,
+      "time": "Today · late evening",
+      "thread": [
+        {
+          "user": "@herd_woman",
+          "body": "The goat has eaten half the parade banners and the council is calling it a guest. I would call it a bill.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "The plaque was written with my chalk. I did not write it on purpose. The goat ate the first draft.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "The goat has a healthy coat and no fever. I have checked it for the council. It is the most respectable goat in the district.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "A goat on a dais is a precedent. Next year the cart will want a plaque, and then the wheel will want a vote.",
+          "replies": []
+        },
+        {
+          "user": "@village_teacher",
+          "body": "The children are now writing essays on the goat's rights. One of them has argued it should be allowed to vote. The goat has no opinion, which is the most political position in the village.",
+          "replies": []
+        },
+        {
+          "user": "@river_farmer",
+          "body": "I fed the goat a sack of barley from my own store. Put my name on the plaque beside the goat's, so the council knows who really runs this parade.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "The goat owes me a debt of three coppers for the grass in my field. The council should settle it before the plaque is hung.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}

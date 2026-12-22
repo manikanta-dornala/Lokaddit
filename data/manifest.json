@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "edition": "Growing archive · Days 001–008",
+  "edition": "Growing archive · Days 001–009",
   "people": "data/people.json",
   "world": "data/world.json",
   "packs": [
@@ -43,6 +43,11 @@
       "id": "day-008",
       "path": "data/content/day-008.json",
       "date": "Day 008"
+    },
+    {
+      "id": "day-009",
+      "path": "data/content/day-009.json",
+      "date": "Day 009"
     }
   ]
 }
