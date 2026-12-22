@@ -43,7 +43,7 @@
 </style>
 </head>
 <body>
-<header class="top"><div class="bar"><a class="logo" href="#">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a><div class="search"><input id="search" placeholder="Search discussions, people, communities…" aria-label="Search"></div><button class="btn" id="random">Surprise me</button><button class="btn" id="themeToggle" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button><button class="btn primary" id="signIn">Sign In</button></div></header>
+<header class="top"><div class="bar"><a class="logo" href="./" aria-label="Vasuddit home">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a><div class="search"><input id="search" placeholder="Search discussions, people, communities…" aria-label="Search"></div><button class="btn" id="random">Surprise me</button><button class="btn" id="themeToggle" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button><button class="btn primary" id="signIn">Sign In</button></div></header>
 <div class="wrap">
 <section class="hero"><div class="eyebrow">The public square of Aryavarta</div><h1>One world. A million opinions.</h1><p>From the royal courts of Hastinapura to the smallest village in Matsya — everyone has a story, and everyone has a say.</p><div class="date" id="edition"></div></section>
 <nav class="mobile-nav" id="mobileNav" aria-label="Explore Vasuddit"></nav>
@@ -129,14 +129,14 @@ function openPost(id,updateUrl=true){
 function shareThread(id){
  const p=findPost(id);if(!p)return;const u=new URL(location.href);u.searchParams.set('thread',threadKey(p));
  const btn=$('shareThread');
- if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u.href).then(()=>{btn.textContent='Link copied'}).catch(()=>prompt('Copy this thread link',u.href));
- else prompt('Copy this thread link',u.href);
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u.href).then(()=>{if(btn)btn.textContent='Link copied'}).catch(()=>window.prompt('Copy this thread link',u.href));}
+ else window.prompt('Copy this thread link',u.href);
 }
 function closeThread(){
  document.body.classList.remove('thread-page');$('modal').classList.remove('show');
  const u=new URL(location.href);u.searchParams.delete('thread');history.pushState({},'',u);
 }
-function openThreadFromUrl(){const key=new URLSearchParams(location.search).get('thread');if(key)openPost(key,false)}
+function openThreadFromUrl(){const key=new URLSearchParams(location.search).get('thread');if(key){if(findPost(key))openPost(key,false);else{const u=new URL(location.href);u.searchParams.delete('thread');history.replaceState({},'',u)}}}
 function setTheme(theme){
  document.documentElement.dataset.theme=theme;localStorage.setItem('vasuddit-theme',theme);
  $('themeToggle').textContent=theme==='dark'?'☀':'☾';
@@ -145,8 +145,30 @@ function setTheme(theme){
 }
 function initTheme(){const saved=localStorage.getItem('vasuddit-theme');const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;setTheme(saved||(prefersDark?'dark':'light'))}
 
-document.addEventListener('click',e=>{let b=e.target.closest('button,.navitem');if(!b)return;if(b.dataset.filter!==undefined){filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.sort){sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.open)openPost(b.dataset.open);if(b.id==='signIn')$('signinModal').classList.add('show');if(b.id==='closeSignin'||b.id==='ackSignin')$('signinModal').classList.remove('show')if(b.id==='close')closeThread();if(b.id==='random'){let p=all()[Math.floor(Math.random()*all().length)];openPost(p.id)}});
-$('search').addEventListener('input',e=>{search=e.target.value;render()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeThread()});$('signinModal').addEventListener('click',e=>{if(e.target===$('signinModal'))$('signinModal').classList.remove('show')});initTheme();$('themeToggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,.navitem');
+ if(!b||b.disabled)return;
+ if(b.dataset.filter!==undefined){
+  filter=b.dataset.filter;
+  document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));
+  render();return;
+ }
+ if(b.dataset.sort){
+  sort=b.dataset.sort;
+  document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));
+  render();return;
+ }
+ if(b.dataset.open){openPost(b.dataset.open);return}
+ if(b.id==='signIn'){$('signinModal').classList.add('show');return}
+ if(b.id==='closeSignin'||b.id==='ackSignin'){$('signinModal').classList.remove('show');return}
+ if(b.id==='close'){closeThread();return}
+ if(b.id==='random'){
+  const items=all();
+  if(items.length)openPost(items[Math.floor(Math.random()*items.length)].id);
+  return;
+ }
+});
+$('search').addEventListener('input',e=>{search=e.target.value;render()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeThread()});$('signinModal').addEventListener('click',e=>{if(e.target===$('signinModal'))$('signinModal').classList.remove('show')});document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('signinModal').classList.contains('show'))$('signinModal').classList.remove('show');else if(document.body.classList.contains('thread-page'))closeThread()}});initTheme();$('themeToggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
 window.addEventListener('popstate',()=>{const id=new URLSearchParams(location.search).get('thread');if(id)openPost(id,false);else{document.body.classList.remove('thread-page');$('modal').classList.remove('show')}});
 loadContent();
 </script>
