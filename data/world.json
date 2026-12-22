@@ -47,6 +47,21 @@
       "name": "r/ForestLife",
       "icon": "🌳",
       "description": "Forest settlements, livelihoods & customs"
+    },
+    {
+      "name": "r/MantraAndMaya",
+      "icon": "🕉",
+      "description": "Mantras, mystical claims, folk practices & disputed powers"
+    },
+    {
+      "name": "r/BoonsAndCurses",
+      "icon": "⚡",
+      "description": "Vows, blessings, curses, vows fulfilled & unintended consequences"
+    },
+    {
+      "name": "r/OmensAndDreams",
+      "icon": "🌙",
+      "description": "Dreams, portents, strange signs & competing interpretations"
     }
   ]
 }
