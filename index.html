@@ -76,7 +76,8 @@ const headlines=[
 ][dayNo%3];
 document.getElementById('headlines').innerHTML=headlines.map(x=>'<div class="headline"><b>'+x[0]+'</b>'+x[1]+'</div>').join('');
 document.getElementById('communities').innerHTML=communities.map(c=>'<div class="community"><span class="dot">'+c[1]+'</span><div><b>'+c[0]+'</b><div class="sub">'+c[2]+'</div></div></div>').join('');
-let posts=[];\nlet peopleRegistry=[];
+let posts=[];
+let peopleRegistry=[];
 let custom=[],votes={},filter='all',sort='rank',search='';
 const $=id=>document.getElementById(id);
 function all(){return [...custom,...posts]}
@@ -86,7 +87,9 @@ function render(){let arr=all().filter(p=>{let f=filter==='all'||filter==='popul
 async function loadContent(){
  try{
   const manifest=await fetch('./data/manifest.json').then(r=>{if(!r.ok)throw new Error('Manifest unavailable');return r.json()});
-  const registry=await fetch('./data/people.json').then(r=>r.ok?r.json():{people:[]});\n  peopleRegistry=registry.people||[];\n  const world=await fetch('./data/world.json').then(r=>{if(!r.ok)throw new Error('World data unavailable');return r.json()});
+  const registry=await fetch('./data/people.json').then(r=>r.ok?r.json():{people:[]});
+  peopleRegistry=registry.people||[];
+  const world=await fetch('./data/world.json').then(r=>{if(!r.ok)throw new Error('World data unavailable');return r.json()});
   communities=world.communities||[];
   $('communities').innerHTML=communities.map(c=>'<div class="community"><span class="dot">'+c.icon+'</span><div><b>'+esc(c.name)+'</b><div class="sub">'+esc(c.description)+'</div></div></div>').join('');
   const packs=await Promise.all(manifest.packs.map(path=>fetch('./'+path).then(r=>{if(!r.ok)throw new Error('Could not load '+path);return r.json()})));
@@ -107,7 +110,7 @@ function threadKey(p){return p.slug||p.id}
 function findPost(key){return all().find(x=>x.id===key||x.slug===key)}
 function slugify(s){return String(s).toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function normalizeComment(c){if(Array.isArray(c))return {user:c[0],body:c[1],replies:[]};return {user:c.user,body:c.body,replies:c.replies||[]}}
-function renderComment(c,depth=0){c=normalizeComment(c);return '<div class="comment"><div class="comment-meta"><b>'+esc(c.user)+'</b><span>·</span><span>resident of Aryavarta</span></div><div class="comment-body">'+esc(c.body)+'</div><div class="comment-tools"><button type="button" data-reply="'+esc(c.user)+'">↳ reply</button><button type="button">▲</button><button type="button">give award</button></div>'+(c.replies&&c.replies.length?'<div class="comment-children">'+c.replies.map(x=>renderComment(x,depth+1)).join('')+'</div>':'')+'</div>'}
+function renderComment(c,depth=0){c=normalizeComment(c);const person=peopleRegistry.find(x=>x.handle===c.user);const label=person?person.occupation+' · '+person.location:'resident';return '<div class="comment"><div class="comment-meta"><b>'+esc(c.user)+'</b><span>·</span><span>'+esc(label)+'</span></div><div class="comment-body">'+esc(c.body)+'</div><div class="comment-tools"><button type="button" data-reply="'+esc(c.user)+'">↳ reply</button><button type="button">▲</button><button type="button">give award</button></div>'+(c.replies&&c.replies.length?'<div class="comment-children">'+c.replies.map(x=>renderComment(x,depth+1)).join('')+'</div>':'')+'</div>'}
 function openPost(id,updateUrl=true){
  let p=findPost(id);if(!p)return;
  document.body.classList.add('thread-page');
@@ -138,7 +141,7 @@ function setTheme(theme){
 }
 function initTheme(){const saved=localStorage.getItem('vasuddit-theme');const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;setTheme(saved||(prefersDark?'dark':'light'))}
 
-document.addEventListener('click',e=>{let b=e.target.closest('button,.navitem');if(!b)return;if(b.dataset.filter!==undefined){filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.sort){sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.vote){let id=b.dataset.id,v=+b.dataset.vote;votes[id]=votes[id]===v?0:v;render()}if(b.dataset.open)openPost(b.dataset.open);if(b.id==='newpost'){$('composer').classList.toggle('show');$('ptitle').focus()}if(b.id==='cancel')$('composer').classList.remove('show');if(b.id==='publish'){let title=$('ptitle').value.trim(),body=$('pbody').value.trim();if(!title||!body){alert('Add a title and some text first.');return}custom.unshift({id:'user'+Date.now(),community:$('pcommunity').value,user:'@you',avatar:'🙂',role:'Resident',title,body,group:'common',score:1,comments:0,thread:[],rank:-1,time:'Just now'});$('ptitle').value='';$('pbody').value='';$('composer').classList.remove('show');filter='all';render()}if(b.id==='close')closeThread();if(b.id==='random'){let p=all()[Math.floor(Math.random()*all().length)];openPost(p.id)}if(b.dataset.poll){$('pollresult').textContent='Your vote: '+b.dataset.poll+'. Thanks for participating.';document.querySelectorAll('[data-poll]').forEach(x=>x.disabled=true)}});
+document.addEventListener('click',e=>{let b=e.target.closest('button,.navitem');if(!b)return;if(b.dataset.filter!==undefined){filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.sort){sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('active',x===b));render()}if(b.dataset.vote){let id=b.dataset.id,v=+b.dataset.vote;votes[id]=votes[id]===v?0:v;render()}if(b.dataset.open)openPost(b.dataset.open);if(b.dataset.reply){$('commenttext').value='Replying to '+b.dataset.reply+': ';$('commenttext').focus();}if(b.id==='newpost'){$('composer').classList.toggle('show');$('ptitle').focus()}if(b.id==='cancel')$('composer').classList.remove('show');if(b.id==='publish'){let title=$('ptitle').value.trim(),body=$('pbody').value.trim();if(!title||!body){alert('Add a title and some text first.');return}custom.unshift({id:'user'+Date.now(),community:$('pcommunity').value,user:'@you',avatar:'🙂',role:'Resident',title,body,group:'common',score:1,comments:0,thread:[],rank:-1,time:'Just now'});$('ptitle').value='';$('pbody').value='';$('composer').classList.remove('show');filter='all';render()}if(b.id==='close')closeThread();if(b.id==='random'){let p=all()[Math.floor(Math.random()*all().length)];openPost(p.id)}if(b.dataset.poll){$('pollresult').textContent='Your vote: '+b.dataset.poll+'. Thanks for participating.';document.querySelectorAll('[data-poll]').forEach(x=>x.disabled=true)}});
 $('search').addEventListener('input',e=>{search=e.target.value;render()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))$('modal').classList.remove('show')});initTheme();$('themeToggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
 window.addEventListener('popstate',()=>{const id=new URLSearchParams(location.search).get('thread');if(id)openPost(id,false);else{document.body.classList.remove('thread-page');$('modal').classList.remove('show')}});
 loadContent();
