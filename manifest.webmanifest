@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Vasuddit — One world, a million opinions",
-  "short_name": "Vasuddit",
+  "name": "Lokaddit — One world, a million opinions",
+  "short_name": "Lokaddit",
   "description": "A read-only social archive set in the Mahabharata age. Fictional posts, threads and inhabitants.",
   "start_url": "./",
   "scope": "./",

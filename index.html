@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Vasuddit">
+<meta name="apple-mobile-web-app-title" content="Lokaddit">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="theme-color" content="#eaf0f5">
-<meta name="description" content="Vasuddit — one world, a million opinions. The social network of the Mahabharata age.">
-<title>Vasuddit — One world, a million opinions</title>
+<meta name="description" content="Lokaddit — one world, a million opinions. The social network of the Mahabharata age.">
+<title>Lokaddit — One world, a million opinions</title>
 <style>
 :root{
   --bg:#eaf0f5;--surface:#ffffff;--ink:#13202c;--muted:#5d6e7e;--line:#d3dde7;
@@ -290,7 +290,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 <body>
 <header class="top">
   <div class="bar">
-    <a class="logo" href="#/" aria-label="Vasuddit home">Vasuddit<small>ONE WORLD · A MILLION OPINIONS</small></a>
+    <a class="logo" href="#/" aria-label="Lokaddit home">Lokaddit<small>ONE WORLD · A MILLION OPINIONS</small></a>
     <div class="search"><input id="search" type="search" placeholder="Search threads, people, communities" aria-label="Search threads"></div>
     <button class="btn hide-sm" id="surprise" type="button">Surprise me</button>
     <button class="btn" id="themeToggle" type="button" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button>
@@ -299,7 +299,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 </header>
 <nav class="chips" id="chips" aria-label="Quick links"></nav>
 <div class="mobile-communities"><button class="btn" id="openCommunities" type="button" aria-controls="communityDrawer" aria-expanded="false">☰ Communities</button><span class="muted small">Browse all communities</span></div>
-<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="community-drawer" id="communityDrawer" aria-label="Communities navigation" aria-hidden="true"><div class="drawer-head"><strong>Explore Vasuddit</strong><button class="drawer-close" id="closeCommunities" type="button" aria-label="Close communities">×</button></div><div id="drawerNav"></div></aside>
+<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="community-drawer" id="communityDrawer" aria-label="Communities navigation" aria-hidden="true"><div class="drawer-head"><strong>Explore Lokaddit</strong><button class="drawer-close" id="closeCommunities" type="button" aria-label="Close communities">×</button></div><div id="drawerNav"></div></aside>
 
 <div class="shell">
   <aside class="side" aria-label="Site navigation">
@@ -319,16 +319,16 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       <a href="#/u/ekalavya"><span class="dot">🏹</span><span><b>Ekalavya</b><span class="muted small">Nishada lands · Archery</span></span></a>
       <a href="#/u/narada_muni"><span class="dot">🎶</span><span><b>Narada</b><span class="muted small">Everywhere · Probably online</span></span></a>
     </div>
-    <div class="box"><h2>A note on the setting</h2><p class="muted small">Vasuddit is an imagined social network set in the Mahabharata age. Historical and epic figures appear alongside fictional everyday inhabitants. Posts are fictional and are not quotations from scripture.</p></div>
+    <div class="box"><h2>A note on the setting</h2><p class="muted small">Lokaddit is an imagined social network set in the Mahabharata age. Historical and epic figures appear alongside fictional everyday inhabitants. Posts are fictional and are not quotations from scripture.</p></div>
   </aside>
 </div>
 
 <footer>
   <p id="edition"></p>
-  <p>Read-only archive. New threads arrive as new content packs. <a href="https://github.com/manikanta-dornala/Vasuddit">Source on GitHub</a></p>
+  <p>Read-only archive. New threads arrive as new content packs. <a href="https://github.com/manikanta-dornala/Lokaddit">Source on GitHub</a></p>
 </footer>
 
-<div class="ihint" id="ihint" hidden role="status"><span>Install Vasuddit: tap <b>Share</b>, then <b>Add to Home Screen</b>.</span><button type="button" id="ihintX" aria-label="Dismiss">×</button></div>
+<div class="ihint" id="ihint" hidden role="status"><span>Install Lokaddit: tap <b>Share</b>, then <b>Add to Home Screen</b>.</span><button type="button" id="ihintX" aria-label="Dismiss">×</button></div>
 <div class="modalback" id="signinModal" role="dialog" aria-modal="true" aria-labelledby="signinTitle">
   <div class="modal">
     <button class="close" id="closeSignin" type="button" aria-label="Close">×</button>
@@ -498,7 +498,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       st.posts.sort(newest);
       st.replies.sort((a, b) => (b.pack - a.pack) || newest(a.post, b.post));
     }
-    $('edition').textContent = 'Vasuddit · A museum of life as it could be · ' + posts.length + ' discussions · ' + DATA.people.length + ' inhabitants';
+    $('edition').textContent = 'Lokaddit · A museum of life as it could be · ' + posts.length + ' discussions · ' + DATA.people.length + ' inhabitants';
   }
 
   /* ---------- routing ---------- */
@@ -738,7 +738,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
               : r.kind === 'people' ? peopleView(r.arg)
               : feedView(r);
     $('view').innerHTML = out.html;
-    document.title = (out.title ? out.title + ' · ' : '') + 'Vasuddit';
+    document.title = (out.title ? out.title + ' · ' : '') + 'Lokaddit';
     markActive();
     if (r.kind !== 'search' && document.activeElement !== $('search')) $('search').value = '';
   }
@@ -756,7 +756,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     $('chips').innerHTML = [...MAIN_NAV.map(([href, , label]) => [href, label]), ...Object.entries(GROUPS).map(([k, l]) => ['#/g/' + k, l])]
       .concat(DATA.communities.map(c => ['#/r/' + slugOf(c.name), c.name]))
       .map(([href, label]) => `<a href="${href}" data-nav="${href}">${label}</a>`).join('');
-    $('drawerNav').innerHTML = '<div class="drawer-section">Vasuddit</div>' + MAIN_NAV.map(([href, ico, label]) => `<a href="${href}" data-nav="${href}"><span class="dot">${ico}</span>${label}</a>`).join('') + '<div class="drawer-section">Communities · ' + DATA.communities.length + '</div>' + DATA.communities.map(c => `<a href="#/r/${esc(slugOf(c.name))}" data-nav="#/r/${esc(slugOf(c.name))}"><span class="dot">${esc(c.icon)}</span><span><b>${esc(c.name)}</b><span class="cdesc">${esc(c.description)}</span></span></a>`).join('') + '<div class="drawer-section">Explore by life</div>' + Object.entries(GROUPS).map(([k,label]) => `<a href="#/g/${k}" data-nav="#/g/${k}">${label}</a>`).join('');
+    $('drawerNav').innerHTML = '<div class="drawer-section">Lokaddit</div>' + MAIN_NAV.map(([href, ico, label]) => `<a href="${href}" data-nav="${href}"><span class="dot">${ico}</span>${label}</a>`).join('') + '<div class="drawer-section">Communities · ' + DATA.communities.length + '</div>' + DATA.communities.map(c => `<a href="#/r/${esc(slugOf(c.name))}" data-nav="#/r/${esc(slugOf(c.name))}"><span class="dot">${esc(c.icon)}</span><span><b>${esc(c.name)}</b><span class="cdesc">${esc(c.description)}</span></span></a>`).join('') + '<div class="drawer-section">Explore by life</div>' + Object.entries(GROUPS).map(([k,label]) => `<a href="#/g/${k}" data-nav="#/g/${k}">${label}</a>`).join('');
     $('heads').innerHTML = DATA.headlines.map(h => `<a href="${h.slug ? '#/t/' + esc(h.slug) : '#/list/latest'}"><b>${esc(h.section)}${h.date ? `<span>${esc(h.date)}</span>` : ''}</b>${esc(h.title)}</a>`).join('');
   }
 
@@ -780,7 +780,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem('vasuddit-theme', theme); } catch (e) {}
+    try { localStorage.setItem('lokaddit-theme', theme); } catch (e) {}
     const label = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
     $('themeToggle').textContent = theme === 'dark' ? '☀' : '☾';
     $('themeToggle').title = label;
@@ -790,7 +790,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   }
   function initTheme() {
     let saved = null;
-    try { saved = localStorage.getItem('vasuddit-theme'); } catch (e) {}
+    try { saved = localStorage.getItem('lokaddit-theme'); } catch (e) {}
     const dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
     setTheme(saved || (dark ? 'dark' : 'light'));
   }
@@ -859,12 +859,12 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   (function installHint() {
     const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !(navigator.standalone || matchMedia('(display-mode: standalone)').matches);
     let dismissed = false;
-    try { dismissed = localStorage.getItem('vasuddit-ihint') === '1'; } catch (e) {}
+    try { dismissed = localStorage.getItem('lokaddit-ihint') === '1'; } catch (e) {}
     if (!ios || dismissed) return;
     $('ihint').hidden = false;
     $('ihintX').addEventListener('click', () => {
       $('ihint').hidden = true;
-      try { localStorage.setItem('vasuddit-ihint', '1'); } catch (e) {}
+      try { localStorage.setItem('lokaddit-ihint', '1'); } catch (e) {}
     });
   })();
 

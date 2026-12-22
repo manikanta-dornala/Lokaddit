@@ -1,4 +1,4 @@
-# Vasuddit Persona Directory
+# Lokaddit Persona Directory
 
 Agent-only character sheets for the persistent inhabitants listed in `data/people.json`.
 These files are **never fetched by the browser** — keeping the public site slim while giving subagents distinct voices, blind spots, emoji/art habits, and evolving memory across editions.

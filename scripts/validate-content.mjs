@@ -184,7 +184,7 @@ for (let pi = 0; pi < packEntries.length; pi++) {
   }
 }
 
-console.log("Vasuddit archive check");
+console.log("Lokaddit archive check");
 console.log("- " + packEntries.length + " packs");
 console.log("- " + postCount + " posts");
 console.log("- " + commentCount + " comments/replies (" + crossReplyCount + " cross-pack)");

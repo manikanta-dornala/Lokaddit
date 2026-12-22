@@ -1,4 +1,4 @@
-# Vasuddit agent notes
+# Lokaddit agent notes
 
 This repository is a fictional, static social network set in the Mahabharata age. The site is a playful world-building project, not a historical source or a real social platform. All posts, users, comments, polls and events are invented.
 
@@ -131,7 +131,7 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Visitor experience
 
-- Vasuddit is a read-only archive. Visitors can browse, search, filter, sort, open and share threads, but cannot create posts, vote, comment, reply, award or submit poll responses.
+- Lokaddit is a read-only archive. Visitors can browse, search, filter, sort, open and share threads, but cannot create posts, vote, comment, reply, award or submit poll responses.
 - Keep the Sign In button as a playful temporal-access joke; do not implement authentication or account creation.
 - Never add visitor-generated content or browser-local social actions. New activity belongs in authored JSON content packs.
 - Keep controls honest: anything that looks like an action must work as navigation or browsing, otherwise render it as static text.
@@ -148,7 +148,7 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-Vasuddit is framed as a **museum of life as it could be** — inhabitants are treated as real people of Aryavarta, never described with meta labels like "recurring fictional resident" inside `people.json` or character profiles. `scripts/validate-content.mjs` actively rejects placeholder bios.
+Lokaddit is framed as a **museum of life as it could be** — inhabitants are treated as real people of Aryavarta, never described with meta labels like "recurring fictional resident" inside `people.json` or character profiles. `scripts/validate-content.mjs` actively rejects placeholder bios.
 
 - **Packs & cross-pack replies.** Days 001–036 are loaded in `data/manifest.json` (`240` posts, `2,187` comments/replies including `49` cross-pack, `12` SVG/ASCII media items, `132` registered inhabitants). New packs use a top-level `replies` array (`{ targetSlug, parentCommentBody?, user, body, media?, time? }`) that merges onto posts from **strictly earlier** packs. New posts can be published with `thread: []` so future subagent runs react independently without editing old packs or depending on drafts in the same run.
 - **Communities (16).** Original 12 plus `r/Bazaar` (buying, selling, bartering, deals & questionable bargains), `r/HearthsAndBrews` (cooking recipes, mythic brews, tonics, kitchen feuds & remedies), `r/AsuraAndYakshas` (asuras, rakshasas, yakshas, demons & voices beyond the village wall), and `r/OldAges` (ruins, inscriptions, Rama & Bharata-era relics, archaeology of older ages).
@@ -213,6 +213,6 @@ Pacing: one pack per commit. Do not edit published packs to fit new ones.
 - Track major events as legendary-past, established-in-archive, not-yet-established-in-archive, or another explicit status. These statuses describe this project’s continuity, not a universal claim about every Mahabharata tradition.
 - Introduce famous figures through ordinary social life: travelling bards, pilgrims, market debates, court notices, family memories, local disputes and direct encounters. Do not make every post a famous-character cameo.
 - Keep epic characters a minority of the cast. Most posts should concern fictional residents with distinct livelihoods, locations, social positions and opinions.
-- Distinguish epic-tradition material, regional/retelling variants, oral legends and Vasuddit-invented events. When accounts differ, let characters identify the source or disagree; do not present an invented detail as scripture.
+- Distinguish epic-tradition material, regional/retelling variants, oral legends and Lokaddit-invented events. When accounts differ, let characters identify the source or disagree; do not present an invented detail as scripture.
 - Do not let characters know future events. A prophecy or rumour may be wrong, disputed or incomplete; never narrate a future event as already accomplished.
 - When a major canonical event is eventually introduced, update the chronology ledger and account for its consequences in subsequent packs. Do not retroactively alter old posts to force a fit.

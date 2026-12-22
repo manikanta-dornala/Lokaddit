@@ -1,5 +1,5 @@
 {
-  "title": "Vasuddit Chronology Ledger",
+  "title": "Lokaddit Chronology Ledger",
   "version": 1,
   "purpose": "Internal continuity reference for the fictional archive. This is not a claim that every regional Mahabharata tradition uses one identical chronology.",
   "current_archive_position": {
@@ -100,6 +100,6 @@
     "For future events, use anticipation, rumour or foreshadowing only when appropriate; do not reveal outcomes.",
     "Track where recurring characters plausibly are. Do not place a person in two distant locations at once without a journey or messenger explanation.",
     "When traditions differ, label the account as one telling, regional version, bardic account or disputed interpretation.",
-    "Vasuddit-invented incidents must be clearly fictional within the project and must not be passed off as canonical scripture."
+    "Lokaddit-invented incidents must be clearly fictional within the project and must not be passed off as canonical scripture."
   ]
 }
