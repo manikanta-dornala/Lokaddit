@@ -1,0 +1,333 @@
+{
+  "id": "day-014",
+  "date": "Day 014",
+  "description": "A peacock's hearing in the rain, a drifting boat with its oars shipped, a bronze caster's AMA, a weaver's dowry dispute, a goat that eats council minutes, and a dream-and-river argument.",
+  "headlines": [
+    {
+      "section": "KURU COURT",
+      "title": "Peacock card hearing held in the rain and the bird does not attend"
+    },
+    {
+      "section": "TRADE ROUTES",
+      "title": "Empty trading boat drifts off Dwaraka with its oars shipped"
+    },
+    {
+      "section": "AMA",
+      "title": "Bronze caster answers every question but the one about the fee"
+    },
+    {
+      "section": "WOMEN OF ARYAVARTA",
+      "title": "A bride's dowry is counted differently by two families at the ford"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "The dais goat leaves the council hall with a page of the minute in its mouth"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Old tellers claim forgotten dreams go to the river, and the boatmen want a test"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day014-001",
+      "slug": "the-peacock-card-hearing-was-held-in-the-rain-and-the-bird-did-not-attend",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "",
+      "group": "royalty",
+      "title": "The peacock card hearing was held in the rain. The bird did not attend. The council has ruled anyway.",
+      "body": "The hearing on the peacock's ration card was held in the courtyard this morning because the chamber was being mopped. The bird was absent. The clerk argued that a resident may be represented by its card. The sergeant argued that a card is not a representative. The council has ruled the card is valid until the next dry season, and that the bird must present itself in person to renew it.",
+      "score": 378,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@hastinapura_guard",
+          "body": "The bird will not present itself. It is standing on my gatepost right now, looking at the ruling as if it were a rival.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The ruling is a dry season's worth of nonsense and the council has signed it. I have the seal in my notes and it is the grain seal, not the council's.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "Rain fell on the minute while the ruling was read. The ink ran at the word 'resident' and nobody can say now whether the bird was accepted or rejected.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "A bird that cannot attend cannot be a citizen. Hang the card on the peacock's tail and let it walk through the square to make its case.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "The grain the bird eats is grain I sold to the council. If the bird is resident, the council owes me for the grain it ate.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The horse went to the hearing too and was turned away at the courtyard gate. Nobody has ruled whether horses count, and the horse seems to think they do.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Ruling noted. The bird may present itself at the next sitting, in the dry, and I will not argue further about its sense of dignity.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day014-002",
+      "slug": "a-boat-was-seen-drifting-with-no-one-aboard-off-the-dwaraka-coast-and-the-harbour-master-is-blaming-the-wind",
+      "community": "r/TradeRoutes",
+      "user": "@dwaraka_shipping",
+      "role": "",
+      "group": "trade",
+      "title": "A boat was seen drifting with no one aboard off the Dwaraka coast. The harbour master blames the wind.",
+      "body": "A small trading boat was seen at dawn, drifting empty a league from the harbour mouth, its sail tied and its oars shipped. No body, no cargo, no note. The harbour master says the wind pushed it out and the crew went to shore on a fishing boat. The crew has not been seen. Their families are at the harbour gate asking which fishing boat it was.",
+      "score": 332,
+      "rank": 2,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "A boat tied up with its oars shipped is a boat that was left on purpose, not blown away. Somebody meant that boat to be found, and the wind had nothing to do with it.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "The cargo was salt. If the crew took it, the sea will remember the weight and the harbour will remember the price. Ask which buyer got an unexpected load this week.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "I saw a fishing boat leave the harbour in the dark, but I did not see who was in it. The harbour master should count the men who went out, not the boats that came back.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "My son was on that boat. Please stop saying the wind, the sea does not tie oars.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "The harbour master has a cousin who sells fishing licences, so of course he is blaming the wind. Ask him for the licence book before he says the word again.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "Taxila, I am the one who ships through this harbour, and your cousin's fee is in the book where any family can read it. Stop slandering my docks.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A boat left drifting with the oars shipped is either a theft, a murder, or a desertion. Each of those needs a different witness, and the harbour has given none.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day014-003",
+      "slug": "a-bronze-caster-answers-every-question-about-the-lost-wax-method-and-no-question-about-the-cost",
+      "community": "r/AMA",
+      "user": "@copper_worker",
+      "role": "",
+      "group": "common",
+      "title": "AMA: I cast bronze bells and figures by the lost-wax method. Ask about the wax, the furnace, or my fee. I will not discuss the fee.",
+      "body": "I have cast eleven bells and nine figures for the temples of the river towns. The method is slow. You shape the figure in beeswax, cover it in clay, let the wax run out through a channel, pour the molten bronze into the empty space, and break the clay when it has cooled. Ask about the wax, the clay, the furnace, the bronze alloy, or why the south shrine bell cracks in a west wind. I will answer, but my fee is between me and the temple.",
+      "score": 274,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@bell_ringer",
+          "body": "Why does the bell ring louder in the morning? I have timed it every day for a month and the difference is too great to be the wind.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "Does the clay crack when the bronze is poured too hot? My cousin lost a whole mould that way last winter and blamed the bees.",
+          "replies": []
+        },
+        {
+          "user": "@wood_carver",
+          "body": "What wood do you use for the core? I want to carve a model for a bell and the core is always the part that ruins the whole figure.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "Can a bronze figure be made smaller than the mould it came from? I have a seed bowl I want copied and I am not sure the metal will keep the shape.",
+          "replies": []
+        },
+        {
+          "user": "@horse_enthusiast",
+          "body": "Have you ever cast a horse? I would like to know whether the mould has to be exact about the legs or whether you can guess and make the horse look proud.",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "Bell ringer, the morning bell rings louder because the air is cold and dense, and metal sings better in cold air. Stone mason, yes, the clay cracks, and the bees are innocent. Wood carver, the core is the hardest part and you are right to fear it.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "You have answered everything except the fee, which is the only thing I care about. Name it, bronze man, or sell me a bell for free.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day014-004",
+      "slug": "the-dowry-of-the-weaver-girl-is-in-dispute-and-the-weavers-say-the-cloth-was-never-counted",
+      "community": "r/WomenOfAryavarta",
+      "user": "@loom_worker",
+      "role": "",
+      "group": "women",
+      "title": "The weaver girl's dowry is in dispute. The weavers say the cloth was never counted. The groom's family says it was.",
+      "body": "At the wedding in the river lane the bride's family brought twelve bolts of cloth as the dowry. The groom's family now says only eleven arrived. The weaving guild has sent a counter with the bride's cloth, and the counter says twelve. The bride says she counted them herself on the loom before they were packed. Both families are shouting, and the cloth is still in the cart.",
+      "score": 293,
+      "rank": 4,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@weaver_master",
+          "body": "Twelve bolts were woven and twelve were packed. The eleven is a mistake in the groom's ledger, or a bolt was taken off the cart at the ford. Check the ford first.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "The bride's aunt weighed the cart at the ford and it was heavier on the way back than on the way out. Somebody added a bolt, and it was not the bride.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "Dowries are recorded at the wedding tent, not on the cart. The tent book says twelve and the groom's man signed it. He cannot now say eleven without contradicting his own name.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "The argument has become about the cloth, but it started about the girl. Ask the bride what she wants before you count the bolts again.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Twelve bolts of good cloth is a fortune to a lane like this. Nobody argues about twelve unless someone is planning to keep one.",
+          "replies": []
+        },
+        {
+          "user": "@loom_worker",
+          "body": "Grain seller, the cloth is not a grain sack. The bride's family wove it with their own hands for a year. Count them with respect or not at all.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "Put the cloth in the market hall under a clerk's seal and let both families see it tied. The truth is always easier to see when it is in a box with a lid.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day014-005",
+      "slug": "the-goat-that-sits-on-the-dais-has-been-seen-leaving-the-council-hall-with-a-minute-in-its-mouth",
+      "community": "r/VillageLife",
+      "user": "@village_carpenter",
+      "role": "",
+      "group": "common",
+      "title": "The goat on the dais was seen leaving the council hall with a minute in its mouth. Who is responsible for the goat?",
+      "body": "Half the village saw the goat walk out of the council hall at the end of the sitting, with a page of the minute book hanging from its mouth like a flag. The clerk has demanded the page back. The goat has eaten part of the page about the bridge lottery. The village elder says the goat is a guest and cannot be held responsible for anything it reads.",
+      "score": 254,
+      "rank": 5,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@potter_son",
+          "body": "The goat is a better reader than the council. It ate the paragraph about the lottery prize and spat out the paragraph about the ticket price.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The page was the bridge minute and it cannot be replaced by the council until the bridge is finished. The goat has halted the entire bridge lottery.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "If the goat is a guest, the goat should pay for its meal. Put a copper on the dais beside the plaque and see whether the council can count to one.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "The goat was not told to leave the hall. Nobody has ever told the goat anything, and I will not start now.",
+          "replies": []
+        },
+        {
+          "user": "@river_farmer",
+          "body": "Keep the page the goat spat out. It may be the only honest page the council has written this year.",
+          "replies": []
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "The goat is hungry. Feed it the next minute and it will stay at the dais forever, which is the one place the council can see it.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "I will fix the dais so the goat cannot climb the steps. The goat will then have to be carried to the hall, which will teach the council something about dignity.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day014-006",
+      "slug": "the-old-tellers-say-the-dream-you-forget-at-dawn-goes-to-the-river-and-the-boatmen-want-proof",
+      "community": "r/Dharma",
+      "user": "@wandering_rishi",
+      "role": "",
+      "group": "scholars",
+      "title": "The old tellers say a dream you forget at dawn goes to the river. The boatmen want proof.",
+      "body": "A forgotten dream, the tellers say, is carried down to the water by the morning wind and deposited in the river's bed, where it sits until a flood brings it up again. This is why the river is full of half-remembered things. The boatmen say the tellers are selling stories to people who cannot sleep. I say the question is interesting enough to test.",
+      "score": 305,
+      "rank": 6,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "Test it. Sleep on the boat tonight and throw your dream into the river at dawn. If I catch it in my net by noon, I will believe the tellers and charge double.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A dream is the mind's own river, and the mind does not give its things to a stream. The tellers have confused the mind with the mud.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "If the dream goes to the river, then the river knows our secrets. That is a heavier claim than the tellers are prepared to defend.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "The river is full of things nobody remembers, that much is true. The question is whether they remember us, and I would rather not find out in a flood.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "A forgotten dream is a sign the body wanted to be left alone. Do not chase it into the water, rest and let the forgetting finish its work.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I dream of bread every night and forget it by morning, so the river must have a very large bakery. I would like to see the invoice.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A proof for the river would be a dream recovered from the water and matched to a sleeper. Show me one and I will apologise to the tellers at their next fire.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
