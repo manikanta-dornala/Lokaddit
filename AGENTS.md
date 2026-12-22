@@ -70,7 +70,7 @@ Every commenter must exist in `data/people.json`. Reuse a handle for the same pe
 
 ### Make the place feel populated
 
-- Most accounts should be ordinary inhabitants, not famous epic figures. Famous characters should remain occasional participants, not the default cast.
+- Most accounts should be ordinary inhabitants, not famous epic figures. Famous characters should remain occasional participants, not the default cast. Include canonical Mahabharata characters as registered, recognizable participants when the story naturally brings them into public life. Give them distinct voices and motives; do not turn every appearance into a sermon, caricature or plot summary. Let ordinary inhabitants challenge, misunderstand, admire or criticize them. Keep famous characters a minority of the overall population.
 - Give people distinct occupations, locations, concerns, speech habits and levels of knowledge.
 - Use a broad social cross-section: rural workers, craft guilds, traders, forest communities, householders, scholars, officials, soldiers, performers and women in varied roles.
 - A user's occupation should shape what they notice. A ferry keeper thinks about river conditions and fares; a scribe thinks about records; a porter thinks about load, time and wages.
@@ -148,9 +148,9 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-The repository currently contains 17 ordered content packs. Keep this section current when adding future editions.
+The repository currently contains 18 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–017 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 17 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Packs.** Days 001–018 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 18 ordered content packs, and stable thread slugs. Run the validator after every content change.
 - **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
 - **Interface.** Three columns on desktop, a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
 - **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
