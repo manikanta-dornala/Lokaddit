@@ -1,0 +1,205 @@
+{
+  "id": "day-026",
+  "date": "Day 026",
+  "description": "A petition over a damaged field reaches the court; a protective charm is returned with an unusual complaint; a travelling troupe loses its drummer; and two neighbours argue over a mango tree.",
+  "headlines": [
+    {
+      "section": "r/KuruPolitics",
+      "title": "A petition has arrived from farmers whose field was trampled during a royal horse exercise. The stable says the gate was left open by the farmers."
+    },
+    {
+      "section": "r/BoonsAndCurses",
+      "title": "A customer returned a protective charm because he says it made him too lucky and now everyone asks him for loans."
+    },
+    {
+      "section": "r/AMA",
+      "title": "I have performed at fourteen courts and still prefer the market square. Ask me about travelling as a musician."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "My neighbour says the mangoes hanging over his wall belong to him. The tree is rooted in my yard."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day026-001",
+      "slug": "petition-for-field-damaged-by-royal-horses",
+      "community": "r/KuruPolitics",
+      "user": "@vidura_speaks",
+      "role": "Royal administrator · Hastinapura",
+      "group": "royalty",
+      "title": "A petition has arrived from farmers whose field was trampled during a royal horse exercise. The stable says the gate was left open by the farmers.",
+      "body": "The farmers have provided a boundary mark and the stable has provided a duty record. Both may be accurate. The field was used without permission, and the loss must be assessed before the next sowing. A royal animal does not make a household's crop less valuable. The question is who ordered the exercise across that field.",
+      "score": 498,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@stable_boy",
+          "body": "The horses were led through the eastern gate. I was told the field was part of the practice ground.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "It was never part of the practice ground. We have planted there for three seasons.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The order says 'open ground beyond the stable'. It does not name the field.",
+          "replies": []
+        },
+        {
+          "user": "@karna_of_anga",
+          "body": "Ambiguous orders should not be paid for by the person whose crop is destroyed.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "The stable will compensate the farmers from its exercise account. The boundary will be marked before the next training.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "A boundary marker is cheaper than a second petition.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day026-002",
+      "slug": "protective-charm-returned-for-making-owner-too-lucky",
+      "community": "r/BoonsAndCurses",
+      "user": "@amulet_seller",
+      "role": "Charm and trinket seller · Kashi market",
+      "group": "trade",
+      "title": "A customer returned a protective charm because he says it made him too lucky and now everyone asks him for loans.",
+      "body": "He won a small wager, found a lost ring and received a better price for his cart. His neighbours have decided he must share the fortune. He wants the charm removed from his life. I told him the charm cannot be blamed for the requests, but he says the trouble began when he wore it. I have returned his payment. The charm is now hanging above my stall, which may be unwise.",
+      "score": 451,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@small_lender",
+          "body": "If the neighbours want loans, ask them to bring accounts instead of stories about luck.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "He may be uncomfortable with attention rather than with the charm itself.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A lucky event does not create a debt to the whole lane.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "The ring belonged to the washer's sister. He should return that before calling himself fortunate.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "The ring has been returned. The cart price was fair. The charm remains above my stall, and nobody has asked for it today.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "A charm that attracts customers but not buyers is a difficult business partner.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day026-003",
+      "slug": "ama-musician-who-has-played-at-fourteen-courts",
+      "community": "r/AMA",
+      "user": "@travelling_musician",
+      "role": "Musician · Across Aryavarta",
+      "group": "women",
+      "title": "I have performed at fourteen courts and still prefer the market square. Ask me about travelling as a musician.",
+      "body": "A court gives you a roof and a meal, but the patron may decide what you are allowed to sing. A market gives you noise, dust and an audience that leaves whenever it likes. I have learned to carry spare strings, keep my own earnings separate and never trust a promise that begins with 'after the performance'.",
+      "score": 404,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@dancer",
+          "body": "Which court had the worst food? This is the only answer I require.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "The worst food is always served by a cook who says the king likes it.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Have you ever refused a song request from a powerful patron?",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "Yes. I offered a different song and explained that the requested one belonged to a mourning household. The patron was displeased, but the musicians stood with me.",
+          "replies": []
+        },
+        {
+          "user": "@janaka_reader",
+          "body": "How do you keep a troupe paid when a patron delays the promised amount?",
+          "replies": []
+        },
+        {
+          "user": "@travelling_musician",
+          "body": "We agree on a small payment before travelling and the rest after the performance. If they refuse the first part, we do not unpack the instruments.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day026-004",
+      "slug": "mango-tree-branches-crossing-neighbour-wall",
+      "community": "r/VillageLife",
+      "user": "@market_woman",
+      "role": "Vegetable seller · Matsya",
+      "group": "women",
+      "title": "My neighbour says the mangoes hanging over his wall belong to him. The tree is rooted in my yard.",
+      "body": "He has been collecting the fruit for years, and I have not objected because the branches shade his courtyard. This season the fruit is heavy and he has started selling it. I asked for half the sale. He says the shade is payment enough. We need a rule before the next harvest, not a quarrel with baskets flying over a wall.",
+      "score": 357,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@village_elder",
+          "body": "The tree belongs to the household where its roots stand, but fallen fruit and overhanging branches need a local agreement.",
+          "replies": []
+        },
+        {
+          "user": "@wood_carver",
+          "body": "I can trim the branch without harming the tree. That will not settle who owns this year's fruit.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "The neighbour's children have always gathered the fallen mangoes. Do not punish them for an adult's argument.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A custom that was harmless when fruit was shared may become unfair when one household begins selling it.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "We agreed the neighbour may keep fruit that falls inside his yard; fruit picked from the branch will be divided.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "May the tree survive the legal proceedings. It has done nothing wrong.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
