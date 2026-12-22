@@ -87,7 +87,7 @@ p{margin:0}
 .sorts button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:650;box-shadow:var(--shadow)}
 .count{font-size:12.5px;color:var(--muted);margin:10px 0 10px}
 .feed{display:flex;flex-direction:column;gap:10px}
-.card{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.card{overflow-wrap:anywhere;display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
 .score{display:flex;flex-direction:column;align-items:center;min-width:34px;color:var(--muted);font-size:12px;padding-top:2px}
 .score b{color:var(--ink);font-size:14px}
 .card .meta,.thread .meta{display:flex;flex-wrap:wrap;gap:5px;font-size:12.5px;color:var(--muted)}
@@ -110,7 +110,7 @@ p{margin:0}
 /* thread page */
 .crumbs{font-size:13px;color:var(--muted);margin-bottom:10px}
 .crumbs a:hover{color:var(--accent)}
-.thread{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.thread{overflow-wrap:anywhere;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
 .thread h1{font-size:26px;margin:10px 0 12px}
 .thread .op{font-size:15.5px;line-height:1.65;white-space:pre-line}
 .actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 4px;padding-top:14px;border-top:1px solid var(--line)}
@@ -149,9 +149,10 @@ footer a{text-decoration:underline}
   .shell{grid-template-columns:minmax(0,1fr);padding:12px 12px 0;gap:12px}
   .side{display:none}
   .chips{display:flex}
-  .bar{padding:10px 12px;gap:10px}
+  .bar{padding:10px 12px;gap:10px;flex-wrap:wrap}
   .bar .search{order:5;flex:1 0 100%;max-width:none;margin:0}
   .logo{font-size:21px}
+  .search input{font-size:16px}
   .logo small{display:none}
   .bar .btn.hide-sm{display:none}
   .feedhead h1{font-size:21px}

@@ -1,0 +1,498 @@
+{
+  "id": "day-006",
+  "date": "Day 006",
+  "description": "The river fare, the guard roster, the caravan accounts and the stall form move forward; the palace bell acquires a written tally.",
+  "headlines": [
+    {
+      "section": "KURU COURT",
+      "title": "Partial payment proposed for guards whose names are confirmed"
+    },
+    {
+      "section": "MATSYA",
+      "title": "Ferry fares stand on flood days, the collector says"
+    },
+    {
+      "section": "TRADE",
+      "title": "Caravan accounts print a toll that carries no receipt"
+    },
+    {
+      "section": "MATSYA",
+      "title": "Council minute records a stallholder's request in her own name"
+    },
+    {
+      "section": "ROYAL STABLES",
+      "title": "The palace bell is now logged on a sheet in the feed room"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day006-001",
+      "slug": "the-river-is-too-high-for-the-ferry-but-the-fare-still-applies",
+      "community": "r/VillageLife",
+      "user": "@ferry_keeper",
+      "role": "Ferry keeper · Yamuna crossing",
+      "group": "common",
+      "title": "The river is too high for the ferry. The fare still applies on the days we do not cross.",
+      "body": "The new charge was set for ordinary crossings. Since the flood water rose, we have stopped the boats on three days, but the collector at the landing still asks for the full fare when a passenger buys a pass. I have written down the days and the names of those turned back. Someone on the far bank must decide how a lost day is recorded.",
+      "score": 74,
+      "rank": 1,
+      "time": "Today · early morning",
+      "thread": [
+        {
+          "user": "@ferry_customer",
+          "body": "I bought a monthly pass and the boat did not move for two days. I am asking for the days back, not an apology.",
+          "replies": [
+            {
+              "user": "@ferry_keeper",
+              "body": "Keep the pass stub. The collector has asked for stubs before, and he will not accept a memory.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@river_boatman",
+          "body": "High water is worse for us than low water. Cargo boats wait at the landing while the fare is still counted per trip.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Do the fishermen pay the same? My sister lost two market days last week and still paid for the crossing.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Ask the toll office to publish the flood-day rule before the next high water, not after the next complaint.",
+          "replies": [
+            {
+              "user": "@fisher_child",
+              "body": "My uncle says the rule is written somewhere, but nobody has read it since the old keeper left.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Is the fare for the boat or for the traveller? If the boat does not cross, the traveller has not received the service.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The traveller paid for a crossing and the boat did not give one. That is the simplest argument I can make, and I have made it at the landing.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "I cross twice a week to wash for the landing houses. Please do not forget the washers when the rule is written.",
+          "replies": [
+            {
+              "user": "@ferry_customer",
+              "body": "Agreed. A washer's day is still a working day, whatever the boat is doing.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@fisher_woman",
+          "body": "The fish carts cross at dawn when the water is lower. Ask whether the flood rule has a morning exception.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "A sick passenger cannot wait three days for the water to drop. Is there any crossing for the ill?",
+          "replies": [
+            {
+              "user": "@ferry_keeper",
+              "body": "There is a small boat for emergencies, but it sits on the upper bank and nobody knows to ask for it.",
+              "replies": [
+                {
+                  "user": "@village_healer",
+                  "body": "Then the emergency boat should be named in the rule, and a healer's word should be enough to call it.",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@potter_son",
+          "body": "My uncle's kiln delivery waited on the far bank for a boat that was not running. Who pays the carter for that wait?",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day006-002",
+      "slug": "the-missing-duty-roster-was-found-in-the-stores-copy",
+      "community": "r/KuruPolitics",
+      "user": "@court_observer",
+      "role": "Court correspondent · Hastinapura",
+      "group": "royalty",
+      "title": "The missing duty roster was found in the stores copy. Three outer-gate names are now confirmed.",
+      "body": "The stores office had kept a copy from the wrong month, which explains why several guards were left out of the earlier list. The clerk has now matched the original watches against the stores record. The treasury says verified guards may receive partial payment in two stages, the first within a month. No date has been given for the rest of the claims.",
+      "score": 191,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@hastinapura_guard",
+          "body": "Two stages is better than another letter. But tell me which men are in the first stage. My sergeant asks me every morning.",
+          "replies": [
+            {
+              "user": "@young_guard",
+              "body": "The first stage should follow the names on the stores copy, not the rank of the sergeant who signed it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "The copy was wrong by one month, not by one name. I have asked the stores office how a copy can be wrong by a whole watch.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "A partial payment is not forgiveness. The unpaid remainder must stay in the register with its reason beside it.",
+          "replies": [
+            {
+              "user": "@court_observer",
+              "body": "The draft says exactly that. I will report the clause when the council publishes it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "A guard who receives half his wage this month still owes the grain shop the other half. Partial pay has a cost in our market too.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Why was the stores copy trusted over the guards' own log? The lantern record already showed who stood watch.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "I delivered water to that gate every night of the watch. The carriers' delivery book should count as well.",
+          "replies": [
+            {
+              "user": "@hastinapura_guard",
+              "body": "Add it to the file. Every independent record helps, even the ones written by people nobody thinks to ask.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@court_observer",
+          "body": "I have asked the treasury whether the delivery book can be entered as evidence. I expect an answer after the next council sitting.",
+          "replies": []
+        },
+        {
+          "user": "@loom_worker",
+          "body": "Another name from the second watch is missing from the stores copy too. Check the north gate lists before you call the copy complete.",
+          "replies": [
+            {
+              "user": "@quartermaster_kuru",
+              "body": "The north gate list is with the stores office. I will request it in writing, and the request will go into the minute.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@stone_mason",
+          "body": "Masons who worked the gate wall after the storm were sent home on the same days. Put them in the roster review as well.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Who checked the copy against the original before it was filed? That signature is the one I want to see.",
+          "replies": [
+            {
+              "user": "@court_observer",
+              "body": "The stores clerk signed the cover page. I have now seen the signature myself, and it is not the clerk's usual hand.",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day006-003",
+      "slug": "caravan-accounts-are-published-the-third-toll-was-a-clerks-error",
+      "community": "r/TradeRoutes",
+      "user": "@merchant_of_taxila",
+      "role": "Caravan merchant · Taxila",
+      "group": "trade",
+      "title": "The caravan accounts are published. The third toll charge was a clerk's error, but the clerk still collects it.",
+      "body": "I have printed the accounts for the northern run: the customary toll, the road contribution and the unsealed fee. The toll office says the third charge was never authorised. Yet the same clerk still collects it at the lower gate, because nobody has told him otherwise. Losses from delay are listed separately, as our accountant asked.",
+      "score": 129,
+      "rank": 3,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@caravan_accountant",
+          "body": "The ledger matches the receipts for the first two charges. The third has no receipt number at all. Please attach the blank slip so no one doubts the figure.",
+          "replies": [
+            {
+              "user": "@merchant_of_taxila",
+              "body": "The blank slip is in the printed copy. It is blank because the clerk wrote nothing on it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "So the buyer paid for a toll that was never authorised. The merchant can publish the figures, but the buyer still carries the cost.",
+          "replies": [
+            {
+              "user": "@dwaraka_shipping",
+              "body": "Which is why a toll without a receipt should be refused at the gate, not refunded later at the market.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Are the losses from delay listed separately because the merchant wants the accounts to look generous?",
+          "replies": [
+            {
+              "user": "@merchant_of_taxila",
+              "body": "They are separated because a broken axle is not a toll. Judge the numbers, not my motive.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@salt_trader",
+          "body": "The lower gate is the one we use. I will ask the carters to note every collection by time and by the clerk's name.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "A clerk who collects without a seal is in the same position as a scale that has not been tested. The record should show who did it.",
+          "replies": []
+        },
+        {
+          "user": "@cart_guard",
+          "body": "At the road posts the clerk shows his seal half the time. The other half he shows nothing and holds out his hand.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "I will publish the coastal rate with and without the unsealed fee, so the comparison is honest for both routes.",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "Pilgrims crossing the northern pass pay the same fee, and nobody gives us a slip either.",
+          "replies": [
+            {
+              "user": "@merchant_of_taxila",
+              "body": "Then the pilgrims' slip should be the first thing the toll office is asked to produce.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@tax_collector",
+          "body": "I have no authority over the lower gate. The clerk there reports to the road office, not to my ledger, so please direct the complaint there.",
+          "replies": [
+            {
+              "user": "@caravan_accountant",
+              "body": "The road office has not answered our first letter. A second letter with the blank slip attached will be harder to ignore.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_taxila",
+          "body": "Write the clerk's full name beside each collection. Initials make a dispute harder to settle later.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "The lower gate also charges for mending a broken wheel, and that is not a toll at all.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day006-004",
+      "slug": "the-council-has-read-the-procedure-but-the-form-still-names-a-guardian",
+      "community": "r/WomenOfAryavarta",
+      "user": "@anonymous_dairywoman",
+      "role": "Dairy seller · Matsya",
+      "group": "women",
+      "title": "The council has read the procedure. The licence form still has a line for a male guardian.",
+      "body": "The clerk sent the written procedure to my stall, and it says nothing about a male relative. The licence transfer form, however, still has a line marked 'male guardian to sign'. I attended the council myself and my request is minuted. No one has told me whether the line is a rule or an old habit of the printer. I want it removed from the form, not argued over at the stall.",
+      "score": 218,
+      "rank": 4,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@market_clerk",
+          "body": "The form was printed before the procedure was adopted, so the line is an old remnant. I have asked the printer to stop using the old stock.",
+          "replies": [
+            {
+              "user": "@anonymous_dairywoman",
+              "body": "Old stock is already in the market office. Will the clerk stamp each one, or only the new forms?",
+              "replies": [
+                {
+                  "user": "@market_clerk",
+                  "body": "I will stamp the old forms as void. It is slower, but it is honest.",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "user": "@mithila_reader",
+          "body": "An old form that a clerk still uses is a rule in practice, whatever the procedure says. The minute should record that.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "The potters' guild forms have no such line. Compare them with the market form before you accept the difference as custom.",
+          "replies": []
+        },
+        {
+          "user": "@draupadi_discourse",
+          "body": "You attended alone and your request is in the minute. That is the record you should keep, so keep the copy.",
+          "replies": [
+            {
+              "user": "@anonymous_dairywoman",
+              "body": "I have three copies of the minute. The council has one, and I am not sure it is the same one.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_woman",
+          "body": "My own form has the same line. I signed it when my husband died and did not read it. Please check every form in the market.",
+          "replies": [
+            {
+              "user": "@mithila_reader",
+              "body": "Reading it now is right. Note which year you signed, because the printing date may tell us which stock it came from.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A stamp on old forms does not explain why the line was printed in the first place. Ask who ordered the first print run.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "The seed market has a similar form for sowing permits. Nobody has ever asked why it names the husband first.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "Scales and forms have something in common: a wrong line stays in use until someone asks what it measures.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "My neighbour's transfer was refused last year on the same line. Nobody told her which line it was.",
+          "replies": [
+            {
+              "user": "@anonymous_dairywoman",
+              "body": "Then bring her name to the council too. Two refusals on one line look like a pattern, not a mistake.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "Our sisters' kiln lease was written in a man's name as well. We signed it because the clerk said the form was fixed.",
+          "replies": [
+            {
+              "user": "@draupadi_discourse",
+              "body": "Then the lease should be read again from the start, and the clerk should be asked why he said the form was fixed.",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day006-005",
+      "slug": "the-stable-has-started-a-written-tally-and-the-horse-has-started-reading-it",
+      "community": "r/WeirdAryavarta",
+      "user": "@stable_boy",
+      "role": "Stable hand · Hastinapura",
+      "group": "common",
+      "title": "The stable has started a written tally for the bell. The horse has started reading it.",
+      "body": "The stable master now writes every ring on a tally sheet hung by the feed room. There are two entries for feeding, one for the inspector and one for the cook, who rang it by mistake. This morning the horse reached the sheet before we did and stood beside it as if it meant to correct the figures. I am not sure this counts as progress.",
+      "score": 147,
+      "rank": 5,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@horse_enthusiast",
+          "body": "Put the cook's ring under its own heading. Mixing a kitchen with a summons is how the tally got into this state.",
+          "replies": [
+            {
+              "user": "@stable_boy",
+              "body": "The cook has asked for a heading of her own. I have agreed, provided she rings more quietly.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "A horse that reads the tally is worth more than a groom who does not. Keep the sheet dry.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "I hear the sheet has been copied to the palace. The line 'horse may not need announcing' is now in an archive somewhere.",
+          "replies": []
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "Do not let the horse see the sheet every morning. It will begin to expect its name written beside a reward.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "If the palace keeps a tally for bells, may we have one for wages too? At least the bell gets answered.",
+          "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "I ring a bell for the water rounds as well. Please record mine separately, or the stable will count my carts as horses.",
+          "replies": [
+            {
+              "user": "@stable_boy",
+              "body": "It is recorded in the third row, marked water carrier. The horse has not yet objected to the entry.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "Will the tally keep the times as well as the counts? A horse that comes at dusk means something different.",
+          "replies": [
+            {
+              "user": "@stable_boy",
+              "body": "The times are written in the margin. The horse does not read the margin, so it is not yet a problem.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dancer",
+          "body": "The bell rang during my song at the stable gate and the horse stood still for the whole verse. I want that noted.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_child",
+          "body": "The river horse is a different animal and does not answer bells at all. Do not confuse the two sheets.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
