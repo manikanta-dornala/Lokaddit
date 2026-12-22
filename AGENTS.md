@@ -148,9 +148,9 @@ Every comment body must be unique across the whole archive. `scripts/validate-co
 
 ## Current state
 
-The repository currently contains 18 ordered content packs. Keep this section current when adding future editions.
+The repository currently contains 19 ordered content packs. Keep this section current when adding future editions.
 
-- **Packs.** Days 001–018 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 18 ordered content packs, and stable thread slugs. Run the validator after every content change.
+- **Packs.** Days 001–019 are loaded in `data/manifest.json`. The archive contains recurring fictional inhabitants, 19 ordered content packs, and stable thread slugs. Run the validator after every content change.
 - **Routes.** The page routes on the hash: `#/` home, `#/r/<community>`, `#/g/<group>`, `#/list/<popular|latest|ama|dharma>`, `#/search?q=`, and `#/t/<slug>` for threads. Threads are full pages, so clicks on empty space never navigate. Legacy `?thread=` links are redirected on load.
 - **Interface.** Three columns on desktop, a chip nav on phones, a search box that also appears on phones, sort tabs (For you, New, Controversial), and collapsible replies. Light and dark themes are both defined as tokens: light uses cool slate and teal, and dark uses ink-blue and cyan.
 - **Recurring people.** `@bell_ringer` (stable bell keeper) and `@scale_keeper` (market scale keeper) are registered in `people.json`. They anchor running jokes: the royal horse who ignores the bell, tracked on a tally, and the market scale that Day 003 resolves.
@@ -194,6 +194,8 @@ Pacing: one pack per commit. Do not edit published packs to fit new ones.
 - **No real people alive today.** Never write about living public figures, celebrities, or identifiable modern people, whether as characters or as borrowed story arcs. Cast only invented inhabitants of the Mahabharata-age setting and mythic or legendary figures.
 - **Ordinary people of the era are welcome.** Potters, ferry keepers, weavers, clerks and farmers are invented inhabitants, and they make up most of the cast.
 - **Any myth or legend is fine.** Borrow story arcs freely from mythology, folklore and epic, as long as the people in them are legendary, not alive today.
+- **Occult and supernatural threads are welcome.** Include mantras, spells, curses, boons, vows, omens, dreams, ghosts, yakshas, nagas, spirits, protective charms, astrologers and competing folk explanations. Give these topics dedicated communities when useful. Keep claims culturally and narratively grounded; let believers, sceptics and practitioners disagree.
+- **Keep magic fictional and non-instructional.** Do not provide real-world spell recipes, operational ritual steps, coercive instructions or harmful formulas. Describe alleged effects, stories, symbols, disputes, costs, fears and consequences rather than teaching a procedure. Never present invented lore as canonical scripture.
 - **Stories can be as elaborate as the pack needs.** Legends, superstitions, quirks, events and long threads are all in scope.
 - **No real-world instructions.** Do not write recipes, procedures or formulas that could be used for real harm, including spell ingredients and steps. Present folk belief as argument, rumour and fee disputes, not as working procedure.
 - **Cover the whole life of the setting.** Each pack should include at least one festival or seasonal rite, one religious or ritual matter, one period tool or craft problem (plough, kiln, water clock, loom, bronze casting, lamp), and some casual, unguarded chatter between people who know each other.
