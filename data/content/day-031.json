@@ -1,0 +1,339 @@
+{
+  "id": "day-031",
+  "date": "Day 031",
+  "description": "A travelling bard brings an old royal story into a market argument, while ordinary life continues through a disputed ferry toll, a loom apprenticeship, a strange forest encounter, a court rumour and an uncomfortable question about who may study.",
+  "headlines": [
+    {
+      "section": "r/Dharma",
+      "title": "A bard's account of Bhishma's vow has three versions, and the fourth is being shouted by a potter."
+    },
+    {
+      "section": "r/TradeRoutes",
+      "title": "The ferry guild says the new toll is temporary. The boatmen would like to know what temporary means."
+    },
+    {
+      "section": "r/WomenOfAryavarta",
+      "title": "A loom apprentice asks why the guild will teach her to weave but not let her keep the pattern book."
+    },
+    {
+      "section": "r/OmensAndDreams",
+      "title": "A forest path has fresh footprints that stop at a dry stream."
+    },
+    {
+      "section": "r/KuruPolitics",
+      "title": "A rumour about a royal visit has sent three markets into a state of unnecessary preparation."
+    },
+    {
+      "section": "r/AMA",
+      "title": "I copy manuscripts for a living. Ask me what people try to hide in the margins."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day031-001",
+      "slug": "four-tellings-of-bhishmas-vow-at-the-potters-market",
+      "community": "r/Dharma",
+      "user": "@young_poet",
+      "role": "Poet · Panchala",
+      "group": "scholars",
+      "title": "A bard's account of Bhishma's vow has three versions, and the fourth is being shouted by a potter.",
+      "body": "A travelling singer performed the story of Devavrata's vow at the market. An old listener corrected the order of events, a Kuru guard objected to a phrase, and a potter declared that the whole tale proves princes should never make promises before asking who will pay for them. The singer says he learned his version from his teacher's teacher. Which version do people trust, and why?",
+      "score": 451,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@narada_muni",
+          "body": "A story that travels will gather ornaments. Ask the singer what his teacher left out, not only what he added.",
+          "replies": [
+            {
+              "user": "@young_poet",
+              "body": "He says his teacher omitted the part that made the audience sleepy. The audience disagrees about which part that was.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "The question is not whether the vow was noble. It is whether those who inherited its consequences had any voice in it.",
+          "replies": [
+            {
+              "user": "@vidura_speaks",
+              "body": "A vow may bind the speaker, but its effects can reach people who never consented. That deserves examination.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "The guard in the song was not from the Kuru household. I know the family account, and the singer has mixed two generations.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "I was promised a kiln roof by a patron once. His son inherited the promise and I inherited the rain. Forgive me if I am suspicious of noble vows.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Four versions do not make four witnesses. They make a reason to ask where the story came from.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day031-002",
+      "slug": "ferry-toll-temporary-for-how-many-moons",
+      "community": "r/TradeRoutes",
+      "user": "@ferry_keeper",
+      "role": "Ferry keeper · Yamuna crossing",
+      "group": "trade",
+      "title": "The ferry guild says the new toll is temporary. The boatmen would like to know what temporary means.",
+      "body": "The crossing has been ordered to collect an extra measure from each loaded cart until the landing stones are repaired. No one has told us how many market days this will last. Passengers are paying the same as before, which means the cart owners are arguing with us instead of the officials who issued the order. The stones are still cracked.",
+      "score": 397,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@tax_collector",
+          "body": "The order says until the landing is safe. I have not been given a completion date either.",
+          "replies": [
+            {
+              "user": "@ferry_keeper",
+              "body": "Then write that on the board. People assume the boatman invented the charge when the board is blank.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "A cart pays more, but the bull still has to stand in the same mud. Who is repairing the approach road?",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "A temporary levy without a public account becomes permanent by habit. Show the collected amount and the repair expense.",
+          "replies": [
+            {
+              "user": "@caravan_accountant",
+              "body": "I can keep a copy of the tally if the guild posts one at both ends.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "I watched a child slip on the landing yesterday. Repair it first, argue over the measure second.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The official who announced the levy left before the first cart arrived. Convenient timing.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day031-003",
+      "slug": "loom-guild-will-teach-me-but-not-share-pattern-book",
+      "community": "r/WomenOfAryavarta",
+      "user": "@loom_worker",
+      "role": "Loom worker · Matsya river settlements",
+      "group": "women",
+      "title": "A loom apprentice asks why the guild will teach her to weave but not let her keep the pattern book.",
+      "body": "I have learned the border pattern and can now weave it without help. The guild master says the pattern book stays locked because apprentices may copy designs and sell them elsewhere. The senior men take the book home when they need it. I am not asking to own the guild's records. I want the same chance to study them, and a clear rule about who may copy what.",
+      "score": 365,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@weaver_master",
+          "body": "The book contains designs paid for by several households. Access should be recorded, not denied by habit.",
+          "replies": [
+            {
+              "user": "@loom_worker",
+              "body": "I would accept a record of who borrows it. I will not accept being told that looking at it is theft.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "A rule that changes with the reader is not a rule. Put the names of permitted readers in the guild record.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "If a design is copied, the guild should decide whether it is shared craft or a paid commission. Those are different disputes.",
+          "replies": [
+            {
+              "user": "@market_woman",
+              "body": "Funny how the dispute becomes complicated only after a woman asks to see the book.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@dharma_debater",
+          "body": "Teaching a skill while withholding the knowledge needed to advance it is a curious form of generosity.",
+          "replies": []
+        },
+        {
+          "user": "@loom_worker",
+          "body": "Two other apprentices have asked to sign the request with me. We will bring it to the next guild meeting.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day031-004",
+      "slug": "footprints-stop-at-the-dry-stream-bed",
+      "community": "r/WeirdAryavarta",
+      "user": "@forest_dweller",
+      "role": "Forest settlement resident · Nishada lands",
+      "group": "forest",
+      "title": "A forest path has fresh footprints that stop at a dry stream.",
+      "body": "Three of us followed the prints after finding them near the old sal trees. They were clear in the dust and went straight down into the stream bed. On the far bank there were none. The stream has been dry for weeks. One hunter says an animal crossed over stone; my aunt says the grove keeper has returned; I think someone knows a path we do not.",
+      "score": 332,
+      "rank": 4,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@forest_hunter",
+          "body": "There is a shelf of rock beneath the eastern bank. A person could cross without leaving a print on the far side if they climbed out there.",
+          "replies": [
+            {
+              "user": "@forest_dweller",
+              "body": "We checked the eastern bank. There is a fresh scrape on the stone, but no mark above it.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "An old tale says the grove keeper walks only where water once ran. That is a tale, not a map.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "Did all three of you see the prints before you spoke to one another? Memory can borrow details quickly.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "I have a token said to keep travellers from losing their path. No, I will not claim it explains the footprints.",
+          "replies": [
+            {
+              "user": "@skeptic_arya",
+              "body": "A rare moment of restraint from the market's most persuasive seller.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@forest_gatherer",
+          "body": "There was a smell of wet earth near the roots, although the stream is dry. I am going back in daylight.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day031-005",
+      "slug": "royal-visit-rumour-clears-market-stalls",
+      "community": "r/KuruPolitics",
+      "user": "@court_observer",
+      "role": "Court correspondent · Hastinapura",
+      "group": "royalty",
+      "title": "A rumour about a royal visit has sent three markets into a state of unnecessary preparation.",
+      "body": "A messenger was seen asking about road conditions near the western gate. By midday, one market had hidden its cracked scales, another had swept the whole street, and a third had begun arguing over who would present a garland. No proclamation has been issued. The messenger says he was checking the route for a grain convoy. The garland makers are unconvinced.",
+      "score": 291,
+      "rank": 5,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@vidura_speaks",
+          "body": "A public road should be fit for travel whether a prince uses it or a grain cart does.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The scales were cracked before the messenger arrived. At least the rumour has made someone repair one.",
+          "replies": [
+            {
+              "user": "@scale_keeper",
+              "body": "One scale has been repaired. The other is still being used by a man who insists the crack is decorative.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@young_guard",
+          "body": "We were told to inspect the western road. No one mentioned a royal party. I would like the markets to stop asking me what colour the prince's horses are.",
+          "replies": []
+        },
+        {
+          "user": "@dancer",
+          "body": "If there is no royal visit, who is paying for the musicians already hired?",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The messenger has confirmed the convoy route. The garland makers are now selling the flowers to the temple kitchen.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day031-006",
+      "slug": "scribe-ama-marginal-notes-and-hidden-corrections",
+      "community": "r/AMA",
+      "user": "@scribe_apprentice",
+      "role": "Scribe apprentice · Hastinapura",
+      "group": "scholars",
+      "title": "I copy manuscripts for a living. Ask me what people try to hide in the margins.",
+      "body": "A manuscript is rarely as quiet as its owner imagines. I have seen a teacher correct a verse, a merchant add the price of a borrowed book, and a student write an argument in the margin because the main text was too expensive to replace. I will answer questions about copying, damaged leaves, disputed readings and the strange things people ask a scribe to erase.",
+      "score": 258,
+      "rank": 6,
+      "time": "Late night",
+      "thread": [
+        {
+          "user": "@mithila_reader",
+          "body": "How do you decide which spelling to preserve when two copies differ?",
+          "replies": [
+            {
+              "user": "@scribe_apprentice",
+              "body": "I note the difference when it changes the meaning. If it is only a local spelling, I follow the copy requested by the teacher and keep the other form in my notes.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Have you ever been asked to remove a name from a record?",
+          "replies": [
+            {
+              "user": "@scribe_apprentice",
+              "body": "Yes. Usually by someone who wants the debt remembered but the witness forgotten.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Can you copy a recipe for kiln glaze? My brother claims he has invented one and I suspect he has merely forgotten the old one.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "Do not let a patron call a correction an error when the first version was written to favour him.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The margins are where the honest people live, apparently.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
