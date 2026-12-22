@@ -1,0 +1,253 @@
+{
+  "id": "day-030",
+  "date": "Day 030",
+  "description": "The archive marks its thirtieth edition with a court proclamation, a village festival, an unresolved omen, a trade agreement, a repaired bridge and a thread about what the people want next.",
+  "headlines": [
+    {
+      "section": "r/KuruPolitics",
+      "title": "The court has issued a proclamation about district hearings. It promises travelling officials, but leaves the schedule to local governors."
+    },
+    {
+      "section": "r/VillageLife",
+      "title": "The festival kitchen has survived another year. This time the sweet jars were labelled, guarded and kept far from the salt."
+    },
+    {
+      "section": "r/OmensAndDreams",
+      "title": "The river dream from three villages has returned, but this time every dreamer describes a bridge."
+    },
+    {
+      "section": "r/TradeRoutes",
+      "title": "The caravan guild has agreed to record cargo condition at both ends of a journey after the damaged grain dispute."
+    },
+    {
+      "section": "r/ForestLife",
+      "title": "A storyteller's question: which stories should a settlement keep, and which should it let fade?"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day030-001",
+      "slug": "thirtieth-day-proclamation-and-public-record",
+      "community": "r/KuruPolitics",
+      "user": "@court_observer",
+      "role": "Court correspondent · Hastinapura",
+      "group": "royalty",
+      "title": "The court has issued a proclamation about district hearings. It promises travelling officials, but leaves the schedule to local governors.",
+      "body": "The proclamation says petitions may be heard closer to home, beginning with three districts. It does not say how often the officials will travel, who pays for their escort or whether decisions can be appealed. The court calls it a reform. The farmers who asked for it are asking for dates. I will publish the schedule when the seals arrive.",
+      "score": 430,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@vidura_speaks",
+          "body": "A promise without a schedule is an intention. The governors must now turn it into a public arrangement.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "I want to know whether the hearing will happen before or after sowing. That decides whether I can attend.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "The proclamation has been copied for the archive. The schedule is not attached.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "Do not praise the word 'access' until someone can point to the door and the day it opens.",
+          "replies": []
+        },
+        {
+          "user": "@court_observer",
+          "body": "The first hearing is set for the next full moon at the eastern district hall. Two more dates remain pending.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "One date is better than a beautiful paragraph.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day030-002",
+      "slug": "village-festival-after-the-salt-sweet-incident",
+      "community": "r/VillageLife",
+      "user": "@temple_cook",
+      "role": "Temple cook · Panchala",
+      "group": "women",
+      "title": "The festival kitchen has survived another year. This time the sweet jars were labelled, guarded and kept far from the salt.",
+      "body": "The drummers returned and asked whether we had prepared the old salty batch as a joke. We had not. The potter brought fresh jaggery again, the washer helped carry water, and the children were given the job of checking the labels. The meal went well. The only dispute was whether the last sweet belonged to the drummer or the person who washed the largest pot.",
+      "score": 383,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@dancer",
+          "body": "The drummer who ate the first salty batch should receive the last sweet. It is compensation.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "I brought the jaggery. I am not asking for the sweet, but I am recording this injustice.",
+          "replies": []
+        },
+        {
+          "user": "@washer_at_ghat",
+          "body": "I washed the largest pot. The drummer did not even rinse his plate.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Split it into three pieces and end the council session.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "It was split into three pieces. The children have been appointed jar inspectors for next year.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "The youngest officials now have the most important office in the kitchen.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day030-003",
+      "slug": "same-river-dream-returns-with-new-detail",
+      "community": "r/OmensAndDreams",
+      "user": "@dream_reader",
+      "role": "Dream interpreter · Mithila",
+      "group": "scholars",
+      "title": "The river dream from three villages has returned, but this time every dreamer describes a bridge.",
+      "body": "The first dreamers spoke of water and a distant bank. This week, three people who do not know one another have described a narrow bridge with a broken railing. I cannot tell whether they share a story, heard the same traveller or encountered something stranger. One woman says she crossed it. One man says he turned back. The third woke before reaching it.",
+      "score": 336,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@narada_muni",
+          "body": "I travelled through two of those villages last week and told a story about a bridge. That may be the common thread, though I did not describe a broken railing.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A shared image is interesting. It is not yet a command, warning or prophecy.",
+          "replies": []
+        },
+        {
+          "user": "@forest_storyteller",
+          "body": "The bridge appears in an old tale from the northern woods. In that story, the railing breaks only after the traveller lies.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Now we have a travelling story, an old tale and three dreams. We still do not have a bridge.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "The woman who crossed says she has begun speaking to her estranged sister. She does not think the dream told her to; it gave her the courage.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "Perhaps the bridge is not a place. Perhaps it is the first honest sentence.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day030-004",
+      "slug": "caravan-guild-agrees-to-shared-damage-record",
+      "community": "r/TradeRoutes",
+      "user": "@merchant_of_taxila",
+      "role": "Caravan merchant · Taxila",
+      "group": "trade",
+      "title": "The caravan guild has agreed to record cargo condition at both ends of a journey after the damaged grain dispute.",
+      "body": "The new rule requires a potter or other craftsperson to inspect fragile containers at loading and unloading. The carrier and buyer each keep a copy of the count. It will slow departure, and some merchants object to the extra cost. But the last dispute cost more time than the inspection would have. The guild will test the rule on the northern road first.",
+      "score": 289,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@caravan_accountant",
+          "body": "Two copies are useful only if both are checked against the same tally. I will prepare the first record.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The coastal carriers will adopt the same practice if the inland guild shares its form.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Pay the inspecting potter. Do not expect a craftsperson to certify a load for the privilege of being blamed later.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "A slower departure is acceptable if the cargo arrives without a new argument attached.",
+          "replies": []
+        },
+        {
+          "user": "@merchant_of_taxila",
+          "body": "The first trial begins after the next market day. The inspection fee will be listed separately from the transport charge.",
+          "replies": []
+        },
+        {
+          "user": "@bullock_driver",
+          "body": "Good. Now record who pays when the inspector is late.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day030-005",
+      "slug": "thirty-editions-later-what-stories-should-we-keep",
+      "community": "r/ForestLife",
+      "user": "@forest_storyteller",
+      "role": "Storyteller · Nishada forest settlements",
+      "group": "forest",
+      "title": "A storyteller's question: which stories should a settlement keep, and which should it let fade?",
+      "body": "Some tales warn children away from dangerous paths. Some preserve the names of people who were treated unjustly. Some are told to frighten neighbours or sell charms. I have heard stories about curses that ended when a boundary was repaired, omens that changed a marriage, and spirits that may or may not have been seen. A story can protect a memory, but it can also trap a person inside someone else's fear. What should we keep?",
+      "score": 242,
+      "rank": 5,
+      "thread": [
+        {
+          "user": "@forest_dweller",
+          "body": "Keep the story of the boundary stone, but tell the part where the families repaired the channel. Do not preserve only the accusation.",
+          "replies": []
+        },
+        {
+          "user": "@narada_muni",
+          "body": "Keep stories that teach people to ask better questions. Let the ones that demand obedience be examined closely.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "Do not tell a grieving person's dream as public entertainment without their permission.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "A story should not become evidence against someone who cannot answer it.",
+          "replies": []
+        },
+        {
+          "user": "@amulet_seller",
+          "body": "Keep the tale of the charm that failed. It may save another household from buying a promise no one can make.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "And keep the parrot. It knows more court secrets than the court observer.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
