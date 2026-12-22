@@ -1,6 +1,8 @@
 {
-  "edition": "Opening archive · Day 001",
+  "edition": "Growing archive · Days 001–002",
   "packs": [
-    "data/content/day-001.json"
-  ]
+    "data/content/day-001.json",
+    "data/content/day-002.json"
+  ],
+  "people": "data/people.json"
 }
