@@ -114,7 +114,19 @@ function visitComments(comments, postId, depth = 1) {
   }
 }
 
-for (const entry of packEntries) {
+let crossReplyCount = 0;
+const slugToPostInfo = new Map();
+
+function collectBodies(list, set) {
+  for (const raw of list || []) {
+    const c = Array.isArray(raw) ? { body: raw[1], replies: [] } : raw;
+    if (c && typeof c.body === "string") set.add(c.body);
+    if (c && Array.isArray(c.replies)) collectBodies(c.replies, set);
+  }
+}
+
+for (let pi = 0; pi < packEntries.length; pi++) {
+  const entry = packEntries[pi];
   if (!entry.path) {
     fail("Manifest pack entry is missing path: " + JSON.stringify(entry));
     continue;
@@ -141,14 +153,41 @@ for (const entry of packEntries) {
     if (!handles.has(post.user)) fail(label + ": unknown post author " + post.user);
     if (!post.title || !post.body) fail(label + ": missing title or body");
     if (post.media !== undefined) validateMedia(post.media, label);
+    const postBodies = new Set();
+    collectBodies(post.thread || [], postBodies);
+    if (post.slug) slugToPostInfo.set(post.slug, { packIndex: pi, bodies: postBodies });
     visitComments(post.thread || [], label);
+  }
+  if (pack.replies !== undefined) {
+    if (!Array.isArray(pack.replies)) {
+      fail(entry.path + ": replies must be an array");
+    } else {
+      for (const rep of pack.replies) {
+        crossReplyCount++;
+        commentCount++;
+        const rLabel = (entry.id || entry.path) + " reply to " + (rep && rep.targetSlug);
+        if (!rep || typeof rep !== "object") { fail(rLabel + ": invalid reply object"); continue; }
+        const target = slugToPostInfo.get(rep.targetSlug);
+        if (!target) { fail(rLabel + ": targetSlug not found in any earlier pack"); continue; }
+        if (target.packIndex >= pi) fail(rLabel + ": cross-pack reply must target a strictly earlier pack");
+        if (!handles.has(rep.user)) fail(rLabel + ": unknown replier " + rep.user);
+        if (typeof rep.body !== "string" || !rep.body.trim()) fail(rLabel + ": empty reply body");
+        else if (bodySeen.has(rep.body)) fail(rLabel + ": reply body repeats " + bodySeen.get(rep.body) + ": " + rep.body.slice(0, 60));
+        else bodySeen.set(rep.body, rLabel);
+        if (rep.parentCommentBody !== undefined && !target.bodies.has(rep.parentCommentBody)) {
+          fail(rLabel + ": parentCommentBody not found in target thread");
+        }
+        if (typeof rep.body === "string") target.bodies.add(rep.body);
+        if (rep.media !== undefined) validateMedia(rep.media, rLabel);
+      }
+    }
   }
 }
 
 console.log("Vasuddit archive check");
 console.log("- " + packEntries.length + " packs");
 console.log("- " + postCount + " posts");
-console.log("- " + commentCount + " comments/replies");
+console.log("- " + commentCount + " comments/replies (" + crossReplyCount + " cross-pack)");
 console.log("- " + mediaCount + " media items (SVG/ASCII)");
 console.log("- " + people.length + " registered inhabitants");
 console.log("- deepest reply chain: " + maxDepth);

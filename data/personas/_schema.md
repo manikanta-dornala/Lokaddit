@@ -31,10 +31,22 @@ One JSON file per inhabitant at `data/personas/<handle_without_at>.json`:
 }
 ```
 
-## Subagent writer's-room workflow
+## Autonomous cross-pack batch workflow
 
-1. Compile a live dossier for each cast member with `node scripts/build-dossier.mjs @handle`.
-2. **Wave 1 (OPs):** spawn parallel subagents (one per post) with their dossier + post brief + optional `media` assignment.
-3. **Wave 2 (First replies):** spawn commenters against the OPs so takes genuinely diverge.
-4. **Wave 3 (Cross-replies):** give a second wave the OP + Wave 2 comments and require direct replies to specific comments (disagreements, tangents, misunderstandings, jokes, ASCII sketches, emoji reactions).
-5. **Assemble & validate:** merge into `data/content/day-NNN.json`, append to `data/manifest.json`, update `memory` entries for characters whose situation changed, and run `node scripts/validate-content.mjs`.
+New editions only depend on **past published packs** — never on drafts inside the same run:
+
+1. **Snapshot past state:** compile dossiers with `node scripts/build-dossier.mjs @handle` plus open threads from `day-001` through `day-(N-1)`.
+2. **Spawn independent persona batches in parallel:** each subagent inhabits 1–3 personas, reads only what already happened in past packs, and independently chooses:
+   - **New posts** (`posts[]`, with `thread: []` — leaving them open for *future* runs' subagents to reply to — or short spontaneous reactions when appropriate), and/or
+   - **Cross-pack replies** (`replies[]`, targeting a real `targetSlug` and optional `parentCommentBody` from an **earlier** pack!).
+3. **Merge & validate:** assemble `posts` and `replies` into `data/content/day-NNN.json`, append to `data/manifest.json`, update `memory` entries for characters whose arcs shifted, and run `node scripts/validate-content.mjs` (which enforces that every `replies[]` target belongs to a strictly earlier pack).
+4. **Next run wakes up aware:** because `index.html` and `build-dossier.mjs` merge `pack.replies` onto past threads, the next day's subagents naturally see everything that unfolded and keep replying across days.
+
+## Universe range
+
+Inhabitants are real people living inside their world — not polite cardboard spokespeople:
+- Caste pride, lower-caste craft dignity, gatekeeping, resentment, and unlikely solidarity.
+- Demons, asuras, rakshasas, yakshas, nagas, and forest beings speaking for themselves.
+- Genuine jerks/assholes alongside warm, generous neighbors.
+- Magic, spells, witches, village potions, cooking recipes, fictional mythic brew recipes (never harmful real-world instructions), rituals, agoras, and questionable practices.
+- Active commerce: people trying to sell things, looking to buy things, haggling, flipping damaged lots, and bragging or complaining about deals.

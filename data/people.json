@@ -1081,6 +1081,42 @@
       "group": "forest",
       "avatar": "🌑",
       "bio": "Collects village legends, night tales and competing explanations for strange events."
+    },
+    {
+      "handle": "@asura_smith",
+      "name": "Raktaksha",
+      "occupation": "Iron-forger",
+      "location": "Southern ridge foundry",
+      "group": "forest",
+      "avatar": "🔥",
+      "bio": "Asura blacksmith whose ploughshares and axe-heads outlast valley iron; tired of priests calling every tall outsider a demon until they need a bell welded."
+    },
+    {
+      "handle": "@hedge_witch_kala",
+      "name": "Kala",
+      "occupation": "Herb brewer & village witch",
+      "location": "Banyan ditch outside Panchala",
+      "group": "women",
+      "avatar": "🧪",
+      "bio": "Sharp-tongued brewer selling soothing ginger-pepper decoctions alongside wildly dramatic moonlight jars and dubious gossip-quieting charms."
+    },
+    {
+      "handle": "@ritual_scholar_yajna",
+      "name": "Yajnasena",
+      "occupation": "Ritual scholar",
+      "location": "Hastinapura",
+      "group": "scholars",
+      "avatar": "📿",
+      "bio": "Learned in sacrificial meter and caste precedent; generous to obedient pupils, insufferably condescending toward bazaar traders, forest folk, and anyone who skips ritual form."
+    },
+    {
+      "handle": "@bazaar_flipper",
+      "name": "Ghataka",
+      "occupation": "Stall broker & bargain hunter",
+      "location": "Indraprastha agora",
+      "group": "trade",
+      "avatar": "⚖️",
+      "bio": "Buys fire-singed cloth, chipped lamps, and stranded caravan lots at half price, talks them up as rare bargains, and loudly complains whenever someone out-trades him."
     }
   ]
 }

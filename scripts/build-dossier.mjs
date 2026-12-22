@@ -49,21 +49,38 @@ function walkReplies(list, post, packDate, parentUser) {
   }
 }
 
+const postsBySlug = new Map();
 for (const entry of packEntries) {
   const pack = read(entry.path);
   latestPack = pack;
+  const packDate = pack.date || entry.date || entry.id;
   for (const post of pack.posts || []) {
+    postsBySlug.set(post.slug, post);
     if (post.user === handle) {
       history.push({
         kind: "post",
-        date: pack.date || entry.date || entry.id,
+        date: packDate,
         community: post.community,
         postTitle: post.title,
         postSlug: post.slug,
         body: post.body,
       });
     }
-    walkReplies(post.thread, post, pack.date || entry.date || entry.id, null);
+    walkReplies(post.thread, post, packDate, null);
+  }
+  for (const rep of pack.replies || []) {
+    if (rep.user === handle) {
+      const target = postsBySlug.get(rep.targetSlug);
+      history.push({
+        kind: "reply",
+        date: packDate,
+        community: target ? target.community : "(archive)",
+        postTitle: target ? target.title : rep.targetSlug,
+        postSlug: rep.targetSlug,
+        parentUser: target ? target.user : "thread",
+        body: rep.body,
+      });
+    }
   }
 }
 

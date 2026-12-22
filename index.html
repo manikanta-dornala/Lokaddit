@@ -401,12 +401,52 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       ...p,
       slug: p.slug,
       score: p.score || 0,
-      thread: p.thread || [],
+      thread: structuredClone(p.thread || []),
       pack: pi,
       index: i,
       packDate: pack.date || '',
+      lastActivityPack: pi,
+      lastActivityDate: pack.date || '',
       time: formatTime(p.time, pack.date)
     })));
+    byId = new Map(posts.map(p => [p.slug, p]));
+
+    const findCommentByBody = (list, targetBody) => {
+      for (const raw of list || []) {
+        const c = normComment(raw);
+        if (c.body === targetBody) return raw;
+        const found = findCommentByBody(c.replies, targetBody);
+        if (found) return found;
+      }
+      return null;
+    };
+    packs.forEach((pack, pi) => {
+      for (const rep of pack.replies || []) {
+        const target = byId.get(rep.targetSlug);
+        if (!target || target.pack >= pi) continue;
+        const node = {
+          user: rep.user,
+          body: rep.body,
+          replies: [],
+          media: rep.media,
+          pack: pi,
+          packDate: pack.date || '',
+          time: formatTime(rep.time, pack.date)
+        };
+        const parent = rep.parentCommentBody ? findCommentByBody(target.thread, rep.parentCommentBody) : null;
+        if (parent && !Array.isArray(parent)) {
+          parent.replies = parent.replies || [];
+          parent.replies.push(node);
+        } else {
+          target.thread.push(node);
+        }
+        if (pi > target.lastActivityPack) {
+          target.lastActivityPack = pi;
+          target.lastActivityDate = pack.date || '';
+        }
+      }
+    });
+
     const headlines = packs.flatMap(pack => {
       const pp = pack.posts || [];
       return (pack.headlines || []).map(h => {
@@ -419,18 +459,17 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       posts,
       communities: world.communities || [],
       people: people.people || [],
-      headlines,
-      edition: m.edition || 'Dvapara Yuga',
-      packCount: packs.length
+      headlines
     };
-    byId = new Map(posts.map(p => [p.slug, p]));
     peopleByHandle = new Map(DATA.people.map(p => [p.handle, p]));
     statsByHandle = new Map(DATA.people.map(p => [p.handle, { posts: [], replies: [], packs: new Set() }]));
     const indexReplies = (list, post) => {
       for (const raw of list || []) {
         const c = normComment(raw);
+        const rPack = c.pack ?? post.pack;
+        const rDate = c.time || post.time;
         const st = statsByHandle.get(c.user);
-        if (st) { st.replies.push({ body: c.body, post }); st.packs.add(post.pack); }
+        if (st) { st.replies.push({ body: c.body, post, pack: rPack, time: rDate }); st.packs.add(rPack); }
         indexReplies(c.replies, post);
       }
     };
@@ -441,9 +480,9 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     }
     for (const st of statsByHandle.values()) {
       st.posts.sort(newest);
-      st.replies.sort((a, b) => newest(a.post, b.post));
+      st.replies.sort((a, b) => (b.pack - a.pack) || newest(a.post, b.post));
     }
-    $('edition').textContent = 'Content archive · ' + posts.length + ' discussions · ' + DATA.edition + ' · ' + DATA.people.length + ' inhabitants · ' + packs.length + ' editions';
+    $('edition').textContent = 'Vasuddit · A museum of life as it could be · ' + posts.length + ' discussions · ' + DATA.people.length + ' inhabitants';
   }
 
   /* ---------- routing ---------- */
@@ -483,7 +522,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     let title, sub = '', list, defaultSort = 'rank', searchBox = false, peopleHits = [];
     if (r.kind === 'home') {
       title = "Today's conversations";
-      sub = DATA.edition + ' · ' + DATA.packCount + ' editions in the archive';
+      sub = 'A museum of life as it could be';
       list = DATA.posts;
     } else if (r.kind === 'r') {
       const c = DATA.communities.find(c => slugOf(c.name) === r.arg);
@@ -543,11 +582,12 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   function card(p) {
     const n = countAll(p.thread);
     const top = (p.thread || []).slice(-2).map(normComment);
+    const updated = p.lastActivityPack > p.pack && p.lastActivityDate ? `<span>·</span><span>active ${esc(p.lastActivityDate)}</span>` : '';
     return `
     <article class="card">
       <div class="score" title="${p.score} points"><span>▲</span><b>${p.score}</b></div>
       <div style="min-width:0;flex:1">
-        <div class="meta"><a class="comm" href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span>${authorLink(p.user)}<span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span></div>
+        <div class="meta"><a class="comm" href="#/r/${esc(slugOf(p.community))}">${esc(p.community)}</a><span>·</span>${authorLink(p.user)}<span>·</span><span>${esc(p.role)}</span><span>·</span><span>${esc(p.time)}</span>${updated}</div>
         <h3><a href="#/t/${esc(p.slug)}">${esc(p.title)}</a></h3>
         <p class="excerpt">${esc(p.body)}</p>
         ${renderMedia(p.media, true)}
@@ -564,12 +604,13 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
     const c = normComment(raw);
     const person = peopleByHandle.get(c.user);
     const who = person ? person.occupation + ' · ' + person.location : 'resident';
+    const when = c.time ? `<span>·</span><span>${esc(c.time)}</span>` : '';
     const kids = c.replies || [];
     return `
     <div class="comment">
       <div class="cmeta">
         <button class="fold" type="button" data-fold aria-expanded="true" aria-label="Collapse reply">[–]</button>
-        ${authorLink(c.user)}<span>${esc(who)}</span>
+        ${authorLink(c.user)}<span>${esc(who)}</span>${when}
       </div>
       <div class="cbody">
         <p>${esc(c.body)}</p>
@@ -628,7 +669,7 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
       ${st.posts.length ? `<div class="section-h">Discussions started (${st.posts.length})</div><div class="feed">${st.posts.map(card).join('')}</div>` : ''}
       ${st.replies.length ? `<div class="section-h">Replies across the archive (${shownReplies.length}${st.replies.length > shownReplies.length ? ' of ' + st.replies.length : ''})</div>` +
         shownReplies.map(r => `<a class="reply-card" href="#/t/${esc(r.post.slug)}">
-          <div class="meta"><span>${esc(r.post.community)}</span><span>·</span><span>${esc(r.post.time)}</span></div>
+          <div class="meta"><span>${esc(r.post.community)}</span><span>·</span><span>${esc(r.time || r.post.time)}</span></div>
           <span class="reply-title">${esc(r.post.title)}</span>
           <div class="reply-quote">${esc(r.body)}</div>
         </a>`).join('') : ''}
