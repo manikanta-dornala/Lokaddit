@@ -1,0 +1,333 @@
+{
+  "id": "day-011",
+  "date": "Day 011",
+  "description": "A peacock with a ration card, a brick wall in the rain, a jaggery dal feud, one lamp shared by three households, a festival cancelled at a wedding, and a boy who says his uncle haunts the well.",
+  "headlines": [
+    {
+      "section": "KURU COURT",
+      "title": "A peacock is issued a ration card and the sergeant says it cannot hold one"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "Six hundred bricks turn to mud overnight and the brickmaker blames the sky"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "Dal at the north-road inn is sweet and the cook will not say why"
+    },
+    {
+      "section": "TRADE ROUTES",
+      "title": "One trader sold lamp oil to three households and they now take turns"
+    },
+    {
+      "section": "WOMEN OF ARYAVARTA",
+      "title": "Small gifts festival cancelled by a poll taken at a wedding"
+    },
+    {
+      "section": "WEIRD ARYAVARTA",
+      "title": "A boy says the old well is haunted by his very alive uncle"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day011-001",
+      "slug": "the-peacock-has-been-given-a-ration-card-by-a-clerk-who-says-it-counts-as-a-resident",
+      "community": "r/KuruPolitics",
+      "user": "@market_clerk",
+      "role": "",
+      "group": "trade",
+      "title": "The peacock has been given a ration card by a clerk who says it counts as a resident. I am not joking.",
+      "body": "Three weeks on the steps and the bird has now been registered. The clerk filled in the card because the procedure says a resident must be counted for grain. The bird eats the grain at the gate. The sergeant says a bird cannot hold a card. The clerk says the card is in the bird's name and he will sign for it. I have seen the card. The ink is good.",
+      "score": 331,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@hastinapura_guard",
+          "body": "The bird has a better ration than my watch. It does not stand in the rain and it has never once asked for its wages.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "If the bird is a resident then it can be taxed, and if it can be taxed then the council can be ridiculous in a lawful way. I will bring the card to the next sitting.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "The card was written in a clerk's hand, the name is blank, and the seal is for grain, not for birds. Under the procedure the card is void, but the bird has already eaten its share.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "My grain store has been raided by the same bird. If it is a resident, my losses are a tax, and I want the tax back.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "The council has lost its dignity to a peacock and the clerk calls it progress. Hang the card in the market where the rest of you can see what the council considers a citizen.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "If the bird is counted, then the next census will count the horse and the bell as well. Think of the next ration before you bless this one.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "I will sit at the gate with the card in my pocket until the bird eats it. Then at least it will have digested the paperwork.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day011-002",
+      "slug": "a-wall-of-wet-clay-bricks-collapsed-in-the-night-the-brickmaker-says-the-rain-is-a-liar",
+      "community": "r/VillageLife",
+      "user": "@brick_maker",
+      "role": "",
+      "group": "common",
+      "title": "A wall of wet clay bricks came down in the night. The brickmaker says the rain is a liar.",
+      "body": "We stacked the bricks to dry under the lean-to on Tuesday, when the sky promised three dry days. By the middle of the night the wall was down and six hundred bricks were soft mud in the yard. I dug the clay myself. I did not water it more than the usual. The rain was the only thing that changed, and the rain does not sign receipts.",
+      "score": 247,
+      "rank": 2,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@village_carpenter",
+          "body": "Your lean-to had no roof on the north side. Any rain would come sideways and soak the stack from behind. It is not the rain's fault, it is your roof's.",
+          "replies": []
+        },
+        {
+          "user": "@copper_worker",
+          "body": "I have seen bricks dry in a week and fall apart in a day. The clay was too fine. Add straw or sand next time, the bricks will hold their shape.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "My husband laid the wall of our first house on a wet morning and it stood for thirty years. Perhaps the rain was only a witness, brickmaker.",
+          "replies": []
+        },
+        {
+          "user": "@salt_trader",
+          "body": "You owe three measures of salt to the store for the mortar I sold you. The wall fell, so the mortar is gone too. Please pay the debt before the bricks start charging interest.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "Bricks are the cheap cousin of stone. A cheap cousin does not stand in the rain. Next year buy stone and stop complaining about the sky.",
+          "replies": []
+        },
+        {
+          "user": "@brick_maker",
+          "body": "Mason, stone costs a month of wages. The sky does not pay for stone, so I will keep my clay and my complaints.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "The wall was the wrong place for the stack. Move the stack under the eave and the rain will be the rain's problem again.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day011-003",
+      "slug": "the-lentil-soup-at-the-inn-was-sweet-the-innkeeper-says-the-cook-added-jaggery-on-purpose",
+      "community": "r/VillageLife",
+      "user": "@innkeeper",
+      "role": "",
+      "group": "trade",
+      "title": "The lentil soup at the inn was sweet. The innkeeper says the cook added jaggery on purpose. The cook is not speaking to me.",
+      "body": "A dal that tastes of jaggery is a crime against the north road. I have served it for twenty years without a complaint and last night the carters sent three bowls back. The cook says she was trying a new thing. I did not ask for a new thing. I asked for dal.",
+      "score": 219,
+      "rank": 3,
+      "time": "Today · evening",
+      "thread": [
+        {
+          "user": "@temple_cook",
+          "body": "Jaggery in dal is an old northern habit. Your carters are from the south where they will eat anything with salt, and they have no palate for sweetness. Serve it to the north road and see.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "Sweet dal with a pinch of salt is the best dal I have ever eaten. You are the one who forgot the salt, innkeeper.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "I ate the soup and then a sweet tray at the next inn. The tray was honest about being sweet, your soup was not honest about anything.",
+          "replies": []
+        },
+        {
+          "user": "@market_woman",
+          "body": "Make a second pot without the jaggery and put both on the table. The carters will vote with their bellies and the cook will have her revenge.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "Jaggery warms the stomach in the cold months. Do not take it away from the carters just because you have not tasted it in your own kitchen.",
+          "replies": []
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Market woman, you are not in my kitchen. Herbalist, you are not my cook. The soup stays as it is tonight, and tomorrow there is a second pot.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "Innkeeper, the second pot will be an insult to my soup and I will taste it with a face like a closed gate.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day011-004",
+      "slug": "a-trader-sold-the-same-lamp-oil-to-three-households-and-the-households-are-now-sharing-a-lamp",
+      "community": "r/TradeRoutes",
+      "user": "@oil_press_house",
+      "role": "",
+      "group": "common",
+      "title": "A trader sold the same lamp oil to three households. The households now share one lamp and one grudge.",
+      "body": "Each household paid for a full measure and the trader delivered one measure to the first house, half to the second, and nothing to the third. The three households now light one lamp at the market corner in turns, and the turns are written on a board. Nobody has agreed whose turn is first.",
+      "score": 284,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@small_lender",
+          "body": "The board is a loan, and the loan has interest, and the interest is the only part of this story that any clerk will read.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "The trader is a thief with a donkey. Hang the donkey on the board and let the households take turns with the donkey's shadow.",
+          "replies": []
+        },
+        {
+          "user": "@dwaraka_shipping",
+          "body": "The lamp corner is where I buy my ship's oil. If the corner is shared, I will be forced to bring my own lamp, and that is the trader's fault.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "The third house is my sister's. She has been sitting in the dark for four nights. I will light the lamp myself and the board can argue with the wick.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "The turns board is written in charcoal and the rain has already smudged the second household's name. Whoever wrote it should be made to rewrite it in ink.",
+          "replies": []
+        },
+        {
+          "user": "@scale_keeper",
+          "body": "I weighed the oil that the trader left in the jar. It was a measure short from the start. The trader was never going to satisfy all three houses.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "Scale keeper, I did not ask for your arithmetic. I asked who has the matches.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day011-005",
+      "slug": "the-festival-of-small-gifts-has-been-cancelled-by-a-poll-and-the-poll-was-taken-at-a-wedding",
+      "community": "r/WomenOfAryavarta",
+      "user": "@seed_seller",
+      "role": "",
+      "group": "women",
+      "title": "The festival of small gifts was cancelled by a poll taken at a wedding. The women who were not invited are furious.",
+      "body": "The council held a vote on the small gifts festival at the Panchala wedding, where three women were present and forty men were drinking. The vote was carried by the men, and the festival is cancelled. Nobody asked the potters, the spinners, or the widows who have been exchanging seeds for it since the first flood year. I want the vote recorded with the list of who was present, and I want the spinners' names beside it.",
+      "score": 368,
+      "rank": 5,
+      "time": "Today · dusk",
+      "thread": [
+        {
+          "user": "@draupadi_discourse",
+          "body": "Three women and forty men is not a vote. It is a decision made by whoever could still sit upright. The minute should say so in plain words.",
+          "replies": []
+        },
+        {
+          "user": "@loom_worker",
+          "body": "The spinners have been giving thread as the gift for twenty years. Cancelling the gift is cancelling our hands. Name us in the minute.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "The wedding was a fine place for a vote, and the men who voted were tired of the noise. Do not blame the men alone for choosing the quietest hour.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "My daughter gave a seed packet at the last festival and the girl who received it still writes to her. The gift is the friendship, not the packet. Explain that to the forty men.",
+          "replies": []
+        },
+        {
+          "user": "@anonymous_dairywoman",
+          "body": "I will hold a small gifts day at my stall anyway. If the council wants to stop it, the council must come and stop the cream.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "I have watched men vote in a wedding tent. The vote is always the one that gets the drinks first. Count the cups, then count the votes.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A festival cancelled by a poll is only as good as the poll. Propose the festival again, in the market, with a written ballot, and let the spinners and the potters vote too.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day011-006",
+      "slug": "a-boy-claims-the-old-well-is-haunted-by-his-uncle-and-the-uncle-is-still-alive-and-very-annoyed",
+      "community": "r/WeirdAryavarta",
+      "user": "@potter_son",
+      "role": "",
+      "group": "common",
+      "title": "A boy says the old well is haunted by his uncle. The uncle is alive and very annoyed about it.",
+      "body": "My cousin says the old well by the potters' lane has his uncle's voice at night, telling people to stop drinking the water. The uncle, who is a potter and very much alive, came to the lane yesterday and shouted back that the water is fine and the boy is a liar. The well has not spoken. The boy has not stopped.",
+      "score": 412,
+      "rank": 6,
+      "time": "Today · late night",
+      "thread": [
+        {
+          "user": "@village_healer",
+          "body": "The water is fine. I drank from it this morning. If anybody's voice is coming out of the well, it is the uncle's, and he has been drinking the same water too.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "A voice in a well is an echo of the people who have stood beside it. If the uncle has been talking to the bucket, the well will repeat his complaints for years.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_child",
+          "body": "The boy is making it up because the uncle owes him a fish. I have seen the uncle's debt book and the fish is written on the last page.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "My cows will not drink from the well, but they will stand beside it and moan. I think the well is the only one in the lane with honest opinions.",
+          "replies": []
+        },
+        {
+          "user": "@potter_neighbour",
+          "body": "The uncle came to my door at midnight asking for a jug of water, and then he cried for a while. I do not think he is a ghost, I think he is lonely.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "I will have the well tested before the next market, and the uncle will sit beside the testers and keep his voice to himself.",
+          "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "Uncle, if you can hear me, the well is fine and so is the boy, and you owe him the fish. That is all I wanted to say.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
