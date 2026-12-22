@@ -2,7 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vasuddit">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="theme-color" content="#eaf0f5">
 <meta name="description" content="Vasuddit — one world, a million opinions. The social network of the Mahabharata age.">
 <title>Vasuddit — One world, a million opinions</title>
@@ -164,6 +172,44 @@ footer a{text-decoration:underline}
   .actions .muted{margin-left:0;width:100%}
   .modal{padding:18px}
 }
+
+/* ---- responsive & installable ---- */
+html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{min-height:100vh;min-height:100dvh}
+.top{padding-top:env(safe-area-inset-top)}
+footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.shell{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chips a,.btn,.sorts button,.nav a{min-height:40px;display:inline-flex;align-items:center}
+.nav a,.comms a{min-height:40px}
+.fold{min-width:36px;min-height:36px;display:inline-grid;place-items:center}
+.ihint{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px #13202c33;padding:10px 6px 10px 14px;font-size:14px}
+.ihint[hidden]{display:none}
+.ihint span{flex:1;line-height:1.4}
+.ihint button{border:0;background:none;font-size:22px;color:var(--muted);min-width:44px;min-height:44px}
+@media (min-width:761px){.ihint{display:none}}
+@media (max-width:760px){
+  body{font-size:16px}
+  .shell{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+  .chips{display:flex;margin:0;padding:10px max(12px,env(safe-area-inset-right)) 6px max(12px,env(safe-area-inset-left));scroll-snap-type:x proximity}
+  .chips a{scroll-snap-align:start;padding:8px 14px}
+  .feedhead{align-items:stretch}
+  .sorts{width:100%}
+  .sorts button{flex:1;justify-content:center}
+  .card{padding:12px}
+  .card h3{font-size:17px}
+  .excerpt{font-size:15px}
+  .comment{padding-left:10px}
+  .kids{margin-left:0}
+  .comment .cbody p{font-size:15px}
+  .actions .btn{flex:1 1 auto;justify-content:center}
+  .foot{gap:12px}
+  footer{padding-left:12px;padding-right:12px}
+}
+@media (max-width:380px){
+  .logo{font-size:19px}
+  .bar .btn.primary{padding:7px 8px}
+}
 </style>
 </head>
 <body>
@@ -175,8 +221,8 @@ footer a{text-decoration:underline}
     <button class="btn" id="themeToggle" type="button" aria-label="Toggle dark theme" title="Toggle dark theme">☾</button>
     <button class="btn primary" id="signIn" type="button">Sign in</button>
   </div>
-  <nav class="chips" id="chips" aria-label="Quick links"></nav>
 </header>
+<nav class="chips" id="chips" aria-label="Quick links"></nav>
 
 <div class="shell">
   <aside class="side" aria-label="Site navigation">
@@ -205,6 +251,7 @@ footer a{text-decoration:underline}
   <p>Read-only archive. New threads arrive as new content packs. <a href="https://github.com/manikanta-dornala/Vasuddit">Source on GitHub</a></p>
 </footer>
 
+<div class="ihint" id="ihint" hidden role="status"><span>Install Vasuddit: tap <b>Share</b>, then <b>Add to Home Screen</b>.</span><button type="button" id="ihintX" aria-label="Dismiss">×</button></div>
 <div class="modalback" id="signinModal" role="dialog" aria-modal="true" aria-labelledby="signinTitle">
   <div class="modal">
     <button class="close" id="closeSignin" type="button" aria-label="Close">×</button>
@@ -428,6 +475,7 @@ footer a{text-decoration:underline}
     $('groupNav').innerHTML = '<h2 style="font:600 11px var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);padding:0 9px;margin:4px 0 6px">Explore by life</h2>' +
       Object.entries(GROUPS).map(([k, label]) => `<a href="#/g/${k}" data-nav="#/g/${k}">${label}</a>`).join('');
     $('chips').innerHTML = [...MAIN_NAV.map(([href, , label]) => [href, label]), ...Object.entries(GROUPS).map(([k, l]) => ['#/g/' + k, l])]
+      .concat(DATA.communities.map(c => ['#/r/' + slugOf(c.name), c.name]))
       .map(([href, label]) => `<a href="${href}" data-nav="${href}">${label}</a>`).join('');
     $('heads').innerHTML = DATA.headlines.map(h => `<a href="#/list/latest"><b>${esc(h.section)}</b>${esc(h.title)}</a>`).join('');
   }
@@ -516,6 +564,24 @@ footer a{text-decoration:underline}
     if (t) history.replaceState(null, '', location.pathname + '#/t/' + encodeURIComponent(t));
   })();
   initTheme();
+
+  // iOS Safari has no install prompt, so explain Add to Home Screen once.
+  (function installHint() {
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !(navigator.standalone || matchMedia('(display-mode: standalone)').matches);
+    let dismissed = false;
+    try { dismissed = localStorage.getItem('vasuddit-ihint') === '1'; } catch (e) {}
+    if (!ios || dismissed) return;
+    $('ihint').hidden = false;
+    $('ihintX').addEventListener('click', () => {
+      $('ihint').hidden = true;
+      try { localStorage.setItem('vasuddit-ihint', '1'); } catch (e) {}
+    });
+  })();
+
+  if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) {
+    navigator.serviceWorker.register('sw.js').catch(err => console.warn('Offline cache unavailable', err));
+  }
+
   load().then(() => { renderChrome(); render(); })
         .catch(err => { loadError = true; console.error(err); render(); });
 })();
