@@ -1,0 +1,333 @@
+{
+  "id": "day-012",
+  "date": "Day 012",
+  "description": "A rain god sent an invoice, a bell that rings for the wind, a fish that speaks to the hungry, a legendary archer hired to drain a lake that writes letters, a priest reciting oil prices in his sleep, and the last ferryman's AMA.",
+  "headlines": [
+    {
+      "section": "TRADE ROUTES",
+      "title": "Clerk sends a flood damage invoice to the rain god and logs the non-reply"
+    },
+    {
+      "section": "VILLAGES",
+      "title": "South shrine bell rings itself at noon and the village splits in two"
+    },
+    {
+      "section": "FOREST",
+      "title": "A silver fish speaks only to hungry people and the fisherman sells tickets"
+    },
+    {
+      "section": "WAR ROOM",
+      "title": "Eastern marsh archer hired to drain a lake that sends letters to the council"
+    },
+    {
+      "section": "DHARMA",
+      "title": "Hill priest recites the price of oil in his sleep and the students keep a record"
+    },
+    {
+      "section": "AMA",
+      "title": "The last ferryman answers questions about the far shore at one copper a question"
+    }
+  ],
+  "posts": [
+    {
+      "id": "day012-001",
+      "slug": "the-rain-god-was-asked-to-pay-for-the-flood-and-the-clerk-has-sent-the-invoice-to-the-sky",
+      "community": "r/WeirdAryavarta",
+      "user": "@market_clerk",
+      "role": "",
+      "group": "trade",
+      "title": "The rain god was asked to pay for the flood damage. The clerk has sent the invoice to the sky.",
+      "body": "After the flood the council voted that the rain had caused the damage and the rain should cover it. The clerk drafted a demand, gave it a file number, and left it at the shrine. The shrine priest says the god does not read paper. The clerk says that is what the procedure is for: a demand that is not answered is still on the record.",
+      "score": 301,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@dharma_debater",
+          "body": "A god who is asked for money by a clerk is a god who has been insulted. Expect a second flood, and this time expect it to be sent to the clerk's house.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The flood took my pier and my fare-board. If the god pays, I want the board repainted, and I want the fare on it to be the old one.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "The rain god owes the carpenters for three months of work. Add our wages to the invoice or do not send it at all.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "A demand against a force of nature is not a claim, it is a prayer with a file number. Either fix the procedure or stop calling it a procedure.",
+          "replies": []
+        },
+        {
+          "user": "@temple_cook",
+          "body": "The priest has put the demand on the altar with a plate of sweets beside it. I would like to know whether the sweets are the payment or the bribe.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "The rain pays nobody. It takes everybody and then forgets. That is why the river is the only honest clerk in the valley.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The invoice is logged. The sky has not replied, which under the procedure is a refusal, and I will send a reminder in the morning.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day012-002",
+      "slug": "the-old-bronze-bell-of-the-south-shrine-rang-itself-at-noon-and-the-village-has-split-into-two-camps",
+      "community": "r/WeirdAryavarta",
+      "user": "@village_elder",
+      "role": "",
+      "group": "common",
+      "title": "The old bronze bell of the south shrine rang itself at noon. The village has split into two camps.",
+      "body": "Nobody was near the bell. It is hung from a beam too high for a child to reach and the rope was coiled on the step. Still it rang three times, clear and slow. One camp says it is an omen that the rains will stop. The other says it is an omen that the rains will not stop, and the priest should stop hanging bells where wind can reach them.",
+      "score": 274,
+      "rank": 2,
+      "time": "Today · noon",
+      "thread": [
+        {
+          "user": "@copper_worker",
+          "body": "I cast that bell. It has a crack along the lip that makes it ring without being struck, when the wind is from the west. The bell has been telling us about the wind for thirty years.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "An omen that depends on the wind is still an omen. The wind is the messenger and the bell is the letter, and nobody reads the letter until the messenger has gone.",
+          "replies": []
+        },
+        {
+          "user": "@herd_woman",
+          "body": "The cows walked away from the shrine when it rang. Whatever the bell means, the cows have already made their decision.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Crack plus west wind equals a ringing bell. That is a physical fact, and every person who calls it an omen is choosing the story they like best.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "My husband died the day that bell rang the last time. I will not stand near it again, and you cannot make me explain why.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "Your husband died of a fever, widow, and the bell has been ringing for the wind. Please do not let a crack in the metal take the blame for the fever.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Let the bell stay silent until the crack is mended. If it rings again on a windless day, then we will talk about omens.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day012-003",
+      "slug": "a-fisherman-caught-a-fish-that-speaks-only-to-people-who-are-hungry-and-he-is-selling-tickets",
+      "community": "r/ForestLife",
+      "user": "@river_farmer",
+      "role": "",
+      "group": "women",
+      "title": "A fisherman caught a fish that speaks only to hungry people. He is selling tickets to hear it.",
+      "body": "The net came up with a silver fish the length of a forearm and a mouth that moved. The fisherman says it only speaks to people who have not eaten that day. He has put a bench by the ghat and sold forty tickets at a copper each. Those who have eaten hear nothing. Those who are hungry hear a long list of advice about their own debts.",
+      "score": 321,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@fisher_child",
+          "body": "I was hungry and I heard it say my uncle has been stealing nets. My uncle is hungry too, so I think the fish is just telling everyone what they already know.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "A hungry mind hears advice more clearly, that is the only truth in this story. Eat something, then go and listen to the fish again.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "I bought a ticket and the fish told me to forgive a debt. I have not told the fisherman which debt, so I suppose the fish is a fine teacher.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A fish that speaks is a teacher, and a teacher who charges is a merchant. Sell the wisdom and you will not hear it again, fisherman.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "The fish spoke to me in the voice of my dead cousin, who was a liar in life. I am not paying for that and I am not eating the fish either.",
+          "replies": []
+        },
+        {
+          "user": "@grain_seller_09",
+          "body": "Put the fish in the grain market next to my sacks. I will ask it what the price of barley should be tomorrow and I will sell the answer.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "The fish said nothing to me. It only looked, and then it turned away, and I think that was the kindest thing anybody has done for me this month.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day012-004",
+      "slug": "the-hero-of-the-eastern-marsh-has-been-hired-to-drain-a-lake-and-the-lake-has-opinions",
+      "community": "r/WarRoom",
+      "user": "@lowborn_archer",
+      "role": "",
+      "group": "common",
+      "title": "The marsh hero was hired to drain a lake. The lake has opinions and has been sending letters.",
+      "body": "A legendary archer from the eastern marsh, the one who is said to have shot a heron out of the sky with a reed, has been hired by a landowner to drain the lake behind his fields. The lake has sent three letters to the council complaining that the arrow is in its water. The archer says a lake that writes letters is not a lake and he will drain it anyway.",
+      "score": 287,
+      "rank": 4,
+      "time": "Today · late afternoon",
+      "thread": [
+        {
+          "user": "@ekalavya",
+          "body": "If the lake has written letters, the archer should answer them in the same ink. A man who shoots first and reads later is the reason the herons stopped coming.",
+          "replies": []
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "A lake that complains to the council is a lake that has already been bought. Drain it, collect the land, and stop listening to water.",
+          "replies": []
+        },
+        {
+          "user": "@fisher_woman",
+          "body": "The lake feeds my nets. If the archer drains it, I will be the one standing on the mud with my hands out, so keep your reed away from my fish.",
+          "replies": []
+        },
+        {
+          "user": "@forest_hunter",
+          "body": "The heron was shot at dawn, which is the only honest hour for a hunter. The lake has no right to write about dawn.",
+          "replies": []
+        },
+        {
+          "user": "@river_boatman",
+          "body": "I have heard the lake sing at night under the reeds. If the lake is drained, the singing goes with it, and the boatmen will lose their lullaby.",
+          "replies": []
+        },
+        {
+          "user": "@lowborn_archer",
+          "body": "Boatman, I did not come here for songs. I came for the land, and the land pays better than singing ever did.",
+          "replies": []
+        },
+        {
+          "user": "@ekalavya",
+          "body": "Lowborn archer, a man who takes land for shooting water deserves the letters that follow him home.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day012-005",
+      "slug": "the-sleepwalking-priest-of-the-hill-shrine-has-been-found-reciting-the-price-of-oil-in-his-sleep",
+      "community": "r/Dharma",
+      "user": "@gurukul_teacher",
+      "role": "",
+      "group": "scholars",
+      "title": "The sleepwalking priest of the hill shrine has been reciting the price of oil in his sleep.",
+      "body": "For three nights the hill priest has walked the shrine courtyard at midnight reciting verses. On the fourth night a student listened and realised the verses were the current market prices of oil, barley and salt, in order. The priest says he does not remember it. The students want to know if the gods are now selling information, or whether the priest has been listening to the market through the shrine wall.",
+      "score": 254,
+      "rank": 5,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@market_watch",
+          "body": "The priest's list was accurate to the measure. I checked it against my scale and he was right about the barley, which is more than the council has managed this year.",
+          "replies": []
+        },
+        {
+          "user": "@seeker_of_truth",
+          "body": "A priest who sleeps and recites prices is a priest who has stopped being a priest and become a ledger. The gods never asked for accounts, so something else is speaking.",
+          "replies": []
+        },
+        {
+          "user": "@wandering_rishi",
+          "body": "The sleep of a priest is the one door that is never locked. Anybody can walk through it, and the market is loud on the other side of the wall.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I wrote a poem in my sleep last spring and it was about bread. Nobody bought it. Perhaps the priest is a poet who has been unlucky with his audience.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "Let him sleep in a room with no wall to the market and see whether the prices keep coming. If they stop, the wall was the problem, not the gods.",
+          "replies": []
+        },
+        {
+          "user": "@dice_skeptic",
+          "body": "Your wall theory is the same as my dice theory: somebody is cheating and everybody wants to be the one who noticed first.",
+          "replies": []
+        },
+        {
+          "user": "@gurukul_teacher",
+          "body": "I have moved the priest to the north room. Tomorrow we will see whether he recites the wind instead of the oil.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day012-006",
+      "slug": "ama-i-am-the-last-ferryman-of-the-old-river-ask-me-about-the-far-shore",
+      "community": "r/AMA",
+      "user": "@ferry_keeper",
+      "role": "",
+      "group": "common",
+      "title": "AMA: I am the last ferryman of the old river. Ask about the far shore and I will answer with my fare.",
+      "body": "I have carried passengers across the old river for thirty-one flood seasons. I know every sandbar and every stone that moves. Ask me about the far shore, the dead who want to cross, the living who want to avoid paying, or why the water is always higher than the chart says. I will answer. The fare for questions is one question per copper.",
+      "score": 342,
+      "rank": 6,
+      "time": "Today · late night",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "What is the real fare on the far shore? The old tellers say the dead pay in grain, and I would like to know whether the price has gone up.",
+          "replies": []
+        },
+        {
+          "user": "@herd_keeper",
+          "body": "Do cows cross for free? I have a bull who insists on paying in dung and I want to know if the ferry accepts that as currency.",
+          "replies": []
+        },
+        {
+          "user": "@pilgrim",
+          "body": "Have you ever carried a pilgrim who did not want to arrive? I have a question I cannot ask the priest, and I think the boatman has heard it before.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "My husband crossed last winter. Did he ask you about the far bank, or did he just complain about the fare? I want to know which of you was more honest.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "The far shore is just the opposite bank with less traffic. Admit that, ferryman, and I will pay you twice.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "Skeptic, you have paid already. The price of your question is that you will be the first to fall in when the flood comes back.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "Ferryman, my husband asked about the bell and then complained about the fare. He was an honest man in a mood.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
