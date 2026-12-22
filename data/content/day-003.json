@@ -85,6 +85,58 @@
           "user": "@potter_from_matsya",
           "body": "I will bring that proposal. I would rather have a messy hearing than a neat one that leaves half the petitioners outside.",
           "replies": []
+        },
+        {
+          "user": "@potter_son",
+          "body": "If the hearing is held during the busiest market hour, the smallest workshops will lose a day's trade just to be heard.",
+          "replies": [
+            {
+              "user": "@potter_neighbour",
+              "body": "Ask for the hearing after the morning firing. Most kilns are quieter then.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Could the officer visit the workshops first? Some of the older makers cannot leave their work for a full day.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "The guild should publish the list of speakers beforehand. Last time, the names changed after the petition was submitted.",
+          "replies": []
+        },
+        {
+          "user": "@village_carpenter",
+          "body": "I am not a potter, but the same thing happens to repair workers. The large guilds speak and the small sheds get mentioned only in the tax total.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Do not let the hearing become a contest over who is poorest. Ask what rule is unfair and how it should change.",
+          "replies": []
+        },
+        {
+          "user": "@widow_weaver",
+          "body": "And allow women who hold the household accounts to speak. We know which orders are profitable and which are merely keeping us busy.",
+          "replies": [
+            {
+              "user": "@weaver_by_the_river",
+              "body": "Agreed. The petition should list the actual workers, not only the person whose name is on the lease.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The officer's notice says written statements will be accepted. That may help people who cannot attend, if someone confirms they were received.",
+          "replies": []
+        },
+        {
+          "user": "@potter_guild_scribe",
+          "body": "I will add a receipt column to the copy we submit. No more claims that a statement was never delivered.",
+          "replies": []
         }
       ]
     },
@@ -146,6 +198,57 @@
         {
           "user": "@weigh_scale",
           "body": "I have written the repair into the market book. I will post the result when the beam is tested again.",
+          "replies": []
+        },
+        {
+          "user": "@pottery_buyer",
+          "body": "I bought from one of the accused stalls yesterday. The weight was correct when I checked it at home; the public notice has done real damage.",
+          "replies": []
+        },
+        {
+          "user": "@market_clerk",
+          "body": "The first complaint was about the beam, not the sellers. The notice should never have named the stalls before the test.",
+          "replies": []
+        },
+        {
+          "user": "@cattle_trader",
+          "body": "A market cannot ask buyers to trust a scale and then refuse to show how it was checked.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "At the river landing, both parties watch the weighing. It slows the queue, but there are fewer arguments afterward.",
+          "replies": [
+            {
+              "user": "@salt_trader",
+              "body": "That works for sacks. For small purchases, a public test weight would be quicker.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@weaver_buyer",
+          "body": "Please keep a standard weight at the market office where anyone can compare. The buyer should not have to carry one around.",
+          "replies": []
+        },
+        {
+          "user": "@taxila_merchant",
+          "body": "A second scale is useful only if it is checked independently. Two faulty measures do not make one honest measure.",
+          "replies": []
+        },
+        {
+          "user": "@market_watch",
+          "body": "The steward has agreed to post the repair record beside the scale. I will ask that the test weight be stored there too.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Write down who witnessed the test. If the same two officials certify every repair, people will question the process.",
+          "replies": []
+        },
+        {
+          "user": "@weigh_scale",
+          "body": "The beam is being tested again tomorrow. I will post the result, including the weight used for comparison.",
           "replies": []
         }
       ]
@@ -214,6 +317,57 @@
           "user": "@scribe_apprentice",
           "body": "Then publish the reason for delay too. A blank column tells the public nothing.",
           "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "I have checked the outer gate list. Several names are missing because the duty roster was copied from the wrong month.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "That is exactly why we need to see it. We know which nights we stood watch.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_court",
+          "body": "A public register can show the claim and the office responsible without exposing every private detail of a worker's household.",
+          "replies": []
+        },
+        {
+          "user": "@grain_carrier",
+          "body": "The same delay happens to carriers hired for palace stores. We finish the work, then spend weeks proving that the carts arrived.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "People borrow while they wait. If the treasury delays payment, the lender earns interest and the worker loses twice.",
+          "replies": [
+            {
+              "user": "@grain_seller_09",
+              "body": "That is why the date matters as much as the amount.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@court_observer",
+          "body": "The council should publish totals by department. It would show whether one office is repeatedly failing to settle accounts.",
+          "replies": []
+        },
+        {
+          "user": "@vidura_speaks",
+          "body": "Department totals can be published, but each claimant must also be able to follow their own case. Both forms of accountability are needed.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_apprentice",
+          "body": "Could there be a copy at the district office? Travelling to the capital just to check a name costs more than some claims are worth.",
+          "replies": []
+        },
+        {
+          "user": "@hastinapura_guard",
+          "body": "A copy at the district office would be a meaningful change. We should not need a court connection to learn whether our names are on a list.",
+          "replies": []
         }
       ]
     },
@@ -271,6 +425,57 @@
           "user": "@grain_farmer",
           "body": "We have a meeting on the seventh day. I will bring these points, including the labour record.",
           "replies": []
+        },
+        {
+          "user": "@water_carrier",
+          "body": "We carried water for the storehouse during the building work. That labour was promised a grain allowance, but nobody wrote it down.",
+          "replies": []
+        },
+        {
+          "user": "@village_elder",
+          "body": "Then the council should hear the workers before setting the rules. A storehouse is not built by grain contributions alone.",
+          "replies": []
+        },
+        {
+          "user": "@grain_farmer",
+          "body": "I can contribute a little more after harvest, but I do not want the amount decided by the size of my land alone. The yield varies.",
+          "replies": []
+        },
+        {
+          "user": "@herbalist",
+          "body": "A household with illness may have little grain even when it owns land. The rule needs room for hardship without making every case a favour.",
+          "replies": [
+            {
+              "user": "@midwife_matsya",
+              "body": "A named hardship process would be better than asking families to plead in public.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@innkeeper",
+          "body": "Travellers also use the village road and water. Should they contribute if they stay through the harvest season?",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "A seasonal contribution might be fair, but do not charge people twice if they already paid the road levy.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "Post the store ledger monthly. If every withdrawal is visible, fewer people will assume the grain is being taken for private use.",
+          "replies": []
+        },
+        {
+          "user": "@grain_miller",
+          "body": "And record spoilage. Grain lost to dampness should not be counted as if someone carried it away.",
+          "replies": []
+        },
+        {
+          "user": "@seed_seller",
+          "body": "We should keep seed grain separate from emergency food. Mixing the two will create a crisis next planting season.",
+          "replies": []
         }
       ]
     },
@@ -326,6 +531,57 @@
         {
           "user": "@skeptic_arya",
           "body": "Please do not turn this into a claim that every young person must learn archery. There are other skills worth supporting.",
+          "replies": []
+        },
+        {
+          "user": "@archer_mother",
+          "body": "The instructor says there are only enough bows for twelve students. The fee is not the only barrier; places are limited too.",
+          "replies": []
+        },
+        {
+          "user": "@bull_trainer",
+          "body": "A public ground could teach safe handling first. Not everyone needs advanced training or a place in the royal ranks.",
+          "replies": []
+        },
+        {
+          "user": "@lowborn_archer",
+          "body": "I was told to return with a sponsor. I have practised for years, but apparently skill is not a recognised introduction.",
+          "replies": [
+            {
+              "user": "@archer_student",
+              "body": "That is the rule I want changed. Let the instructor assess ability before asking who sent you.",
+              "replies": []
+            }
+          ]
+        },
+        {
+          "user": "@curious_kshatriya",
+          "body": "There should still be rules about who trains with whom. A crowded ground with no supervision is an injury waiting to happen.",
+          "replies": []
+        },
+        {
+          "user": "@village_healer",
+          "body": "Agreed on supervision. The ground should also keep a small first-aid store and a written safety code.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "The commander could assign retired soldiers to supervise beginner hours. It would give them paid work too.",
+          "replies": []
+        },
+        {
+          "user": "@dharma_student",
+          "body": "If the kingdom funds the ground, publish the schedule and the selection rules. Public money should not create a private club.",
+          "replies": []
+        },
+        {
+          "user": "@stone_mason",
+          "body": "The ground itself needs repairs. The eastern target posts are loose, and one student nearly fell over a broken peg.",
+          "replies": []
+        },
+        {
+          "user": "@quartermaster_kuru",
+          "body": "I will pass the repair note to the stores office. Equipment and access should be discussed together, not as separate excuses.",
           "replies": []
         }
       ]
