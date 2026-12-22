@@ -96,10 +96,10 @@ async function loadContent(){
   $('communities').innerHTML=communities.map(c=>'<div class="community"><span class="dot">'+c.icon+'</span><div><b>'+esc(c.name)+'</b><div class="sub">'+esc(c.description)+'</div></div></div>').join('');
   const packEntries=(manifest.packs||[]).map(entry=>typeof entry==='string'?{path:entry}:entry);
   const packs=await Promise.all(packEntries.map(entry=>fetch('./'+entry.path).then(r=>{if(!r.ok)throw new Error('Could not load '+entry.path);return r.json()})));
-  posts=packs.flatMap((pack,packIndex)=>(pack.posts||[]).map((p,i)=>({...p,id:p.id||pack.id+'-'+i,slug:p.slug||slugify(p.title),score:p.score||0,comments:commentCount(p.thread||[]),rank:p.rank??(packIndex*100+i),time:p.time||pack.date||'In the archive'})));
+  posts=packs.flatMap((pack,packIndex)=>(pack.posts||[]).map((p,i)=>({...p,id:p.id||pack.id+'-'+i,slug:p.slug||slugify(p.title),score:p.score||0,comments:commentCount(p.thread||[]),rank:packIndex*100+(p.rank??i),time:p.time||pack.date||'In the archive'})));
   $('edition').textContent='Content archive · '+posts.length+' discussions · '+(manifest.edition||'Dvapara Yuga')+' · '+peopleRegistry.length+' inhabitants · '+packs.length+' editions';
   const stories=packs.flatMap(p=>p.headlines||[]);
-  if(stories.length)$('headlines').innerHTML=stories.slice(0,5).map(x=>'<div class="headline"><b>'+esc(x.section)+'</b>'+esc(x.title)+'</div>').join('');
+  if(stories.length)$('headlines').innerHTML=stories.slice(-5).map(x=>'<div class="headline"><b>'+esc(x.section)+'</b>'+esc(x.title)+'</div>').join('');
   const mobileItems=[['all','Home'],['popular','Popular'],['latest','Latest'],['ama','AMA'],['gita','Dharma'],['common','Common folk'],['scholars','Scholars'],['royalty','Royalty'],['trade','Trade'],['women','Women'],['forest','Forest']];
   $('mobileNav').innerHTML=mobileItems.map(x=>'<button type="button" data-filter="'+x[0]+'" class="'+(filter===x[0]?'active':'')+'">'+x[1]+'</button>').join('');
   render();openThreadFromUrl();
