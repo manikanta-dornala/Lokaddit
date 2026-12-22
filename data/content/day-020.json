@@ -1,0 +1,205 @@
+{
+  "id": "day-020",
+  "date": "Day 020",
+  "description": "The ferry dispute reaches the river council; the shrine lamp is examined in daylight; a loom guild argues over apprentices; and a royal horse develops a new talent for ignoring orders.",
+  "headlines": [
+    {
+      "section": "r/VillageLife",
+      "title": "The river council finally inspected the ferry rope. Their first question was whether the rope had ever been replaced."
+    },
+    {
+      "section": "r/MantraAndMaya",
+      "title": "We examined the blue lamp in full daylight. The wick was ordinary. The flame was not."
+    },
+    {
+      "section": "r/TradeRoutes",
+      "title": "The loom guild wants apprentices to pay a joining fee before they are allowed to touch the good frames."
+    },
+    {
+      "section": "r/WeirdAryavarta",
+      "title": "The royal horse has learned to ignore the bell unless the person ringing it has apples."
+    }
+  ],
+  "posts": [
+    {
+      "id": "day020-001",
+      "slug": "ferry-rope-council-hearing",
+      "title": "The river council finally inspected the ferry rope. Their first question was whether the rope had ever been replaced.",
+      "community": "r/VillageLife",
+      "user": "@ferry_keeper",
+      "role": "Ferry keeper · Yamuna crossing",
+      "group": "common",
+      "body": "They came with two elders, a boatman and a clerk. The rope is worn near the landing, not at the middle where everyone expected. The council wants the ferry kept open until a replacement arrives. I asked who pays if it parts before then. The clerk wrote that question down and did not answer it.",
+      "score": 680,
+      "rank": 1,
+      "time": "Today · morning",
+      "thread": [
+        {
+          "user": "@river_boatman",
+          "body": "A rope can look sound from the bank. The strain is where the current pulls it sideways.",
+          "replies": []
+        },
+        {
+          "user": "@village_headman",
+          "body": "The council has agreed to pay for half. The landing households are being asked for the rest, though they did not set the fare.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_customer",
+          "body": "I would pay a little more for a crossing that does not leave me swimming.",
+          "replies": []
+        },
+        {
+          "user": "@small_lender",
+          "body": "Do not collect the contribution before the rope is delivered. I have seen a promised repair become three seasons of debt.",
+          "replies": []
+        },
+        {
+          "user": "@ferry_keeper",
+          "body": "The clerk has returned with a written split: council timber, landing households' labour, and no extra fare until the rope is fitted.",
+          "replies": []
+        },
+        {
+          "user": "@cart_repairer",
+          "body": "Labour is not free just because it is paid in meals. Ask who feeds the workers.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day020-002",
+      "slug": "blue-lamp-daylight-inspection",
+      "title": "We examined the blue lamp in full daylight. The wick was ordinary. The flame was not.",
+      "community": "r/MantraAndMaya",
+      "user": "@shrine_keeper",
+      "role": "Shrine keeper · Kurujangala",
+      "group": "scholars",
+      "body": "Six witnesses described the lamp burning blue at the empty shrine. Today we found a dark stain inside the clay and a draft that enters through a crack behind the niche. That explains the colour for some of us. It does not explain why the lamp was warm before anyone lit it. I am not asking anyone to believe; I am asking them not to invent certainty.",
+      "score": 627,
+      "rank": 2,
+      "time": "Today · midday",
+      "thread": [
+        {
+          "user": "@amulet_seller",
+          "body": "A blue flame is a sign. I have sold three blue-thread protections since the story spread.",
+          "replies": []
+        },
+        {
+          "user": "@gargi_discusses",
+          "body": "You have discovered a market before discovering a cause.",
+          "replies": []
+        },
+        {
+          "user": "@oil_press_house",
+          "body": "The oil was from my press. It was mixed with a bitter batch returned last week. I can identify the smell.",
+          "replies": []
+        },
+        {
+          "user": "@dream_reader",
+          "body": "The warmth is the detail I would ask about. Was the lamp moved before the witnesses arrived?",
+          "replies": []
+        },
+        {
+          "user": "@shrine_keeper",
+          "body": "It was not moved. The crack is real, the stain is real, and the warmth remains disputed.",
+          "replies": []
+        },
+        {
+          "user": "@skeptic_arya",
+          "body": "Good. Keep all three facts separate instead of turning one into a miracle or a fraud.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day020-003",
+      "slug": "loom-apprentice-fee-dispute",
+      "title": "The loom guild wants apprentices to pay a joining fee before they are allowed to touch the good frames.",
+      "community": "r/TradeRoutes",
+      "user": "@weaver_by_the_river",
+      "role": "Weaver · Matsya river settlements",
+      "group": "women",
+      "body": "The fee is supposedly for training and repairs. But the senior weavers already charge each apprentice's household for thread, food and a place to sleep. Two girls from the river settlement have been turned away because their mothers cannot pay twice. I want a proper account, not another speech about preserving standards.",
+      "score": 574,
+      "rank": 3,
+      "time": "Today · afternoon",
+      "thread": [
+        {
+          "user": "@weaver_master",
+          "body": "A frame is expensive. An apprentice who breaks a reed can cost a week's work.",
+          "replies": []
+        },
+        {
+          "user": "@loom_worker",
+          "body": "Then teach them how not to break it. That is what an apprenticeship is for.",
+          "replies": []
+        },
+        {
+          "user": "@scribe_wife",
+          "body": "The guild book lists a repair contribution, not a joining fee. Someone has added a new charge outside the recorded rule.",
+          "replies": []
+        },
+        {
+          "user": "@potter_from_matsya",
+          "body": "Our kiln guild tried this. The younger workers stopped bringing clay and the elders suddenly remembered the old fee.",
+          "replies": []
+        },
+        {
+          "user": "@weaver_by_the_river",
+          "body": "Three senior weavers have agreed to show the account at the next gathering. The girls will attend without paying the disputed fee.",
+          "replies": []
+        },
+        {
+          "user": "@young_poet",
+          "body": "I support any rule that lets me watch a loom without being charged for standing nearby.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "day020-004",
+      "slug": "royal-horse-ignores-bell-again",
+      "title": "The royal horse has learned to ignore the bell unless the person ringing it has apples.",
+      "community": "r/WeirdAryavarta",
+      "user": "@stable_boy",
+      "role": "Stable hand · Hastinapura",
+      "group": "common",
+      "body": "This is no longer a rumour. The stable bell rang for the morning exercise and the horse remained asleep. The bell keeper rang it again; nothing. A groom walked past with apples and the horse stood up before the first step. The bell keeper says this is an insult to the office. The horse has offered no statement.",
+      "score": 521,
+      "rank": 4,
+      "time": "Today · night",
+      "thread": [
+        {
+          "user": "@bell_ringer",
+          "body": "The bell is not a request. It is an announcement.",
+          "replies": []
+        },
+        {
+          "user": "@horse_breeder",
+          "body": "A horse learns which sounds predict food. You have trained it to ignore you.",
+          "replies": []
+        },
+        {
+          "user": "@young_guard",
+          "body": "It also ignores the prince when he is late. Perhaps it is the only one here with sound judgement.",
+          "replies": []
+        },
+        {
+          "user": "@bhima_eats",
+          "body": "Give the horse the apples. The matter is settled.",
+          "replies": []
+        },
+        {
+          "user": "@stable_boy",
+          "body": "The bell keeper has started carrying an apple. He says it is for emergency use.",
+          "replies": []
+        },
+        {
+          "user": "@retired_charioteer",
+          "body": "That is how every royal office begins: first a bell, then an apple allowance.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}
