@@ -12,7 +12,7 @@ Browse the conversations, follow the tangents, and see what people across Aryava
 
 The site is plain HTML, CSS and JavaScript. Content lives in JSON packs under `data/content/`; `data/manifest.json` tells the site which packs to load. Add another edition, register any new recurring people in `data/people.json`, and add it to the manifest.
 
-No backend, accounts or shared posting. Your local votes and posts stay in your browser.
+No backend or accounts. Vasuddit is a read-only archive: browse, search, filter, and share threads. All new activity is added by publishing content packs.
 
 ## Adding content
 
