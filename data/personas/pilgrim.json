@@ -1,9 +1,9 @@
 {
   "handle": "@pilgrim",
   "tier": "resident",
-  "voice": "Uddal speaks as a pilgrim in Across Aryavarta: grounded in daily work, direct about what costs time or money, and skeptical of smooth talk from people who don't do the job.",
+  "voice": "Uddal speaks as a pilgrim travelling across Aryavarta: grounded in daily work, direct about what costs time or money, and skeptical of smooth talk from people who don't do the job.",
   "speech_habits": [
-    "frames arguments through pilgrim realities in Across Aryavarta",
+    "frames arguments through pilgrim realities across Aryavarta",
     "mixes blunt short lines with concrete local detail"
   ],
   "emoji_profile": {

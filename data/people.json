@@ -841,120 +841,120 @@
     },
     {
       "handle": "@taxila_merchant",
-      "name": "Taxila Merchant",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Harshaka",
+      "occupation": "Caravan factor",
+      "location": "Taxila",
+      "group": "trade",
+      "avatar": "🐪",
+      "bio": "Tracks road tolls, bridge levies, and crooked weights from the northern passes down to the Yamuna. Suspicious of any second scale nobody checks."
     },
     {
       "handle": "@gurukul_teacher",
-      "name": "Gurukul Teacher",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Upamanya",
+      "occupation": "Hermitage instructor",
+      "location": "Kurujangala",
+      "group": "scholars",
+      "avatar": "📖",
+      "bio": "Teaches grammar, memory, and argument under the banyan shade. Quick to remind eager students to read the scene before quoting the verse."
     },
     {
       "handle": "@vedic_student",
-      "name": "Vedic Student",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Sumanas",
+      "occupation": "Senior student",
+      "location": "Mithila",
+      "group": "scholars",
+      "avatar": "🪔",
+      "bio": "Studies chant and disputation by oil lamp; splits hairs over who gets access to learning versus how it is taught."
     },
     {
       "handle": "@ganga_putra_fan",
-      "name": "Ganga Putra Fan",
-      "occupation": "Resident",
-      "location": "Aryavarta",
+      "name": "Devadatta",
+      "occupation": "Grain-store attendant",
+      "location": "Hastinapura",
       "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "avatar": "🛡️",
+      "bio": "Fiercely loyal admirer of the Kuru regent who leaps into every corridor argument to defend his name—occasionally before checking the facts."
     },
     {
       "handle": "@middleman_69",
-      "name": "Middleman 69",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Kubera_p",
+      "occupation": "Road broker",
+      "location": "Indraprastha",
+      "group": "trade",
+      "avatar": "🪙",
+      "bio": "Always carries a completely legitimate pass permit, knows a cousin at the toll gate, and insists his commission barely covers sandals."
     },
     {
       "handle": "@wandering_rishi",
-      "name": "Wandering Rishi",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Maitreya_v",
+      "occupation": "Wandering ascetic",
+      "location": "Naimisha forest",
+      "group": "scholars",
+      "avatar": "🌿",
+      "bio": "Passes through market towns only long enough to remark that material concerns are fleeting and refuse to sign the village register."
     },
     {
       "handle": "@lowborn_archer",
-      "name": "Lowborn Archer",
-      "occupation": "Resident",
-      "location": "Aryavarta",
+      "name": "Vira",
+      "occupation": "Bowman",
+      "location": "Anga border",
       "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "avatar": "🏹",
+      "bio": "Carves his own bows from seasoned bamboo and asks blunt questions about famous teachers, locked training grounds, and palace charity."
     },
     {
       "handle": "@curious_kshatriya",
-      "name": "Curious Kshatriya",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Vikrama",
+      "occupation": "Spear-drill officer",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "⚔️",
+      "bio": "Likes public training yards in theory, frets over injuries in practice, and quietly takes notes from anyone who outshoots his squad."
     },
     {
       "handle": "@madhava_disciple",
-      "name": "Madhava Disciple",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Sudama_r",
+      "occupation": "Travelling scholar",
+      "location": "Dwaraka",
+      "group": "scholars",
+      "avatar": "🪷",
+      "bio": "Follows coastal debates closely and argues that acting without clinging to reward never excuses carelessness or hard-heartedness."
     },
     {
       "handle": "@krishna_irl",
-      "name": "Krishna Irl",
-      "occupation": "Resident",
-      "location": "Aryavarta",
+      "name": "Kanha_m",
+      "occupation": "Dairy nephew & jokester",
+      "location": "Mathura",
       "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "avatar": "🧈",
+      "bio": "Butter-loving prankster who crashes stiff court debates with dice counts, taste jokes, and terrible ideas involving greased cart hubs."
     },
     {
       "handle": "@bhima_eats",
-      "name": "Bhima Eats",
-      "occupation": "Resident",
-      "location": "Aryavarta",
+      "name": "Vrikodara_f",
+      "occupation": "Feast-loving porter",
+      "location": "Indraprastha",
       "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "avatar": "🍚",
+      "bio": "Judges every sermon, festival, and royal campaign by portion size, carrot crunch, and whether anyone remembered the ghee."
     },
     {
       "handle": "@anonymous_kuru",
-      "name": "Anonymous Kuru",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Unnamed Clerk",
+      "occupation": "Courtyard listener",
+      "location": "Hastinapura",
+      "group": "royalty",
+      "avatar": "👀",
+      "bio": "Quiet watcher who turns up in gossip threads with one uncomfortable question, knows too many hall secrets, and never signs the attendance leaf."
     },
     {
       "handle": "@vaishya_enterprise",
-      "name": "Vaishya Enterprise",
-      "occupation": "Resident",
-      "location": "Aryavarta",
-      "group": "common",
-      "avatar": "•",
-      "bio": "A recurring fictional resident of Aryavarta with a perspective shaped by everyday life."
+      "name": "Dhanapala",
+      "occupation": "Warehouse merchant",
+      "location": "Kurukshetra road",
+      "group": "trade",
+      "avatar": "⚖️",
+      "bio": "Defends storage costs, road levies, and coin credit against angry farmers and forest gatherers; thinks unmaintained roads fail in one monsoon."
     },
     {
       "handle": "@seeker_of_truth",

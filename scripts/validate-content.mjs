@@ -14,6 +14,9 @@ for (const person of people) {
   if (!person.handle || !person.handle.startsWith("@")) fail("Person has invalid handle: " + JSON.stringify(person));
   else if (handles.has(person.handle)) fail("Duplicate person handle: " + person.handle);
   else handles.add(person.handle);
+  if (/recurring fictional resident|perspective shaped by everyday life/i.test(person.bio || "") || person.occupation === "Resident") {
+    fail("Placeholder bio/occupation for " + (person.handle || person.name));
+  }
 }
 const communities = new Set((world.communities || []).map((c) => c.name));
 const packEntries = (manifest.packs || []).map((entry) => typeof entry === "string" ? { path: entry } : entry);

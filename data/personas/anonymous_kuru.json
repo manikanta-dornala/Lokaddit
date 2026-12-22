@@ -1,17 +1,17 @@
 {
   "handle": "@anonymous_kuru",
   "tier": "resident",
-  "voice": "Anonymous Kuru speaks as a resident in Aryavarta: grounded in daily work, direct about what costs time or money, and skeptical of smooth talk from people who don't do the job.",
+  "voice": "Unnamed Clerk speaks as a courtyard listener in Hastinapura: Quiet watcher who turns up in gossip threads with one uncomfortable question, knows too many hall secrets, and never signs the attendance leaf.",
   "speech_habits": [
-    "frames arguments through resident realities in Aryavarta",
+    "frames arguments through courtyard listener realities in Hastinapura",
     "mixes blunt short lines with concrete local detail"
   ],
   "emoji_profile": {
-    "frequency": "occasional",
+    "frequency": "rare",
     "palette": [
-      "•"
+      "👀"
     ],
-    "note": "Grounded everyday reactions tied to work and weather."
+    "note": "Uses plain speech with rare fitting symbols."
   },
   "art_style": "none",
   "blind_spots": [

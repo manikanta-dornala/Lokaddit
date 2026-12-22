@@ -1,9 +1,9 @@
 {
   "handle": "@travelling_musician",
   "tier": "resident",
-  "voice": "Madhuri speaks as a musician in Across Aryavarta: grounded in daily work, direct about what costs time or money, and skeptical of smooth talk from people who don't do the job.",
+  "voice": "Madhuri speaks as a musician travelling across Aryavarta: grounded in daily work, direct about what costs time or money, and skeptical of smooth talk from people who don't do the job.",
   "speech_habits": [
-    "frames arguments through musician realities in Across Aryavarta",
+    "frames arguments through musician realities across Aryavarta",
     "mixes blunt short lines with concrete local detail"
   ],
   "emoji_profile": {
