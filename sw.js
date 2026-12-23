@@ -1,5 +1,5 @@
 // Lokaddit service worker: the app shell works offline; content packs are network-first.
-const CACHE = 'lokaddit-v1';
+const CACHE = 'lokaddit-v3';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
@@ -41,9 +41,9 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Navigations (including #/ routes) all map to the shell.
+  // Navigations (including #/ routes): prefer fresh shell so UI updates show immediately.
   if (req.mode === 'navigate') {
-    event.respondWith(caches.match('index.html').then(hit => hit || fetch(req)));
+    event.respondWith(fetch(req).then(r => r.ok ? store('index.html', r) : r).catch(() => caches.match('index.html')));
     return;
   }
 
